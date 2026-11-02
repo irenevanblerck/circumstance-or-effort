@@ -1,0 +1,576 @@
+{
+ "census": {
+  "sample": {
+   "persons": 222171,
+   "households": 139528
+  },
+  "unbalanced": {
+   "formal": 0.025735694746361504,
+   "substantive": 0.6306818181818181
+  },
+  "years_sweep": {
+   "19": {
+    "Delta": 0.1803751803751804,
+    "coverage": 0.9991132956146391
+   },
+   "9": {
+    "Delta": 0.32972641894650884,
+    "coverage": 0.9973173816564718
+   },
+   "4": {
+    "Delta": 0.49579831932773105,
+    "coverage": 0.9951703867741515
+   },
+   "1": {
+    "Delta": 0.6275862068965516,
+    "coverage": 0.9502455315950327
+   },
+   "0": {
+    "Delta": 0.625,
+    "coverage": 0.8726746515071724
+   }
+  },
+  "pooled": {
+   "estimate": -0.06391879598699768,
+   "lo": -0.0690520812673066,
+   "hi": -0.05887233036125833
+  },
+  "degree": {
+   "estimate": 0.10214299963670903,
+   "lo": 0.0989787906236939,
+   "hi": 0.10545930875999047
+  },
+  "marital_imbalance": 0.10886251000232373,
+  "balanced_formal": {
+   "Delta_b": {
+    "estimate": 0.03457298918922491,
+    "pair": [
+     "TX 25-34 man | Mexico",
+     "TX 25-34 man | Europe, Africa, Oceania"
+    ],
+    "pairs": 240,
+    "coverage_of_pair": 0.7317535545023697,
+    "shared_cells": 4,
+    "critical_value": 3.924915156807109,
+    "lower": -0.09470972548053941,
+    "upper": 0.16385570385898923,
+    "passes_rule": false
+   },
+   "Delta_P_b": {
+    "estimate": 0.03457298918922491,
+    "pair": [
+     "TX 25-34 man | Mexico",
+     "TX 25-34 man | Europe, Africa, Oceania"
+    ],
+    "pairs": 240,
+    "coverage_of_pair": 0.7317535545023697,
+    "shared_cells": 4,
+    "critical_value": 3.924915156807109,
+    "lower": -0.09470972548053941,
+    "upper": 0.16385570385898923,
+    "passes_rule": false
+   },
+   "median_coverage_of_pairs": 0.9056605451139916,
+   "share_pairs_without_shared_cell": 0.0,
+   "agency": [
+    "english5",
+    "married"
+   ]
+  },
+  "matching": {
+   "persons": 56170,
+   "types_cols": [
+    "country",
+    "origin",
+    "english3",
+    "years_d9"
+   ],
+   "whole types": {
+    "retention": 1.0,
+    "types": 677,
+    "eligible_types": 355,
+    "married_imbalance": 0.09520727139946566,
+    "Delta": {
+     "estimate": 0.6660869565217391,
+     "pair": [
+      "TX 35-44 woman | Europe, Africa, Oceania | fluent | 20+",
+      "TX 35-44 woman | Asia | limited | 00+"
+     ],
+     "lower": 0.13365216870121588,
+     "upper": 1.1985217443422624,
+     "passes_rule": true
+    },
+    "Delta_A": {
+     "estimate": 0.4081818181818182,
+     "pair": [
+      "TX 35-44 woman | other Americas | limited | 00+",
+      "TX 35-44 woman | Asia | limited | 00+"
+     ],
+     "lower": -0.03462922901750315,
+     "upper": 0.8509928653811396,
+     "passes_rule": false
+    }
+   },
+   "years caliper 2": {
+    "retention": 0.5064981306747374,
+    "types": 677,
+    "eligible_types": 351,
+    "married_imbalance": 0.10386036068660824,
+    "balance": [
+     {
+      "covariate": "years",
+      "tolerance": 2.0,
+      "smd_before": -0.018098194757994873,
+      "smd_after": -0.003646902001705357,
+      "max_pair_gap": 2.0
+     }
+    ],
+    "discarded_profile": [
+     {
+      "covariate": "origin",
+      "level": "Asia",
+      "discarded": 0.4693001443001443,
+      "all": 0.46991276482107885
+     },
+     {
+      "covariate": "origin",
+      "level": "Europe, Africa, Oceania",
+      "discarded": 0.09628427128427128,
+      "all": 0.11855082784404486
+     },
+     {
+      "covariate": "origin",
+      "level": "Mexico",
+      "discarded": 0.345021645021645,
+      "all": 0.28221470535873244
+     },
+     {
+      "covariate": "origin",
+      "level": "other Americas",
+      "discarded": 0.0893939393939394,
+      "all": 0.12932170197614384
+     },
+     {
+      "covariate": "english3",
+      "level": "fluent",
+      "discarded": 0.6464285714285715,
+      "all": 0.6457005518960299
+     },
+     {
+      "covariate": "english3",
+      "level": "well",
+      "discarded": 0.19455266955266956,
+      "all": 0.21935196724230016
+     },
+     {
+      "covariate": "english3",
+      "level": "limited",
+      "discarded": 0.15901875901875903,
+      "all": 0.13494748086166994
+     }
+    ],
+    "Delta": {
+     "estimate": 0.6956521739130435,
+     "pair": [
+      "TX 35-44 woman | Europe, Africa, Oceania | fluent | 20+",
+      "TX 35-44 woman | Asia | limited | 00+"
+     ],
+     "lower": 0.06448068729938095,
+     "upper": 1.3268236605267059,
+     "passes_rule": true
+    },
+    "Delta_A": {
+     "estimate": 0.4409937888198757,
+     "pair": [
+      "TX 35-44 woman | other Americas | limited | 00+",
+      "TX 35-44 woman | Asia | limited | 00+"
+     ],
+     "lower": -0.15774777754493796,
+     "upper": 1.0397353551846895,
+     "passes_rule": false
+    }
+   }
+  },
+  "demonstration": {
+   "formal": {
+    "types": 60,
+    "Delta": {
+     "estimate": 0.025735694746361504,
+     "pair": [
+      "TX 35-44 woman | US-born",
+      "TX 35-44 woman | Asia"
+     ],
+     "pairs": 240,
+     "critical_value": 3.670287643223538,
+     "lower": -0.03273217106309401,
+     "upper": 0.08420356055581701,
+     "passes_rule": false,
+     "max_upper": 0.16756837475447306,
+     "pairs_without_interval": 0,
+     "verdict": "inconclusive",
+     "detectable_gap": 0.12187459592121881
+    },
+    "Delta_A": {
+     "estimate": 0.025735694746361504,
+     "pair": [
+      "TX 35-44 woman | US-born",
+      "TX 35-44 woman | Asia"
+     ],
+     "pairs": 240,
+     "critical_value": 3.670287643223538,
+     "lower": -0.03273217106309401,
+     "upper": 0.08420356055581701,
+     "passes_rule": false,
+     "max_upper": 0.16756837475447306,
+     "pairs_without_interval": 0,
+     "verdict": "inconclusive",
+     "detectable_gap": 0.12187459592121881
+    },
+    "balanced, English 2 levels x married": {
+     "agency": [
+      "english2",
+      "married"
+     ],
+     "Delta_b": {
+      "estimate": 0.05543854472409593,
+      "pair": [
+       "CA 35-44 man | Mexico",
+       "CA 35-44 man | Europe, Africa, Oceania"
+      ],
+      "pairs": 240,
+      "coverage_of_pair": 1.0,
+      "shared_cells": 4,
+      "critical_value": 3.7056139726729405,
+      "lower": -0.04055283798928555,
+      "upper": 0.1514299274374774,
+      "passes_rule": false,
+      "max_upper": 0.2005682675812715,
+      "pairs_without_interval": 0,
+      "verdict": "inconclusive",
+      "detectable_gap": 0.16779245219534616,
+      "shared_cells_on_one_household": 0
+     },
+     "Delta_P_b": {
+      "estimate": 0.05543854472409593,
+      "pair": [
+       "CA 35-44 man | Mexico",
+       "CA 35-44 man | Europe, Africa, Oceania"
+      ],
+      "pairs": 240,
+      "coverage_of_pair": 1.0,
+      "shared_cells": 4,
+      "critical_value": 3.7056139726729405,
+      "lower": -0.04055283798928555,
+      "upper": 0.1514299274374774,
+      "passes_rule": false,
+      "max_upper": 0.2005682675812715,
+      "pairs_without_interval": 0,
+      "verdict": "inconclusive",
+      "detectable_gap": 0.16779245219534616,
+      "shared_cells_on_one_household": 0
+     }
+    },
+    "balanced, English 5 levels x married": {
+     "agency": [
+      "english5",
+      "married"
+     ],
+     "Delta_b": {
+      "estimate": 0.03457298918922491,
+      "pair": [
+       "TX 25-34 man | Mexico",
+       "TX 25-34 man | Europe, Africa, Oceania"
+      ],
+      "pairs": 240,
+      "coverage_of_pair": 0.7317535545023697,
+      "shared_cells": 4,
+      "critical_value": 3.924915156807109,
+      "lower": -0.09470972548053941,
+      "upper": 0.16385570385898923,
+      "passes_rule": false,
+      "max_upper": 0.36031301307255065,
+      "pairs_without_interval": 0,
+      "verdict": "inconclusive",
+      "detectable_gap": 0.20700416298626378,
+      "shared_cells_on_one_household": 0
+     },
+     "Delta_P_b": {
+      "estimate": 0.03457298918922491,
+      "pair": [
+       "TX 25-34 man | Mexico",
+       "TX 25-34 man | Europe, Africa, Oceania"
+      ],
+      "pairs": 240,
+      "coverage_of_pair": 0.7317535545023697,
+      "shared_cells": 4,
+      "critical_value": 3.924915156807109,
+      "lower": -0.09470972548053941,
+      "upper": 0.16385570385898923,
+      "passes_rule": false,
+      "max_upper": 0.36031301307255065,
+      "pairs_without_interval": 0,
+      "verdict": "inconclusive",
+      "detectable_gap": 0.20700416298626378,
+      "shared_cells_on_one_household": 0
+     }
+    }
+   },
+   "challenger: context state x sex": {
+    "types": 20,
+    "Delta": {
+     "estimate": -0.0072108519752499545,
+     "pair": [
+      "TX woman | US-born",
+      "TX woman | Asia"
+     ],
+     "pairs": 80,
+     "critical_value": 3.394508339368565,
+     "lower": -0.04061216009551063,
+     "upper": 0.02619045614501072,
+     "passes_rule": false,
+     "max_upper": 0.049893084921727546,
+     "pairs_without_interval": 0,
+     "verdict": "ruled out",
+     "detectable_gap": 0.09168248998922035
+    },
+    "Delta_A": {
+     "estimate": -0.0072108519752499545,
+     "pair": [
+      "TX woman | US-born",
+      "TX woman | Asia"
+     ],
+     "pairs": 80,
+     "critical_value": 3.394508339368565,
+     "lower": -0.04061216009551063,
+     "upper": 0.02619045614501072,
+     "passes_rule": false,
+     "max_upper": 0.049893084921727546,
+     "pairs_without_interval": 0,
+     "verdict": "ruled out",
+     "detectable_gap": 0.09168248998922035
+    },
+    "balanced, English 5 levels x married": {
+     "agency": [
+      "english5",
+      "married"
+     ],
+     "Delta_b": {
+      "estimate": 0.024840408289170002,
+      "pair": [
+       "CA man | Mexico",
+       "CA man | Europe, Africa, Oceania"
+      ],
+      "pairs": 80,
+      "coverage_of_pair": 0.9157801418439716,
+      "shared_cells": 7,
+      "critical_value": 3.4531312191722883,
+      "lower": -0.0255305677149864,
+      "upper": 0.07521138429332641,
+      "passes_rule": false,
+      "max_upper": 0.11006565755081671,
+      "pairs_without_interval": 0,
+      "verdict": "inconclusive",
+      "detectable_gap": 0.11264743198408857,
+      "shared_cells_on_one_household": 0
+     },
+     "Delta_P_b": {
+      "estimate": 0.024840408289170002,
+      "pair": [
+       "CA man | Mexico",
+       "CA man | Europe, Africa, Oceania"
+      ],
+      "pairs": 80,
+      "coverage_of_pair": 0.9157801418439716,
+      "shared_cells": 7,
+      "critical_value": 3.4531312191722883,
+      "lower": -0.0255305677149864,
+      "upper": 0.07521138429332641,
+      "passes_rule": false,
+      "max_upper": 0.11006565755081671,
+      "pairs_without_interval": 0,
+      "verdict": "inconclusive",
+      "detectable_gap": 0.11264743198408857,
+      "shared_cells_on_one_household": 0
+     }
+    }
+   }
+  }
+ },
+ "equal_qualification": {
+  "Gamma": {
+   "agency": [],
+   "pairs": 240,
+   "pairs_sharing_a_cell": 1.0,
+   "Gamma": {
+    "estimate": 0.1697785974422742,
+    "pair": [
+     "TX 35-44 woman | US-born",
+     "TX 35-44 woman | Mexico"
+    ],
+    "arm": 0,
+    "row": 194,
+    "pairs": 480,
+    "coverage_of_pair": 1.0,
+    "shared_cells": 1,
+    "critical_value": 3.6917247955229247,
+    "lower": 0.10167561294381741,
+    "upper": 0.23788158194073097,
+    "passes_rule": true,
+    "max_upper": 0.2868824509977743,
+    "pairs_without_interval": 0,
+    "detectable_gap": 0.13362837572572528,
+    "verdict": "declared",
+    "cells_on_one_household": 0
+   },
+   "Gamma_0": {
+    "estimate": 0.1697785974422742,
+    "pair": [
+     "TX 35-44 woman | US-born",
+     "TX 35-44 woman | Mexico"
+    ],
+    "arm": 0,
+    "row": 194,
+    "pairs": 240,
+    "coverage_of_pair": 1.0,
+    "shared_cells": 1,
+    "critical_value": 3.494542577070795,
+    "lower": 0.1053131261145993,
+    "upper": 0.23424406876994908,
+    "passes_rule": true,
+    "max_upper": 0.2760366198377492,
+    "pairs_without_interval": 0,
+    "detectable_gap": 0.1299908625549434,
+    "verdict": "declared",
+    "cells_on_one_household": 0
+   },
+   "Gamma_1": {
+    "estimate": 0.16970117820122166,
+    "pair": [
+     "TX 25-34 woman | US-born",
+     "TX 25-34 woman | Asia"
+    ],
+    "arm": 1,
+    "row": 392,
+    "pairs": 240,
+    "coverage_of_pair": 1.0,
+    "shared_cells": 1,
+    "critical_value": 3.481384883661503,
+    "lower": 0.10605385065086684,
+    "upper": 0.23334850575157648,
+    "passes_rule": true,
+    "max_upper": 0.25901679636462316,
+    "pairs_without_interval": 0,
+    "detectable_gap": 0.12903361566741062,
+    "verdict": "declared",
+    "cells_on_one_household": 0
+   }
+  },
+  "Gamma_b": {
+   "agency": [
+    "english2",
+    "married"
+   ],
+   "pairs": 240,
+   "pairs_sharing_a_cell": 1.0,
+   "Gamma": {
+    "estimate": 0.1269577092671006,
+    "pair": [
+     "TX 35-44 woman | Europe, Africa, Oceania",
+     "TX 35-44 woman | Mexico"
+    ],
+    "arm": 0,
+    "row": 185,
+    "pairs": 480,
+    "coverage_of_pair": 0.8583690987124464,
+    "shared_cells": 3,
+    "critical_value": 3.7340449843792825,
+    "lower": -0.05303181605892912,
+    "upper": 0.30694723459313034,
+    "passes_rule": false,
+    "max_upper": 0.31601916740347796,
+    "pairs_without_interval": 0,
+    "detectable_gap": 0.27055657396847327,
+    "verdict": "inconclusive",
+    "cells_on_one_household": 0
+   },
+   "Gamma_0": {
+    "estimate": 0.1269577092671006,
+    "pair": [
+     "TX 35-44 woman | Europe, Africa, Oceania",
+     "TX 35-44 woman | Mexico"
+    ],
+    "arm": 0,
+    "row": 185,
+    "pairs": 240,
+    "coverage_of_pair": 0.8583690987124464,
+    "shared_cells": 3,
+    "critical_value": 3.532848599526625,
+    "lower": -0.04333368923977332,
+    "upper": 0.2972491077739745,
+    "passes_rule": false,
+    "max_upper": 0.30498542750980384,
+    "pairs_without_interval": 0,
+    "detectable_gap": 0.26085844714931744,
+    "verdict": "inconclusive",
+    "cells_on_one_household": 0
+   },
+   "Gamma_1": {
+    "estimate": 0.11263289125331699,
+    "pair": [
+     "TX 25-34 woman | US-born",
+     "TX 25-34 woman | Europe, Africa, Oceania"
+    ],
+    "arm": 1,
+    "row": 393,
+    "pairs": 240,
+    "coverage_of_pair": 0.9911894273127754,
+    "shared_cells": 3,
+    "critical_value": 3.5817489336430706,
+    "lower": -0.005409064734346561,
+    "upper": 0.23067484724098053,
+    "passes_rule": false,
+    "max_upper": 0.23067484724098053,
+    "pairs_without_interval": 0,
+    "detectable_gap": 0.19577815749137212,
+    "verdict": "inconclusive",
+    "cells_on_one_household": 0
+   }
+  }
+ },
+ "printed": {
+  "census": {
+   "dropped": 20,
+   "formal_types": 60,
+   "bottom_sets": {
+    "lam": 46,
+    "y0": 13
+   }
+  },
+  "report": [
+   {
+    "name": "foreign-born records with a US place of birth, dropped",
+    "value": 20,
+    "printed": 20,
+    "matches_paper": true
+   },
+   {
+    "name": "formal census types",
+    "value": 60,
+    "printed": 60,
+    "matches_paper": true
+   },
+   {
+    "name": "census Holm bottom set, return",
+    "value": 46,
+    "printed": 46,
+    "matches_paper": true
+   },
+   {
+    "name": "census Holm bottom set, floor",
+    "value": 13,
+    "printed": 13,
+    "matches_paper": true
+   }
+  ]
+ }
+}

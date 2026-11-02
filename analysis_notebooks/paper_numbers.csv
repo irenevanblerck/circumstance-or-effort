@@ -1,0 +1,684 @@
+anchor,occurrence,index,printed,source
+"$\delta = #$ & #, # & #.# & #.# to #.# & #.# & #.# & .# & #\% & -- & #",0,0,39,declared
+"$\delta = #$ & #, # & #.# & #.# to #.# & #.# & #.# & .# & #\% & -- & #",0,1,5,synthetic:synthetic/audit/39/A|Delta_P/eligible_types
+"$\delta = #$ & #, # & #.# & #.# to #.# & #.# & #.# & .# & #\% & -- & #",0,2,5,synthetic:synthetic/audit/39/B|Delta_P/eligible_types
+"$\delta = #$ & #, # & #.# & #.# to #.# & #.# & #.# & .# & #\% & -- & #",0,3,0.154,synthetic:synthetic/audit/39/A|Delta_P/estimate
+"$\delta = #$ & #, # & #.# & #.# to #.# & #.# & #.# & .# & #\% & -- & #",0,4,0.116,synthetic:synthetic/audit/39/A|Delta_P/lower
+"$\delta = #$ & #, # & #.# & #.# to #.# & #.# & #.# & .# & #\% & -- & #",0,5,0.192,synthetic:synthetic/audit/39/A|Delta_P/upper
+"$\delta = #$ & #, # & #.# & #.# to #.# & #.# & #.# & .# & #\% & -- & #",0,6,0.101,"=0.05 + (v(""synthetic:synthetic/audit/39/A|Delta_P/critical_value"") + 0.8416) * (v(""synthetic:synthetic/audit/39/A|Delta_P/upper"") - v(""synthetic:synthetic/audit/39/A|Delta_P/lower"")) / (2 * v(""synthetic:synthetic/audit/39/A|Delta_P/critical_value""))"
+"$\delta = #$ & #, # & #.# & #.# to #.# & #.# & #.# & .# & #\% & -- & #",0,7,0.140,synthetic:synthetic/audit/39/A|Delta_P/true_gap
+"$\delta = #$ & #, # & #.# & #.# to #.# & #.# & #.# & .# & #\% & -- & #",0,8,.329,synthetic:printed/synthetic/screen/39|A/p
+"$\delta = #$ & #, # & #.# & #.# to #.# & #.# & #.# & .# & #\% & -- & #",0,9,100,synthetic:synthetic/monte_carlo/A|39/declared
+"$\delta = #$ & #, # & #.# & #.# to #.# & #.# & #.# & .# & #\% & -- & #",0,10,0.267,synthetic:synthetic/audit/39/B|Delta_P/estimate
+"$\delta = #$ & #, # & #.# & #.# to #.# & #.# & #.# & .# & #\% & -- & #",0,11,0.228,synthetic:synthetic/audit/39/B|Delta_P/lower
+"$\delta = #$ & #, # & #.# & #.# to #.# & #.# & #.# & .# & #\% & -- & #",0,12,0.306,synthetic:synthetic/audit/39/B|Delta_P/upper
+"$\delta = #$ & #, # & #.# & #.# to #.# & #.# & #.# & .# & #\% & -- & #",0,13,0.102,"=0.05 + (v(""synthetic:synthetic/audit/39/B|Delta_P/critical_value"") + 0.8416) * (v(""synthetic:synthetic/audit/39/B|Delta_P/upper"") - v(""synthetic:synthetic/audit/39/B|Delta_P/lower"")) / (2 * v(""synthetic:synthetic/audit/39/B|Delta_P/critical_value""))"
+"$\delta = #$ & #, # & #.# & #.# to #.# & #.# & #.# & .# & #\% & -- & #",0,14,0.273,synthetic:synthetic/audit/39/B|Delta_P/true_gap
+"$\delta = #$ & #, # & #.# & #.# to #.# & #.# & #.# & .# & #\% & -- & #",0,15,.001,synthetic:printed/synthetic/screen/39|B/p
+"$\delta = #$ & #, # & #.# & #.# to #.# & #.# & #.# & .# & #\% & -- & #",0,16,100,synthetic:synthetic/monte_carlo/B|39/declared
+"$\delta = #$ & #, # & #.# & $-$#.# to #.# & #.# & $-$#.# & .# & #\% & ",0,0,19,declared
+"$\delta = #$ & #, # & #.# & $-$#.# to #.# & #.# & $-$#.# & .# & #\% & ",0,1,7,synthetic:synthetic/audit/19/A|Delta_P/eligible_types
+"$\delta = #$ & #, # & #.# & $-$#.# to #.# & #.# & $-$#.# & .# & #\% & ",0,2,7,synthetic:synthetic/audit/19/B|Delta_P/eligible_types
+"$\delta = #$ & #, # & #.# & $-$#.# to #.# & #.# & $-$#.# & .# & #\% & ",0,3,0.012,synthetic:synthetic/audit/19/A|Delta_P/estimate
+"$\delta = #$ & #, # & #.# & $-$#.# to #.# & #.# & $-$#.# & .# & #\% & ",0,4,$-$0.037,synthetic:synthetic/audit/19/A|Delta_P/lower
+"$\delta = #$ & #, # & #.# & $-$#.# to #.# & #.# & $-$#.# & .# & #\% & ",0,5,0.061,synthetic:synthetic/audit/19/A|Delta_P/upper
+"$\delta = #$ & #, # & #.# & $-$#.# to #.# & #.# & $-$#.# & .# & #\% & ",0,6,0.115,"=0.05 + (v(""synthetic:synthetic/audit/19/A|Delta_P/critical_value"") + 0.8416) * (v(""synthetic:synthetic/audit/19/A|Delta_P/upper"") - v(""synthetic:synthetic/audit/19/A|Delta_P/lower"")) / (2 * v(""synthetic:synthetic/audit/19/A|Delta_P/critical_value""))"
+"$\delta = #$ & #, # & #.# & $-$#.# to #.# & #.# & $-$#.# & .# & #\% & ",0,7,$-$0.003,synthetic:synthetic/audit/19/A|Delta_P/true_gap
+"$\delta = #$ & #, # & #.# & $-$#.# to #.# & #.# & $-$#.# & .# & #\% & ",0,8,.669,synthetic:printed/synthetic/screen/19|A/p
+"$\delta = #$ & #, # & #.# & $-$#.# to #.# & #.# & $-$#.# & .# & #\% & ",0,9,0,synthetic:synthetic/monte_carlo/A|19/declared
+"$\delta = #$ & #, # & #.# & $-$#.# to #.# & #.# & $-$#.# & .# & #\% & ",0,11,0.156,synthetic:synthetic/audit/19/B|Delta_P/estimate
+"$\delta = #$ & #, # & #.# & $-$#.# to #.# & #.# & $-$#.# & .# & #\% & ",0,12,0.105,synthetic:synthetic/audit/19/B|Delta_P/lower
+"$\delta = #$ & #, # & #.# & $-$#.# to #.# & #.# & $-$#.# & .# & #\% & ",0,13,0.207,synthetic:synthetic/audit/19/B|Delta_P/upper
+"$\delta = #$ & #, # & #.# & $-$#.# to #.# & #.# & $-$#.# & .# & #\% & ",0,14,0.117,"=0.05 + (v(""synthetic:synthetic/audit/19/B|Delta_P/critical_value"") + 0.8416) * (v(""synthetic:synthetic/audit/19/B|Delta_P/upper"") - v(""synthetic:synthetic/audit/19/B|Delta_P/lower"")) / (2 * v(""synthetic:synthetic/audit/19/B|Delta_P/critical_value""))"
+"$\delta = #$ & #, # & #.# & $-$#.# to #.# & #.# & $-$#.# & .# & #\% & ",0,15,0.159,synthetic:synthetic/audit/19/B|Delta_P/true_gap
+"$\delta = #$ & #, # & #.# & $-$#.# to #.# & #.# & $-$#.# & .# & #\% & ",0,16,.001,synthetic:printed/synthetic/screen/19|B/p
+"$\delta = #$ & #, # & #.# & $-$#.# to #.# & #.# & $-$#.# & .# & #\% & ",0,17,92,synthetic:synthetic/monte_carlo/B|19/declared
+"$\delta = #$ & #, # & #.# & $-$#.# to #.# & #.# & -- & .# & #.#\% & #\",0,0,4,declared
+"$\delta = #$ & #, # & #.# & $-$#.# to #.# & #.# & -- & .# & #.#\% & #\",0,1,21,synthetic:synthetic/audit/4/A|Delta_P/eligible_types
+"$\delta = #$ & #, # & #.# & $-$#.# to #.# & #.# & -- & .# & #.#\% & #\",0,2,22,synthetic:synthetic/audit/4/B|Delta_P/eligible_types
+"$\delta = #$ & #, # & #.# & $-$#.# to #.# & #.# & -- & .# & #.#\% & #\",0,3,0.085,synthetic:synthetic/audit/4/A|Delta_P/estimate
+"$\delta = #$ & #, # & #.# & $-$#.# to #.# & #.# & -- & .# & #.#\% & #\",0,4,$-$0.087,synthetic:synthetic/audit/4/A|Delta_P/lower
+"$\delta = #$ & #, # & #.# & $-$#.# to #.# & #.# & -- & .# & #.#\% & #\",0,5,0.256,synthetic:synthetic/audit/4/A|Delta_P/upper
+"$\delta = #$ & #, # & #.# & $-$#.# to #.# & #.# & -- & .# & #.#\% & #\",0,6,0.269,"=0.05 + (v(""synthetic:synthetic/audit/4/A|Delta_P/critical_value"") + 0.8416) * (v(""synthetic:synthetic/audit/4/A|Delta_P/upper"") - v(""synthetic:synthetic/audit/4/A|Delta_P/lower"")) / (2 * v(""synthetic:synthetic/audit/4/A|Delta_P/critical_value""))"
+"$\delta = #$ & #, # & #.# & $-$#.# to #.# & #.# & -- & .# & #.#\% & #\",0,7,.217,synthetic:printed/synthetic/screen/4|A/p
+"$\delta = #$ & #, # & #.# & $-$#.# to #.# & #.# & -- & .# & #.#\% & #\",0,8,1.5,synthetic:synthetic/monte_carlo/A|4/declared
+"$\delta = #$ & #, # & #.# & $-$#.# to #.# & #.# & -- & .# & #.#\% & #\",0,10,0.152,synthetic:synthetic/audit/4/B|Delta_P/estimate
+"$\delta = #$ & #, # & #.# & $-$#.# to #.# & #.# & -- & .# & #.#\% & #\",0,11,0.045,synthetic:synthetic/audit/4/B|Delta_P/lower
+"$\delta = #$ & #, # & #.# & $-$#.# to #.# & #.# & -- & .# & #.#\% & #\",0,12,0.259,synthetic:synthetic/audit/4/B|Delta_P/upper
+"$\delta = #$ & #, # & #.# & $-$#.# to #.# & #.# & -- & .# & #.#\% & #\",0,13,0.187,"=0.05 + (v(""synthetic:synthetic/audit/4/B|Delta_P/critical_value"") + 0.8416) * (v(""synthetic:synthetic/audit/4/B|Delta_P/upper"") - v(""synthetic:synthetic/audit/4/B|Delta_P/lower"")) / (2 * v(""synthetic:synthetic/audit/4/B|Delta_P/critical_value""))"
+"$\delta = #$ & #, # & #.# & $-$#.# to #.# & #.# & -- & .# & #.#\% & #\",0,14,0.154,synthetic:synthetic/audit/4/B|Delta_P/true_gap
+"$\delta = #$ & #, # & #.# & $-$#.# to #.# & #.# & -- & .# & #.#\% & #\",0,15,.008,synthetic:printed/synthetic/screen/4|B/p
+"$\delta = #$ & #, # & #.# & $-$#.# to #.# & #.# & -- & .# & #.#\% & #\",0,16,41,synthetic:synthetic/monte_carlo/B|4/declared
+"formal & #, # & #.# & #.# to #.# & #.# & #.# & .# & #\% & #\% & #.# & ",0,17,1,synthetic:synthetic/balanced/monte_carlo/B|formal/declared
+"$\delta = #$ & #, # & #.# & $-$#.# to #.# & #.# & -- & .# & #.#\% & #\",1,1,47,synthetic:synthetic/audit/1/A|Delta_P/eligible_types
+"$\delta = #$ & #, # & #.# & $-$#.# to #.# & #.# & -- & .# & #.#\% & #\",1,2,49,synthetic:synthetic/audit/1/B|Delta_P/eligible_types
+"$\delta = #$ & #, # & #.# & $-$#.# to #.# & #.# & -- & .# & #.#\% & #\",1,3,0.279,synthetic:synthetic/audit/1/A|Delta_P/estimate
+"$\delta = #$ & #, # & #.# & $-$#.# to #.# & #.# & -- & .# & #.#\% & #\",1,4,$-$0.111,synthetic:synthetic/audit/1/A|Delta_P/lower
+"$\delta = #$ & #, # & #.# & $-$#.# to #.# & #.# & -- & .# & #.#\% & #\",1,5,0.669,synthetic:synthetic/audit/1/A|Delta_P/upper
+"$\delta = #$ & #, # & #.# & $-$#.# to #.# & #.# & -- & .# & #.#\% & #\",1,6,0.543,"=0.05 + (v(""synthetic:synthetic/audit/1/A|Delta_P/critical_value"") + 0.8416) * (v(""synthetic:synthetic/audit/1/A|Delta_P/upper"") - v(""synthetic:synthetic/audit/1/A|Delta_P/lower"")) / (2 * v(""synthetic:synthetic/audit/1/A|Delta_P/critical_value""))"
+"$\delta = #$ & #, # & #.# & $-$#.# to #.# & #.# & -- & .# & #.#\% & #\",1,7,.015,synthetic:printed/synthetic/screen/1|A/p
+"$\delta = #$ & #, # & #.# & $-$#.# to #.# & #.# & -- & .# & #.#\% & #\",1,8,0.5,synthetic:synthetic/monte_carlo/A|1/declared
+"$\delta = #$ & #, # & #.# & $-$#.# to #.# & #.# & -- & .# & #.#\% & #\",1,10,0.199,synthetic:synthetic/audit/1/B|Delta_P/estimate
+"$\delta = #$ & #, # & #.# & $-$#.# to #.# & #.# & -- & .# & #.#\% & #\",1,11,$-$0.095,synthetic:synthetic/audit/1/B|Delta_P/lower
+"$\delta = #$ & #, # & #.# & $-$#.# to #.# & #.# & -- & .# & #.#\% & #\",1,12,0.493,synthetic:synthetic/audit/1/B|Delta_P/upper
+"$\delta = #$ & #, # & #.# & $-$#.# to #.# & #.# & -- & .# & #.#\% & #\",1,13,0.421,"=0.05 + (v(""synthetic:synthetic/audit/1/B|Delta_P/critical_value"") + 0.8416) * (v(""synthetic:synthetic/audit/1/B|Delta_P/upper"") - v(""synthetic:synthetic/audit/1/B|Delta_P/lower"")) / (2 * v(""synthetic:synthetic/audit/1/B|Delta_P/critical_value""))"
+"$\delta = #$ & #, # & #.# & $-$#.# to #.# & #.# & -- & .# & #.#\% & #\",1,14,0.152,synthetic:synthetic/audit/1/B|Delta_P/true_gap
+"$\delta = #$ & #, # & #.# & $-$#.# to #.# & #.# & -- & .# & #.#\% & #\",1,15,.036,synthetic:printed/synthetic/screen/1|B/p
+"$\delta = #$ & #, # & #.# & $-$#.# to #.# & #.# & -- & .# & #.#\% & #\",1,16,17,synthetic:synthetic/monte_carlo/B|1/declared
+"formal & #, # & #.# & #.# to #.# & #.# & #.# & .# & #\% & #\% & #.# & ",0,9,0,synthetic:synthetic/balanced/monte_carlo/A|formal/declared
+"$\delta = #$ & #, # & #.# & $-$#.# to #.# & #.# & -- & .# & #.#\% & #\",2,1,83,synthetic:synthetic/audit/0/A|Delta_P/eligible_types
+"$\delta = #$ & #, # & #.# & $-$#.# to #.# & #.# & -- & .# & #.#\% & #\",2,2,87,synthetic:synthetic/audit/0/B|Delta_P/eligible_types
+"$\delta = #$ & #, # & #.# & $-$#.# to #.# & #.# & -- & .# & #.#\% & #\",2,3,0.164,synthetic:synthetic/audit/0/A|Delta_P/estimate
+"$\delta = #$ & #, # & #.# & $-$#.# to #.# & #.# & -- & .# & #.#\% & #\",2,4,$-$0.212,synthetic:synthetic/audit/0/A|Delta_P/lower
+"$\delta = #$ & #, # & #.# & $-$#.# to #.# & #.# & -- & .# & #.#\% & #\",2,5,0.541,synthetic:synthetic/audit/0/A|Delta_P/upper
+"$\delta = #$ & #, # & #.# & $-$#.# to #.# & #.# & -- & .# & #.#\% & #\",2,6,0.523,"=0.05 + (v(""synthetic:synthetic/audit/0/A|Delta_P/critical_value"") + 0.8416) * (v(""synthetic:synthetic/audit/0/A|Delta_P/upper"") - v(""synthetic:synthetic/audit/0/A|Delta_P/lower"")) / (2 * v(""synthetic:synthetic/audit/0/A|Delta_P/critical_value""))"
+"$\delta = #$ & #, # & #.# & $-$#.# to #.# & #.# & -- & .# & #.#\% & #\",2,7,.252,synthetic:printed/synthetic/screen/0|A/p
+"$\delta = #$ & #, # & #.# & $-$#.# to #.# & #.# & -- & .# & #.#\% & #\",2,8,1.5,synthetic:synthetic/monte_carlo/A|0/declared
+"$\delta = #$ & #, # & #.# & $-$#.# to #.# & #.# & -- & .# & #.#\% & #\",2,10,0.276,synthetic:synthetic/audit/0/B|Delta_P/estimate
+"$\delta = #$ & #, # & #.# & $-$#.# to #.# & #.# & -- & .# & #.#\% & #\",2,11,$-$0.007,synthetic:synthetic/audit/0/B|Delta_P/lower
+"$\delta = #$ & #, # & #.# & $-$#.# to #.# & #.# & -- & .# & #.#\% & #\",2,12,0.559,synthetic:synthetic/audit/0/B|Delta_P/upper
+"$\delta = #$ & #, # & #.# & $-$#.# to #.# & #.# & -- & .# & #.#\% & #\",2,13,0.405,"=0.05 + (v(""synthetic:synthetic/audit/0/B|Delta_P/critical_value"") + 0.8416) * (v(""synthetic:synthetic/audit/0/B|Delta_P/upper"") - v(""synthetic:synthetic/audit/0/B|Delta_P/lower"")) / (2 * v(""synthetic:synthetic/audit/0/B|Delta_P/critical_value""))"
+"$\delta = #$ & #, # & #.# & $-$#.# to #.# & #.# & -- & .# & #.#\% & #\",2,14,0.157,synthetic:synthetic/audit/0/B|Delta_P/true_gap
+"$\delta = #$ & #, # & #.# & $-$#.# to #.# & #.# & -- & .# & #.#\% & #\",2,15,.023,synthetic:printed/synthetic/screen/0|B/p
+"$\delta = #$ & #, # & #.# & $-$#.# to #.# & #.# & -- & .# & #.#\% & #\",2,16,10.5,synthetic:synthetic/monte_carlo/B|0/declared
+"$\delta = #$ & #, # & -- & -- & -- & -- & -- & #\% & #\% & #.# & #.# t",0,0,9,declared
+"$\delta = #$ & #, # & -- & -- & -- & -- & -- & #\% & #\% & #.# & #.# t",0,1,11,synthetic:synthetic/audit/9/A|Delta_P/eligible_types
+"$\delta = #$ & #, # & -- & -- & -- & -- & -- & #\% & #\% & #.# & #.# t",0,2,11,synthetic:synthetic/audit/9/B|Delta_P/eligible_types
+"$\delta = #$ & #, # & #.# & $-$#.# to #.# & #.# & $-$#.# & .# & #\% & ",0,10,0,synthetic:synthetic/balanced/monte_carlo/A|19/declared
+"$\delta = #$ & #, # & -- & -- & -- & -- & -- & #\% & #\% & #.# & #.# t",0,5,0.147,synthetic:synthetic/audit/9/B|Delta_P/estimate
+"$\delta = #$ & #, # & -- & -- & -- & -- & -- & #\% & #\% & #.# & #.# t",0,6,0.076,synthetic:synthetic/audit/9/B|Delta_P/lower
+"$\delta = #$ & #, # & -- & -- & -- & -- & -- & #\% & #\% & #.# & #.# t",0,7,0.219,synthetic:synthetic/audit/9/B|Delta_P/upper
+"$\delta = #$ & #, # & -- & -- & -- & -- & -- & #\% & #\% & #.# & #.# t",0,8,0.143,"=0.05 + (v(""synthetic:synthetic/audit/9/B|Delta_P/critical_value"") + 0.8416) * (v(""synthetic:synthetic/audit/9/B|Delta_P/upper"") - v(""synthetic:synthetic/audit/9/B|Delta_P/lower"")) / (2 * v(""synthetic:synthetic/audit/9/B|Delta_P/critical_value""))"
+"$\delta = #$ & #, # & -- & -- & -- & -- & -- & #\% & #\% & #.# & #.# t",0,9,0.160,synthetic:synthetic/audit/9/B|Delta_P/true_gap
+"$\delta = #$ & #, # & -- & -- & -- & -- & -- & #\% & #\% & #.# & #.# t",0,10,.001,synthetic:printed/synthetic/screen/9|B/p
+"$\delta = #$ & #, # & -- & -- & -- & -- & -- & #\% & #\% & #.# & #.# t",0,11,84,synthetic:synthetic/monte_carlo/B|9/declared
+A second set of simulations adds a random shift for each of the # deck,0,0,144,survey:survey/design/deck_slots
+A second set of simulations adds a random shift for each of the # deck,0,1,0.020,simulations:simulations/deck_dependence/slot_sd
+A second set of simulations adds a random shift for each of the # deck,0,2,100,declared
+A second set of simulations adds a random shift for each of the # deck,0,3,94,"=min(v(""simulations:simulations/deck_dependence/Delta|0.0|deck/covered""), v(""simulations:simulations/deck_dependence/Delta|0.0|recruiter/covered""), v(""simulations:simulations/deck_dependence/Delta|1.0|deck/covered""), v(""simulations:simulations/deck_dependence/Delta|1.0|recruiter/covered""), v(""simulations:simulations/deck_dependence/Delta_A|0.0|deck/covered""), v(""simulations:simulations/deck_dependence/Delta_A|0.0|recruiter/covered""), v(""simulations:simulations/deck_dependence/Delta_A|1.0|deck/covered""), v(""simulations:simulations/deck_dependence/Delta_A|1.0|recruiter/covered""))"
+A second set of simulations adds a random shift for each of the # deck,0,4,100,declared
+A second set of simulations adds a random shift for each of the # deck,0,7,100,declared
+A second set of simulations adds a random shift for each of the # deck,0,8,80,declared
+A second set of simulations adds a random shift for each of the # deck,0,9,0.21,simulations:simulations/two_level_rule/Delta/mde
+A second set of simulations adds a random shift for each of the # deck,0,10,0.20,simulations:simulations/two_level_rule/Delta_A/mde
+A second set of simulations adds a random shift for each of the # deck,0,11,0.19,simulations:simulations/unbalanced/formal|Delta/mde
+A second set of simulations adds a random shift for each of the # deck,0,12,0.17,simulations:simulations/unbalanced/formal|Delta_A/mde
+A second set of simulations adds a random shift for each of the # deck,0,13,0.05,declared
+A second set of simulations adds a random shift for each of the # deck,0,14,0.10,declared
+"Across arms within cells of equal attributes, untreated natives are in",0,0,0.021,survey:survey/contrast_equal_attributes/estimate
+"Across arms within cells of equal attributes, untreated natives are in",0,1,$-$0.010,survey:survey/contrast_equal_attributes/ci/0
+"Across arms within cells of equal attributes, untreated natives are in",0,2,0.051,survey:survey/contrast_equal_attributes/ci/1
+"Across arms within cells of equal attributes, untreated natives are in",0,3,40,survey:survey/contrast_equal_attributes/cells
+"Across arms within cells of equal attributes, untreated natives are in",0,4,20,survey:survey/contrast_equal_attributes/positive
+Appendix Figure~\ref{fig:tolerance} is the challenger's frontier on th,0,1,0.115,"=0.05 + (v(""synthetic:synthetic/audit/19/A|Delta_P/critical_value"") + 0.8416) * (v(""synthetic:synthetic/audit/19/A|Delta_P/upper"") - v(""synthetic:synthetic/audit/19/A|Delta_P/lower"")) / (2 * v(""synthetic:synthetic/audit/19/A|Delta_P/critical_value""))"
+Appendix Figure~\ref{fig:tolerance} is the challenger's frontier on th,0,2,0.116,synthetic:synthetic/audit/39/A|Delta_P/lower
+Appendix Figure~\ref{fig:tolerance} is the challenger's frontier on th,0,3,0.012,synthetic:synthetic/audit/19/A|Delta_P/estimate
+Appendix Figure~\ref{fig:tolerance} is the challenger's frontier on th,0,5,0.187,"=0.05 + (v(""synthetic:synthetic/audit/4/B|Delta_P/critical_value"") + 0.8416) * (v(""synthetic:synthetic/audit/4/B|Delta_P/upper"") - v(""synthetic:synthetic/audit/4/B|Delta_P/lower"")) / (2 * v(""synthetic:synthetic/audit/4/B|Delta_P/critical_value""))"
+Appendix Figure~\ref{fig:tolerance} is the challenger's frontier on th,0,6,0.076,synthetic:synthetic/audit/9/B|Delta_P/lower
+Appendix Figure~\ref{fig:tolerance} is the challenger's frontier on th,0,7,0.154,synthetic:synthetic/audit/4/B|Delta_P/true_gap
+"As a check that the tolerance machinery runs on the survey, the substa",0,1,"5,729",survey:survey/caliper/pairs
+"As a check that the tolerance machinery runs on the survey, the substa",0,2,"11,458",survey:survey/caliper/matched_units
+"As a check that the tolerance machinery runs on the survey, the substa",0,3,"15,036",survey:survey/design/vignettes
+"As a check that the tolerance machinery runs on the survey, the substa",0,4,95,survey:survey/caliper/share_migrant_among_discarded
+"As a check that the tolerance machinery runs on the survey, the substa",0,5,0.350,survey:survey/caliper/Delta
+"As a check that the tolerance machinery runs on the survey, the substa",0,6,0.244,survey:survey/caliper/Delta_A
+"Balanced on the score and referral, the formal $\Delta_{P,\mathrm{b}}$",0,1,$-$0.123,synthetic:synthetic/balanced/released/formal|A/Delta_P_b/lower
+"Balanced on the score and referral, the formal $\Delta_{P,\mathrm{b}}$",0,2,$-$0.034,synthetic:synthetic/balanced/released/formal|A/Delta_P_b/upper
+"Balanced on the score and referral, the formal $\Delta_{P,\mathrm{b}}$",0,3,0.037,synthetic:synthetic/balanced/released/formal|B/Delta_P_b/estimate
+"Balanced on the score and referral, the formal $\Delta_{P,\mathrm{b}}$",0,4,$-$0.006,synthetic:synthetic/balanced/released/formal|B/Delta_P_b/lower
+"Balanced on the score and referral, the formal $\Delta_{P,\mathrm{b}}$",0,5,0.081,synthetic:synthetic/balanced/released/formal|B/Delta_P_b/upper
+"Balanced on the score and referral, the formal $\Delta_{P,\mathrm{b}}$",0,6,0,"=200 * v(""synthetic:synthetic/balanced/monte_carlo/A|formal/declared"")"
+"Balanced on the score and referral, the formal $\Delta_{P,\mathrm{b}}$",0,7,2,"=200 * v(""synthetic:synthetic/balanced/monte_carlo/B|formal/declared"")"
+"Balanced on the score and referral, the formal $\Delta_{P,\mathrm{b}}$",0,8,200,declared
+"Balanced on the score and referral, the formal $\Delta_{P,\mathrm{b}}$",0,13,0,declared
+"Balanced on the score and referral, the formal $\Delta_{P,\mathrm{b}}$",0,14,0,"=200 * v(""synthetic:synthetic/balanced/monte_carlo/A|19/declared"")"
+"Balanced on the score and referral, the formal $\Delta_{P,\mathrm{b}}$",0,15,0,"=200 * v(""synthetic:synthetic/balanced/monte_carlo/A|9/declared"")"
+"Balanced on the score and referral, the formal $\Delta_{P,\mathrm{b}}$",0,16,2,"=200 * v(""synthetic:synthetic/balanced/monte_carlo/A|4/declared"")"
+"Balanced on the score and referral, the formal $\Delta_{P,\mathrm{b}}$",0,17,2,"=200 * v(""synthetic:synthetic/balanced/monte_carlo/A|1/declared"")"
+"Balanced on the score and referral, the formal $\Delta_{P,\mathrm{b}}$",0,18,2,"=200 * v(""synthetic:synthetic/balanced/monte_carlo/A|0/declared"")"
+"Balanced on the score and referral, the formal $\Delta_{P,\mathrm{b}}$",0,19,200,declared
+"Balanced on the score and referral, the formal $\Delta_{P,\mathrm{b}}$",0,20,183,"=200 * v(""synthetic:synthetic/balanced/monte_carlo/B|19/declared"")"
+"Balanced on the score and referral, the formal $\Delta_{P,\mathrm{b}}$",0,24,26,"=200 * v(""synthetic:synthetic/balanced/monte_carlo/B|0/declared"")"
+"Balanced on the score and referral, the formal $\Delta_{P,\mathrm{b}}$",0,25,$-$0.041,synthetic:printed/synthetic/comparison/A/pooled_contrast_equal_score/0
+"Balanced on the score and referral, the formal $\Delta_{P,\mathrm{b}}$",0,26,$-$0.075,synthetic:printed/synthetic/comparison/A/pooled_contrast_equal_score/1
+"Balanced on the score and referral, the formal $\Delta_{P,\mathrm{b}}$",0,27,$-$0.010,synthetic:printed/synthetic/comparison/A/pooled_contrast_equal_score/2
+"Balanced on the score and referral, the formal $\Delta_{P,\mathrm{b}}$",0,28,0.033,synthetic:printed/synthetic/comparison/B/pooled_contrast_equal_score/0
+"Balanced on the score and referral, the formal $\Delta_{P,\mathrm{b}}$",0,29,$-$0.004,synthetic:printed/synthetic/comparison/B/pooled_contrast_equal_score/1
+"Balanced on the score and referral, the formal $\Delta_{P,\mathrm{b}}$",0,30,0.072,synthetic:printed/synthetic/comparison/B/pooled_contrast_equal_score/2
+"Balanced on the score and referral, the formal $\Delta_{P,\mathrm{b}}$",0,0,$-$0.079,synthetic:synthetic/balanced/released/formal|A/Delta_P_b/estimate
+Because the additive model rewards the qualification equally in every ,0,0,5,declared
+Because the additive model rewards the qualification equally in every ,0,2,100,declared
+Because the additive model rewards the qualification equally in every ,0,5,0.05,declared
+Because the additive model rewards the qualification equally in every ,0,6,0.10,declared
+Because the additive model rewards the qualification equally in every ,0,7,3,"=100 * v(""simulations:simulations/slot_sd_sensitivity/0.05|D (p <= .05)/deck"")"
+Because the additive model rewards the qualification equally in every ,0,8,6,"=100 * v(""simulations:simulations/slot_sd_sensitivity/0.1|D (p <= .05)/deck"")"
+Because the additive model rewards the qualification equally in every ,0,9,100,declared
+Because the additive model rewards the qualification equally in every ,0,12,.240,survey:survey/table2/formal/p_D
+Because the additive model rewards the qualification equally in every ,0,13,0.072,survey:survey/equal_returns_within_country/return_by_country/Germany
+Because the additive model rewards the qualification equally in every ,0,14,0.185,survey:survey/equal_returns_within_country/return_by_country/Norway
+\paragraph{Origin gap at equal attributes (exploratory).} Before types,0,0,0.630,survey:survey/rates_by_origin/native
+\paragraph{Origin gap at equal attributes (exploratory).} Before types,0,1,0.457,survey:survey/rates_by_origin/Ukrainian
+\paragraph{Origin gap at equal attributes (exploratory).} Before types,0,2,0.428,survey:survey/rates_by_origin/other ethnic group
+"The planned pooled contrast, untreated natives against treated migrant",0,0,0.075,survey:survey/pooled_contrast/all migrants/recruiter/estimate
+"The planned pooled contrast, untreated natives against treated migrant",0,1,0.053,survey:survey/pooled_contrast/all migrants/recruiter/lo
+"The planned pooled contrast, untreated natives against treated migrant",0,2,0.097,survey:survey/pooled_contrast/all migrants/recruiter/hi
+"The planned pooled contrast, untreated natives against treated migrant",0,3,0.047,survey:survey/pooled_contrast/all migrants/deck/lo
+"The planned pooled contrast, untreated natives against treated migrant",0,4,0.102,survey:survey/pooled_contrast/all migrants/deck/hi
+"Before any types are formed, a degree raises employment by #.# overall",0,0,0.102,census:census/degree/estimate
+"Before any types are formed, a degree raises employment by #.# overall",0,1,$-$0.064,census:census/pooled/estimate
+"Before any types are formed, a degree raises employment by #.# overall",0,2,$-$0.069,census:census/pooled/lo
+"Before any types are formed, a degree raises employment by #.# overall",0,3,$-$0.059,census:census/pooled/hi
+"Before any types are formed, a degree raises employment by #.# overall",0,4,0.109,census:census/marital_imbalance
+"Before any types are formed, a degree raises employment by #.# overall",0,5,"222,171",census:census/sample/persons
+"Before any types are formed, a degree raises employment by #.# overall",0,6,46,census:printed/census/bottom_sets/lam
+"Before any types are formed, a degree raises employment by #.# overall",0,7,13,census:printed/census/bottom_sets/y0
+"Before any types are formed, a degree raises employment by #.# overall",0,8,60,census:printed/census/formal_types
+Declaration & Types & $\Delta_P$ & Simultaneous #\% & Det. & True & $p,0,0,95,declared
+Declaration & Types & $\Delta_P$ & Simultaneous #\% & Det. & True & $p,0,1,95,declared
+"Every setting the rule depends on is registered before estimation, and",0,0,80,declared
+Formal EOP & # & #.# [$-$#.#]$^{\ddagger}$ & #.# [$-$#.#]$^{\ddagger}$,0,1,0.128,survey:survey/table2/formal/balanced_recruiter/Delta_b/estimate
+Formal EOP & # & #.# [$-$#.#]$^{\ddagger}$ & #.# [$-$#.#]$^{\ddagger}$,0,2,$-$0.17,survey:survey/table2/formal/balanced_recruiter/Delta_b/lower
+Formal EOP & # & #.# [$-$#.#]$^{\ddagger}$ & #.# [$-$#.#]$^{\ddagger}$,0,3,0.128,survey:survey/table2/formal/balanced_recruiter/Delta_P_b/estimate
+Formal EOP & # & #.# [$-$#.#]$^{\ddagger}$ & #.# [$-$#.#]$^{\ddagger}$,0,4,$-$0.07,survey:survey/table2/formal/balanced_recruiter/Delta_P_b/lower
+Formal EOP & # & #.# [$-$#.#]$^{\ddagger}$ & #.# [$-$#.#]$^{\ddagger}$,0,5,0.212,survey:survey/table2/formal/interval_recruiter/Delta/estimate
+Formal EOP & # & #.# [$-$#.#]$^{\ddagger}$ & #.# [$-$#.#]$^{\ddagger}$,0,6,0.12,survey:survey/table2/formal/interval_deck/Delta/lower
+Formal EOP & # & #.# [$-$#.#]$^{\ddagger}$ & #.# [$-$#.#]$^{\ddagger}$,0,7,0.170,survey:survey/table2/formal/interval_recruiter/Delta_A/estimate
+Formal EOP & # & #.# [$-$#.#]$^{\ddagger}$ & #.# [$-$#.#]$^{\ddagger}$,0,8,0.045,survey:survey/table2/formal/interval_deck/Delta_A/lower
+Formal EOP & # & #.# [$-$#.#]$^{\ddagger}$ & #.# [$-$#.#]$^{\ddagger}$,0,9,0.0034,survey:survey/table2/formal/D
+Formal EOP & # & #.# [$-$#.#]$^{\ddagger}$ & #.# [$-$#.#]$^{\ddagger}$,0,10,.014,survey:survey/equal_returns_test/formal|deck/p
+Formal EOP & # & #.# [$-$#.#]$^{\ddagger}$ & #.# [$-$#.#]$^{\ddagger}$,0,11,0.0018,survey:survey/equal_returns_within_country/formal|deck/D
+Formal EOP & # & #.# [$-$#.#]$^{\ddagger}$ & #.# [$-$#.#]$^{\ddagger}$,0,12,.18,survey:survey/equal_returns_within_country/formal|deck/p
+Formal EOP & # & #.# [$-$#.#]$^{\ddagger}$ & #.# [$-$#.#]$^{\ddagger}$,0,13,0.005,survey:survey/table2/formal/lam_R
+Formal EOP & # & #.# [$-$#.#]$^{\ddagger}$ & #.# [$-$#.#]$^{\ddagger}$,0,14,0.280,survey:survey/table2/formal/y0_M
+"Formal, $\Delta$ & native women, DE (#.#, #) & men of another ethnic g",0,0,0.668,survey:survey/pairs/formal|Delta/y0
+"Formal, $\Delta$ & native women, DE (#.#, #) & men of another ethnic g",0,1,368,survey:survey/pairs/formal|Delta/n0
+"Formal, $\Delta$ & native women, DE (#.#, #) & men of another ethnic g",0,2,0.457,survey:survey/pairs/formal|Delta/y1
+"Formal, $\Delta$ & native women, DE (#.#, #) & men of another ethnic g",0,3,394,survey:survey/pairs/formal|Delta/n1
+"Formal, $\Delta$ & native women, DE (#.#, #) & men of another ethnic g",0,4,0.212,survey:survey/table2/formal/interval_recruiter/Delta/estimate
+"Formal, $\Delta$ & native women, DE (#.#, #) & men of another ethnic g",0,5,0.091,survey:survey/table2/formal/interval_recruiter/Delta/lower
+"Formal, $\Delta$ & native women, DE (#.#, #) & men of another ethnic g",0,6,0.332,survey:survey/table2/formal/interval_recruiter/Delta/upper
+"Formal, $\Delta_P$ & native women, DE (#.#, #) & women of another ethn",0,0,0.668,survey:survey/pairs/formal|Delta_A/y0
+"Formal, $\Delta_P$ & native women, DE (#.#, #) & women of another ethn",0,1,368,survey:survey/pairs/formal|Delta_A/n0
+"Formal, $\Delta_P$ & native women, DE (#.#, #) & women of another ethn",0,2,0.499,survey:survey/pairs/formal|Delta_A/y1
+"Formal, $\Delta_P$ & native women, DE (#.#, #) & women of another ethn",0,3,367,survey:survey/pairs/formal|Delta_A/n1
+"Formal, $\Delta_P$ & native women, DE (#.#, #) & women of another ethn",0,4,0.170,survey:survey/table2/formal/interval_recruiter/Delta_A/estimate
+"Formal, $\Delta_P$ & native women, DE (#.#, #) & women of another ethn",0,5,0.054,survey:survey/table2/formal/interval_recruiter/Delta_A/lower
+"Formal, $\Delta_P$ & native women, DE (#.#, #) & women of another ethn",0,6,0.286,survey:survey/table2/formal/interval_recruiter/Delta_A/upper
+"Grid, gap & Advantaged type, untreated ($\bar{y}_#$, $n$) & Disadvanta",0,0,95,declared
+In census microdata from the # American Community Survey for Californi,0,0,0.055,"census:census/demonstration/formal/balanced, English 2 levels x married/Delta_b/estimate"
+In census microdata from the # American Community Survey for Californi,0,1,$-$0.041,"census:census/demonstration/formal/balanced, English 2 levels x married/Delta_b/lower"
+In census microdata from the # American Community Survey for Californi,0,2,0.151,"census:census/demonstration/formal/balanced, English 2 levels x married/Delta_b/upper"
+In census microdata from the # American Community Survey for Californi,0,10,0.18,census:census/years_sweep/19/Delta
+In census microdata from the # American Community Survey for Californi,0,11,0.63,census:census/years_sweep/1/Delta
+In synthetic data with known potential outcomes and parameters of our ,0,0,"10,000",declared
+In synthetic data with known potential outcomes and parameters of our ,0,3,100,declared
+In synthetic data with known potential outcomes and parameters of our ,0,4,0.07,synthetic:printed/synthetic/true_average_return
+Inference & decision rule for $\Delta$ and $\Delta_P$: simultaneous in,0,0,"1,000",declared
+Inference & decision rule for $\Delta$ and $\Delta_P$: simultaneous in,0,1,"1,000",declared
+On the formal grid both markets show an unbalanced origin-specific gap,0,0,0.234,synthetic:synthetic/audit/formal/A|Delta_P/estimate
+On the formal grid both markets show an unbalanced origin-specific gap,0,1,0.334,synthetic:synthetic/audit/formal/B|Delta_P/estimate
+On the formal grid both markets show an unbalanced origin-specific gap,0,2,$-$0.079,synthetic:synthetic/balanced/released/formal|A/Delta_P_b/estimate
+On the formal grid both markets show an unbalanced origin-specific gap,0,5,200,declared
+On the formal grid both markets show an unbalanced origin-specific gap,0,6,0.037,synthetic:synthetic/balanced/released/formal|B/Delta_P_b/estimate
+On the formal grid both markets show an unbalanced origin-specific gap,0,9,0.158,synthetic:synthetic/balanced/released/19|B/Delta_P_b/estimate
+On the formal grid both markets show an unbalanced origin-specific gap,0,10,0.148,synthetic:synthetic/balanced/released/9|B/Delta_P_b/estimate
+On the formal grid both markets show an unbalanced origin-specific gap,0,11,0.160,synthetic:synthetic/balanced/released/19|B/Delta_P_b/true_gap
+On the formal grid both markets show an unbalanced origin-specific gap,0,12,0.159,synthetic:synthetic/balanced/released/9|B/Delta_P_b/true_gap
+On the formal grid both markets show an unbalanced origin-specific gap,0,13,183,"=200 * v(""synthetic:synthetic/balanced/monte_carlo/B|19/declared"")"
+On the formal grid both markets show an unbalanced origin-specific gap,0,14,165,"=200 * v(""synthetic:synthetic/balanced/monte_carlo/B|9/declared"")"
+On the formal grid both markets show an unbalanced origin-specific gap,0,15,200,declared
+On the formal grid both markets show an unbalanced origin-specific gap,0,16,184,"=200 * v(""synthetic:synthetic/monte_carlo/B|19/declared"")"
+On the formal grid both markets show an unbalanced origin-specific gap,0,17,168,"=200 * v(""synthetic:synthetic/monte_carlo/B|9/declared"")"
+"Over all pairs of types that differ in origin, which may also differ i",0,0,0.72,"=int(100 * min(v(""synthetic:synthetic/audit/39/A|Delta/estimate""), v(""synthetic:synthetic/audit/39/B|Delta/estimate""), v(""synthetic:synthetic/audit/19/A|Delta/estimate""), v(""synthetic:synthetic/audit/19/B|Delta/estimate""), v(""synthetic:synthetic/audit/9/A|Delta/estimate""), v(""synthetic:synthetic/audit/9/B|Delta/estimate""), v(""synthetic:synthetic/audit/4/A|Delta/estimate""), v(""synthetic:synthetic/audit/4/B|Delta/estimate""), v(""synthetic:synthetic/audit/1/A|Delta/estimate""), v(""synthetic:synthetic/audit/1/B|Delta/estimate""), v(""synthetic:synthetic/audit/0/A|Delta/estimate""), v(""synthetic:synthetic/audit/0/B|Delta/estimate""))) / 100"
+"Over all pairs of types that differ in origin, which may also differ i",0,1,.381,synthetic:printed/synthetic/screen/formal|A/p
+"Over all pairs of types that differ in origin, which may also differ i",0,3,.015,synthetic:printed/synthetic/screen/1|A/p
+"Primary rules & $D$ (formal), $\theta_{\mathrm{R}}$ and the untreated-",0,1,0.075,survey:survey/pooled_contrast/all migrants/recruiter/estimate
+"Quantities & $n_{\min} = #$ per arm, $\eta = #.#$, $\alpha = .#$ \\",0,1,0.05,declared
+"Quantities & $n_{\min} = #$ per arm, $\eta = #.#$, $\alpha = .#$ \\",0,2,.05,declared
+Recruiters state on a scale from # to # how likely they would be to in,0,3,0.505,survey:survey/design/invitation_rate
+"Second, the declaration determines what the data can support. The gap ",0,0,0.21,simulations:simulations/two_level_rule/Delta/mde
+"Second, the declaration determines what the data can support. The gap ",0,1,0.45,simulations:simulations/unbalanced/substantive|Delta/mde
+Substantive$^{\dagger}$ & # & n.i. & n.i. & n.i. & n.i. & n.i. & n.i. ,0,0,144,survey:delta_pc/delta_pc/substantive/eligible_types
+"Substantive, $\Delta$ & native women, DE, host credential, C#, child (",0,0,0.704,survey:survey/pairs/substantive|Delta/y0
+"Substantive, $\Delta$ & native women, DE, host credential, C#, child (",0,1,189,survey:survey/pairs/substantive|Delta/n0
+"Substantive, $\Delta$ & native women, DE, host credential, C#, child (",0,2,0.296,survey:survey/pairs/substantive|Delta/y1
+"Substantive, $\Delta$ & native women, DE, host credential, C#, child (",0,3,27,survey:survey/pairs/substantive|Delta/n1
+"Substantive, $\Delta$ & native women, DE, host credential, C#, child (",0,4,0.407,survey:survey/table2/substantive/interval_recruiter/Delta/estimate
+"Substantive, $\Delta$ & native women, DE, host credential, C#, child (",0,5,$-$0.014,survey:survey/table2/substantive/interval_recruiter/Delta/lower
+"Substantive, $\Delta$ & native women, DE, host credential, C#, child (",0,6,0.829,survey:survey/table2/substantive/interval_recruiter/Delta/upper
+"Substantive, $\Delta_P$ & native men, RO, host credential, C#, child (",0,0,0.600,survey:survey/pairs/substantive|Delta_A/y0
+"Substantive, $\Delta_P$ & native men, RO, host credential, C#, child (",0,1,155,survey:survey/pairs/substantive|Delta_A/n0
+"Substantive, $\Delta_P$ & native men, RO, host credential, C#, child (",0,2,0.296,survey:survey/pairs/substantive|Delta_A/y1
+"Substantive, $\Delta_P$ & native men, RO, host credential, C#, child (",0,3,27,survey:survey/pairs/substantive|Delta_A/n1
+"Substantive, $\Delta_P$ & native men, RO, host credential, C#, child (",0,4,0.304,survey:survey/table2/substantive/interval_recruiter/Delta_A/estimate
+"Substantive, $\Delta_P$ & native men, RO, host credential, C#, child (",0,5,$-$0.064,survey:survey/table2/substantive/interval_recruiter/Delta_A/lower
+"Substantive, $\Delta_P$ & native men, RO, host credential, C#, child (",0,6,0.672,survey:survey/table2/substantive/interval_recruiter/Delta_A/upper
+Table~\ref{tab:synthetic} gives the values behind Figure~\ref{fig:tole,0,0,3.4,synthetic:synthetic/audit/0/A|Delta_P/share_uncovered
+Table~\ref{tab:synthetic} gives the values behind Figure~\ref{fig:tole,0,1,2.7,synthetic:synthetic/audit/0/B|Delta_P/share_uncovered
+Table~\ref{tab:synthetic} gives the values behind Figure~\ref{fig:tole,0,3,"2,500","=round(v(""synthetic:synthetic/audit/formal/A|Delta_P/median_smaller_arm""), -2)"
+Table~\ref{tab:synthetic} gives the values behind Figure~\ref{fig:tole,0,4,50,synthetic:synthetic/audit/0/A|Delta_P/median_smaller_arm
+Table~\ref{tab:synthetic} gives the values behind Figure~\ref{fig:tole,0,5,16.0,synthetic:synthetic/audit/formal/A|Delta_P/score_difference_in_pair
+Table~\ref{tab:synthetic} gives the values behind Figure~\ref{fig:tole,0,6,11.5,synthetic:synthetic/audit/39/A|Delta_P/score_difference_in_pair
+Table~\ref{tab:synthetic} gives the values behind Figure~\ref{fig:tole,0,8,4.4,synthetic:synthetic/audit/19/A|Delta_P/score_difference_in_pair
+Table~\ref{tab:synthetic} gives the values behind Figure~\ref{fig:tole,0,10,0.1,"=0.1 if max(v(""synthetic:synthetic/audit/4/A|Delta_P/score_difference_in_pair""), v(""synthetic:synthetic/audit/1/A|Delta_P/score_difference_in_pair""), v(""synthetic:synthetic/audit/0/A|Delta_P/score_difference_in_pair"")) < 0.1 else None"
+"Every shared cell of the survey holds at least # units on each side, s",0,1,60,survey:printed/survey/share_pairs_without_shared_cell/disadvantaged_both_arms
+"Every shared cell of the survey holds at least # units on each side, s",0,3,24,survey:survey/table2/formal/balanced_recruiter/median_coverage_of_pairs
+"Every shared cell of the survey holds at least # units on each side, s",0,4,100,declared
+"Every shared cell of the survey holds at least # units on each side, s",0,5,400,declared
+"Every shared cell of the survey holds at least # units on each side, s",0,6,99.3,simulations:simulations/balanced/Delta_b/coverage
+"Every shared cell of the survey holds at least # units on each side, s",0,7,98.6,simulations:simulations/balanced/Delta_P_b/coverage
+"Every shared cell of the survey holds at least # units on each side, s",0,8,80,declared
+"Every shared cell of the survey holds at least # units on each side, s",0,9,0.34,simulations:simulations/balanced/Delta_b/mde
+"Every shared cell of the survey holds at least # units on each side, s",0,10,0.30,simulations:simulations/balanced/Delta_P_b/mde
+"Every shared cell of the survey holds at least # units on each side, s",0,11,0.19,simulations:simulations/unbalanced/formal|Delta/mde
+"Every shared cell of the survey holds at least # units on each side, s",0,12,0.17,simulations:simulations/unbalanced/formal|Delta_A/mde
+"Every shared cell of the survey holds at least # units on each side, s",0,13,0.070,survey:survey/description/pooled/Ukrainian/estimate
+"Every shared cell of the survey holds at least # units on each side, s",0,14,0.047,survey:survey/description/pooled/Ukrainian/lo
+"Every shared cell of the survey holds at least # units on each side, s",0,15,0.095,survey:survey/description/pooled/Ukrainian/hi
+"The demonstrations bring out three themes. First, the declaration dete",0,0,0.212,survey:survey/table2/formal/Delta
+The imbalance of an agency covariate reported in Section~\ref{sec:esti,0,0,0.02,survey:survey/selection/imbalance/formal|partnership
+The imbalance of an agency covariate reported in Section~\ref{sec:esti,0,1,0.04,survey:survey/selection/imbalance/formal|referral
+The imbalance of an agency covariate reported in Section~\ref{sec:esti,0,2,0.006,survey:survey/selection/additive_mean
+The imbalance of an agency covariate reported in Section~\ref{sec:esti,0,3,0.014,survey:survey/selection/additive_max
+The imbalance of an agency covariate reported in Section~\ref{sec:esti,0,4,0.13,survey:survey/selection/bound_mean
+The imbalance of an agency covariate reported in Section~\ref{sec:esti,0,5,0.21,survey:survey/selection/bound_max
+"The permutation screen asks a different question, whether the audited ",0,3,400,survey:printed/survey/permutation_cells/cells
+"The permutation screen asks a different question, whether the audited ",0,4,36,survey:printed/survey/permutation_cells/share_in_multi
+"Third, the partition has a legal reading (Appendix Table~\ref{tab:lega",0,0,0.173,survey:survey/origin_equal_attributes/estimate
+"We use the harmonised factorial survey of \citet{buttler#hiring}, rele",0,0,4.0,label
+"We use the harmonised factorial survey of \citet{buttler#hiring}, rele",0,1,"2,506",survey:survey/design/recruiters
+"We use the harmonised factorial survey of \citet{buttler#hiring}, rele",0,2,"15,036",survey:survey/design/vignettes
+\Description{Challenger's frontier for the survey. Two panels for Delt,0,1,6,survey_robustness:ladder/summary/Delta/passes
+\Description{Dot-and-whisker plot of three formal survey gaps for the ,0,0,95,declared
+"\Description{Two dot plots, market A on the left and market B on the r",0,6,95,declared
+"\Description{Two dot plots, market A on the left and market B on the r",0,7,0.05,declared
+"\Description{Two dot plots, market A on the left and market B on the r",0,8,200,declared
+"\Description{Two dot plots, market A on the left and market B on the r",0,9,0.23,synthetic:synthetic/audit/formal/A|Delta_P/estimate
+"\Description{Two dot plots, market A on the left and market B on the r",0,11,0.15,synthetic:synthetic/audit/39/A|Delta_P/estimate
+"\Description{Two dot plots, market A on the left and market B on the r",0,12,100,synthetic:synthetic/monte_carlo/A|formal/declared
+"\Description{Two dot plots, market A on the left and market B on the r",0,20,1.5,"=max(v(""synthetic:synthetic/monte_carlo/A|19/declared""), v(""synthetic:synthetic/monte_carlo/A|4/declared""), v(""synthetic:synthetic/monte_carlo/A|1/declared""), v(""synthetic:synthetic/monte_carlo/A|0/declared""))"
+"\Description{Two dot plots, market A on the left and market B on the r",0,21,0.33,synthetic:synthetic/audit/formal/B|Delta_P/estimate
+"\Description{Two dot plots, market A on the left and market B on the r",0,23,0.27,synthetic:synthetic/audit/39/B|Delta_P/estimate
+"\Description{Two dot plots, market A on the left and market B on the r",0,26,0.15,synthetic:synthetic/audit/9/B|Delta_P/estimate
+"\Description{Two dot plots, market A on the left and market B on the r",0,27,0.16,synthetic:synthetic/audit/19/B|Delta_P/true_gap
+"\Description{Two dot plots, market A on the left and market B on the r",0,28,92,"=100 * v(""synthetic:synthetic/monte_carlo/B|19/declared"")"
+"\Description{Two dot plots, market A on the left and market B on the r",0,29,84,synthetic:synthetic/monte_carlo/B|9/declared
+"\Description{Two dot plots, market A on the left and market B on the r",0,33,41,"=100 * v(""synthetic:synthetic/monte_carlo/B|4/declared"")"
+"\Description{Two dot plots, market A on the left and market B on the r",0,34,17,"=100 * v(""synthetic:synthetic/monte_carlo/B|1/declared"")"
+"\Description{Two dot plots, market A on the left and market B on the r",0,35,10.5,synthetic:synthetic/monte_carlo/B|0/declared
+\caption{An interpretive mapping from the protocol's outputs to the st,0,0,"2,506",survey:survey/design/recruiters
+\caption{Challenger's frontier for the survey (recruiter rule only). T,0,1,95,declared
+\caption{Challenger's frontier for the survey (recruiter rule only). T,0,2,0.05,declared
+\caption{Challenger's frontier on the synthetic data (Section~\ref{sec,0,2,95,declared
+\caption{Challenger's frontier on the synthetic data (Section~\ref{sec,0,3,200,declared
+\caption{Formal survey gaps at the pairs the audit selects on the form,0,0,95,declared
+\caption{Formal survey gaps at the pairs the audit selects on the form,0,1,0.05,declared
+\caption{The pairs of types that attain the dominance gaps of Table~\r,0,0,0.128,survey:survey/table2/formal/balanced_recruiter/Delta_b/estimate
+\caption{The synthetic worked example (Section~\ref{sec:synthetic} and,0,1,95,declared
+\caption{The synthetic worked example (Section~\ref{sec:synthetic} and,0,2,"1,000",declared
+\caption{The synthetic worked example (Section~\ref{sec:synthetic} and,0,3,0.84,declared
+\caption{The synthetic worked example (Section~\ref{sec:synthetic} and,0,4,"1,000",declared
+\caption{The synthetic worked example (Section~\ref{sec:synthetic} and,0,5,200,declared
+\caption{The synthetic worked example (Section~\ref{sec:synthetic} and,0,6,0.5,=1 / 200
+\caption{The synthetic worked example (Section~\ref{sec:synthetic} and,0,8,0.299,synthetic:synthetic/monte_carlo/B|0/mean_estimate
+\caption{The synthetic worked example (Section~\ref{sec:synthetic} and,0,9,0.122,synthetic:synthetic/monte_carlo/B|0/mean_true_at_pair
+\caption{Verdicts under the formal and the substantive worldview (raw ,0,0,95,declared
+\caption{Verdicts under the formal and the substantive worldview (raw ,0,1,0.05,declared
+"\emph{The ordering margin can reverse (a).} Take $\eta = #.#$, one con",0,0,0.05,example
+"\emph{The ordering margin can reverse (a).} Take $\eta = #.#$, one con",0,1,0.6,example
+"\emph{The ordering margin can reverse (a).} Take $\eta = #.#$, one con",0,2,0.65,example
+"\emph{The ordering margin can reverse (a).} Take $\eta = #.#$, one con",0,3,0.2,example
+"\emph{The ordering margin can reverse (a).} Take $\eta = #.#$, one con",0,4,0.35,example
+"\emph{The ordering margin can reverse (a).} Take $\eta = #.#$, one con",0,5,0.6,example
+"\emph{The ordering margin can reverse (a).} Take $\eta = #.#$, one con",0,6,0.5,example
+"\emph{The ordering margin can reverse (a).} Take $\eta = #.#$, one con",0,7,0.4,example
+"\emph{The ordering margin can reverse (a).} Take $\eta = #.#$, one con",0,8,0.1,example
+"\emph{The ordering margin can reverse (a).} Take $\eta = #.#$, one con",0,9,0.6,example
+"\emph{The ordering margin can reverse (a).} Take $\eta = #.#$, one con",0,10,0.4,example
+"\emph{The ordering margin can reverse (a).} Take $\eta = #.#$, one con",0,11,0.2,example
+"\emph{The ordering margin can reverse (a).} Take $\eta = #.#$, one con",0,12,0.05,example
+"\emph{The ordering margin can reverse (a).} Take $\eta = #.#$, one con",0,13,0.6,example
+"\emph{The ordering margin can reverse (a).} Take $\eta = #.#$, one con",0,14,0.6,example
+"\emph{The ordering margin can reverse (a).} Take $\eta = #.#$, one con",0,17,"4,000",declared
+"\emph{The ordering margin can reverse (a).} Take $\eta = #.#$, one con",0,18,"2,151",simulations:simulations/lemma_check/b_checked
+"\emph{The ordering margin can reverse (a).} Take $\eta = #.#$, one con",0,19,"2,000",simulations:simulations/lemma_check/c_checked
+"\emph{The ordering margin can reverse (a).} Take $\eta = #.#$, one con",0,20,0.5,simulations:simulations/lemma_check/margin_reversal_share
+"\paragraph{A worked verdict.} In Germany, untreated native women are i",0,0,0.668,survey:survey/pairs/formal|Delta/y0
+"\paragraph{A worked verdict.} In Germany, untreated native women are i",0,1,0.499,survey:survey/pairs/formal|Delta_A/y1
+"\paragraph{A worked verdict.} In Germany, untreated native women are i",0,2,0.170,survey:survey/table2/formal/interval_recruiter/Delta_A/estimate
+"\paragraph{A worked verdict.} In Germany, untreated native women are i",0,3,25,survey:survey/worked_example/coverage
+"\paragraph{A worked verdict.} In Germany, untreated native women are i",0,4,0.666,survey:survey/worked_example/balanced_y0_advantaged
+"\paragraph{A worked verdict.} In Germany, untreated native women are i",0,5,0.538,survey:survey/worked_example/balanced_y1_disadvantaged
+"\paragraph{A worked verdict.} In Germany, untreated native women are i",0,6,0.128,survey:survey/table2/formal/balanced_recruiter/Delta_P_b/estimate
+"\paragraph{A worked verdict.} In Germany, untreated native women are i",0,7,$-$0.071,survey:survey/table2/formal/balanced_recruiter/Delta_P_b/lower
+"\paragraph{A worked verdict.} In Germany, untreated native women are i",0,8,0.328,survey:survey/table2/formal/balanced_recruiter/Delta_P_b/upper
+"\paragraph{Data and declarations.} The sample comprises #,# adults age",0,0,"222,171",census:census/sample/persons
+"\paragraph{Data and declarations.} The sample comprises #,# adults age",0,3,"139,528",census:census/sample/households
+"\paragraph{Data and declarations.} The sample comprises #,# adults age",0,4,20,census:printed/census/dropped
+\paragraph{Data-generating process.} The data set of Section~\ref{sec:,0,0,"20,000",declared
+\paragraph{Data-generating process.} The data set of Section~\ref{sec:,0,1,0.4,declared
+\paragraph{Data-generating process.} The data set of Section~\ref{sec:,0,9,100,declared
+\paragraph{Data-generating process.} The data set of Section~\ref{sec:,0,10,0.4,declared
+"\paragraph{Declarations and inference.} The context is the market, ori",0,3,0.05,declared
+"\paragraph{Declarations and inference.} The context is the market, ori",0,4,"1,000",declared
+"\paragraph{Declarations and inference.} The context is the market, ori",0,6,88,synthetic:printed/synthetic/share_exchangeable
+"\paragraph{Declarations and inference.} The context is the market, ori",0,7,200,declared
+"\paragraph{Declarations and inference.} The context is the market, ori",0,9,200,declared
+"\paragraph{Declarations and inference.} The context is the market, ori",0,10,500,declared
+\paragraph{Design guidance for factorial surveys.} The design is a Res,0,0,144,survey:survey/design/deck_slots
+\paragraph{Design guidance for factorial surveys.} The design is a Res,0,1,124,survey:survey/design/distinct_profiles
+\paragraph{Design guidance for factorial surveys.} The design is a Res,0,2,288,survey:survey/design/combinations_allowed
+\paragraph{Design guidance for factorial surveys.} The design is a Res,0,3,1.5,survey:printed/survey/level_share_difference_max
+\paragraph{Deviations in the demonstration.}\label{app:deviations} The,0,0,0.044,survey_robustness:ladder/ladder/referral_mixed/Delta/lower
+\paragraph{Deviations in the demonstration.}\label{app:deviations} The,0,1,0.843,survey_robustness:ladder/ladder/referral_mixed/Delta/upper
+\paragraph{Deviations in the demonstration.}\label{app:deviations} The,0,2,$-$0.109,survey_robustness:ladder/ladder/referral_mixed/Delta_A/lower
+\paragraph{Deviations in the demonstration.}\label{app:deviations} The,0,3,0.647,survey_robustness:ladder/ladder/referral_mixed/Delta_A/upper
+\paragraph{Dispersion of returns.} The formal primary rule $D$ is beyo,0,0,.014,survey:survey/equal_returns_test/formal|deck/p
+\paragraph{Dispersion of returns.} The formal primary rule $D$ is beyo,0,1,45,survey:survey/equal_returns_within_country/between_country_share_of_D
+\paragraph{Dispersion of returns.} The formal primary rule $D$ is beyo,0,2,.18,survey:survey/equal_returns_within_country/formal|deck/p
+\paragraph{Dominance on the formal grid.} The planned unbalanced forma,0,0,0.212,survey:survey/table2/formal/Delta
+\paragraph{Dominance on the formal grid.} The planned unbalanced forma,0,1,0.121,survey:survey/table2/formal/interval_deck/Delta/lower
+\paragraph{Dominance on the formal grid.} The planned unbalanced forma,0,2,0.302,survey:survey/table2/formal/interval_deck/Delta/upper
+\paragraph{Dominance on the formal grid.} The planned unbalanced forma,0,3,0.091,survey:survey/table2/formal/interval_recruiter/Delta/lower
+\paragraph{Dominance on the formal grid.} The planned unbalanced forma,0,4,0.332,survey:survey/table2/formal/interval_recruiter/Delta/upper
+\paragraph{Dominance on the formal grid.} The planned unbalanced forma,0,5,0.024,survey:survey/passing_pair_disadvantaged_return/estimate
+\paragraph{Dominance on the formal grid.} The planned unbalanced forma,0,6,$-$0.030,survey:survey/passing_pair_disadvantaged_return/deck_95/0
+\paragraph{Dominance on the formal grid.} The planned unbalanced forma,0,7,0.075,survey:survey/passing_pair_disadvantaged_return/deck_95/1
+\paragraph{Dominance on the formal grid.} The planned unbalanced forma,0,10,0.170,survey:survey/table2/formal/Delta_P
+\paragraph{Dominance on the formal grid.} The planned unbalanced forma,0,11,0.05,declared
+\paragraph{Dominance on the formal grid.} The planned unbalanced forma,0,12,0.045,survey:survey/split_sample_decks/Delta/heldout_p5_p95/0
+\paragraph{Dominance on the formal grid.} The planned unbalanced forma,0,13,0.054,survey:survey/table2/formal/interval_recruiter/Delta_A/lower
+\paragraph{Dominance on the formal grid.} The planned unbalanced forma,0,14,0.03,declared
+\paragraph{Dominance on the formal grid.} The planned unbalanced forma,0,17,0.128,survey:survey/table2/formal/balanced_recruiter/Delta_b/estimate
+\paragraph{Dominance on the formal grid.} The planned unbalanced forma,0,18,$-$0.17,survey:survey/table2/formal/balanced_recruiter/Delta_b/lower
+\paragraph{Dominance on the formal grid.} The planned unbalanced forma,0,19,$-$0.07,survey:survey/table2/formal/balanced_recruiter/Delta_P_b/lower
+\paragraph{Estimates on the substantive grid.} The formal partition yi,0,1,310.5,survey:survey/types/formal/median_smaller_arm
+\paragraph{Estimates on the substantive grid.} The formal partition yi,0,2,144,survey:survey/types/substantive/types
+\paragraph{Estimates on the substantive grid.} The formal partition yi,0,5,196,survey:survey/types/substantive/max_smaller_arm
+\paragraph{Estimates on the substantive grid.} The formal partition yi,0,6,0.439,survey:survey/table2/substantive/balanced_recruiter/Delta_b/estimate
+\paragraph{Estimates on the substantive grid.} The formal partition yi,0,7,0.393,survey:survey/table2/substantive/balanced_recruiter/Delta_P_b/estimate
+\paragraph{Estimates on the substantive grid.} The formal partition yi,0,8,0.407,survey:survey/table2/substantive/Delta
+\paragraph{Estimates on the substantive grid.} The formal partition yi,0,9,0.304,survey:survey/table2/substantive/Delta_P
+\paragraph{Estimates on the substantive grid.} The formal partition yi,0,10,0.0135,survey:survey/table2/substantive/D
+\paragraph{Estimates on the substantive grid.} The formal partition yi,0,11,-0.389,survey:survey/table2/substantive/lam_R
+\paragraph{Estimates on the substantive grid.} The formal partition yi,0,12,99,survey:survey/table2/substantive/bottom/lam
+\paragraph{Estimates on the substantive grid.} The formal partition yi,0,13,0.190,survey:survey/table2/substantive/y0_M
+\paragraph{Estimates on the substantive grid.} The formal partition yi,0,14,133,survey:survey/table2/substantive/bottom/y0
+\paragraph{Estimates on the substantive grid.} The formal partition yi,0,15,$-$0.03,survey:survey/table2/substantive/balanced_recruiter/Delta_b/lower
+\paragraph{Estimates on the substantive grid.} The formal partition yi,0,16,$-$0.07,survey:survey/table2/formal/balanced_recruiter/Delta_P_b/lower
+\paragraph{Estimates on the substantive grid.} The formal partition yi,0,17,$-$0.01,survey:survey/table2/substantive/interval_recruiter/Delta/lower
+\paragraph{Estimates on the substantive grid.} The formal partition yi,0,18,$-$0.06,survey:survey/table2/substantive/interval_recruiter/Delta_A/lower
+"\paragraph{Matching on years since entry.} Among the #,# foreign-born ",0,0,"56,170",census:census/matching/persons
+"\paragraph{Matching on years since entry.} Among the #,# foreign-born ",0,1,677,census:census/matching/whole types/types
+"\paragraph{Matching on years since entry.} Among the #,# foreign-born ",0,2,355,census:census/matching/whole types/eligible_types
+"\paragraph{Matching on years since entry.} Among the #,# foreign-born ",0,4,50.6,census:census/matching/years caliper 2/retention
+"\paragraph{Matching on years since entry.} Among the #,# foreign-born ",0,5,351,census:census/matching/years caliper 2/eligible_types
+"\paragraph{Matching on years since entry.} Among the #,# foreign-born ",0,6,$-$0.018,census:census/matching/years caliper 2/balance/0/smd_before
+"\paragraph{Matching on years since entry.} Among the #,# foreign-born ",0,7,$-$0.004,census:census/matching/years caliper 2/balance/0/smd_after
+"\paragraph{Matching on years since entry.} Among the #,# foreign-born ",0,8,34.5,census:census/matching/years caliper 2/discarded_profile/2/discarded
+"\paragraph{Matching on years since entry.} Among the #,# foreign-born ",0,9,28.2,census:census/matching/years caliper 2/discarded_profile/2/all
+"\paragraph{Matching on years since entry.} Among the #,# foreign-born ",0,10,15.9,census:census/matching/years caliper 2/discarded_profile/6/discarded
+"\paragraph{Matching on years since entry.} Among the #,# foreign-born ",0,11,13.5,census:census/matching/years caliper 2/discarded_profile/6/all
+"\paragraph{Matching on years since entry.} Among the #,# foreign-born ",0,12,0.095,census:census/matching/whole types/married_imbalance
+"\paragraph{Matching on years since entry.} Among the #,# foreign-born ",0,13,0.104,census:census/matching/years caliper 2/married_imbalance
+"\paragraph{Matching on years since entry.} Among the #,# foreign-born ",0,14,"1,000",declared
+"\paragraph{Matching on years since entry.} Among the #,# foreign-born ",0,15,0.666,census:census/matching/whole types/Delta/estimate
+"\paragraph{Matching on years since entry.} Among the #,# foreign-born ",0,16,0.134,census:census/matching/whole types/Delta/lower
+"\paragraph{Matching on years since entry.} Among the #,# foreign-born ",0,17,0.696,census:census/matching/years caliper 2/Delta/estimate
+"\paragraph{Matching on years since entry.} Among the #,# foreign-born ",0,18,0.064,census:census/matching/years caliper 2/Delta/lower
+"\paragraph{Matching on years since entry.} Among the #,# foreign-born ",0,19,0.408,census:census/matching/whole types/Delta_A/estimate
+"\paragraph{Matching on years since entry.} Among the #,# foreign-born ",0,20,$-$0.035,census:census/matching/whole types/Delta_A/lower
+"\paragraph{Matching on years since entry.} Among the #,# foreign-born ",0,21,0.441,census:census/matching/years caliper 2/Delta_A/estimate
+"\paragraph{Matching on years since entry.} Among the #,# foreign-born ",0,22,$-$0.158,census:census/matching/years caliper 2/Delta_A/lower
+"\paragraph{Matching on years since entry.} Among the #,# foreign-born ",0,23,0.666,census:census/matching/whole types/Delta/estimate
+\paragraph{Origin gap at equal attributes (exploratory).} Before types,0,3,0.106,survey:survey/description/return/all/estimate
+\paragraph{Origin gap at equal attributes (exploratory).} Before types,0,4,95,declared
+\paragraph{Origin gap at equal attributes (exploratory).} Before types,0,5,0.092,survey:survey/description/return/all/lo
+\paragraph{Origin gap at equal attributes (exploratory).} Before types,0,6,0.119,survey:survey/description/return/all/hi
+\paragraph{Origin gap at equal attributes (exploratory).} Before types,0,7,0.075,survey:survey/description/return/Ukrainian/estimate
+\paragraph{Origin gap at equal attributes (exploratory).} Before types,0,8,0.132,survey:survey/description/return/native/estimate
+\paragraph{Origin gap at equal attributes (exploratory).} Before types,0,9,0.173,survey:survey/origin_equal_attributes/estimate
+\paragraph{Origin gap at equal attributes (exploratory).} Before types,0,10,0.143,survey:survey/origin_equal_attributes/ci/0
+\paragraph{Origin gap at equal attributes (exploratory).} Before types,0,11,0.204,survey:survey/origin_equal_attributes/ci/1
+\paragraph{Origin gap at equal attributes (exploratory).} Before types,0,13,28,survey:survey/origin_equal_attributes/share
+\paragraph{Origin gap at equal attributes (exploratory).} Before types,0,15,0.159,survey:survey/fixed_effects/beta
+\paragraph{Origin gap at equal attributes (exploratory).} Before types,0,16,0.119,survey:survey/fixed_effects/lower
+\paragraph{Origin gap at equal attributes (exploratory).} Before types,0,17,0.198,survey:survey/fixed_effects/upper
+\paragraph{Origin gap at equal attributes (exploratory).} Before types,0,18,24,survey:survey/design/decks
+"\paragraph{Power, coverage, and size.} We simulated the survey from an",0,0,0.32,simulations:simulations/recruiter_sd
+"\paragraph{Power, coverage, and size.} We simulated the survey from an",0,3,100,declared
+"\paragraph{Power, coverage, and size.} We simulated the survey from an",0,4,400,declared
+"\paragraph{Power, coverage, and size.} We simulated the survey from an",0,5,2,"=100 * max(v(""simulations:simulations/unbalanced/formal|Delta_A/rows/0/declared""), v(""simulations:simulations/unbalanced/substantive|Delta_A/rows/0/declared""))"
+"\paragraph{Power, coverage, and size.} We simulated the survey from an",0,6,100,declared
+"\paragraph{Power, coverage, and size.} We simulated the survey from an",0,7,96,"=min(v(""simulations:simulations/unbalanced/formal|Delta/coverage""), v(""simulations:simulations/unbalanced/formal|Delta_A/coverage""), v(""simulations:simulations/unbalanced/substantive|Delta/coverage""), v(""simulations:simulations/unbalanced/substantive|Delta_A/coverage""))"
+"\paragraph{Power, coverage, and size.} We simulated the survey from an",0,8,98,"=max(v(""simulations:simulations/unbalanced/formal|Delta/coverage""), v(""simulations:simulations/unbalanced/formal|Delta_A/coverage""), v(""simulations:simulations/unbalanced/substantive|Delta/coverage""), v(""simulations:simulations/unbalanced/substantive|Delta_A/coverage""))"
+"\paragraph{Power, coverage, and size.} We simulated the survey from an",0,9,80,declared
+"\paragraph{Power, coverage, and size.} We simulated the survey from an",0,10,0.19,simulations:simulations/unbalanced/formal|Delta/mde
+"\paragraph{Power, coverage, and size.} We simulated the survey from an",0,11,0.17,simulations:simulations/unbalanced/formal|Delta_A/mde
+"\paragraph{Power, coverage, and size.} We simulated the survey from an",0,12,0.45,simulations:simulations/unbalanced/substantive|Delta/mde
+"\paragraph{Power, coverage, and size.} We simulated the survey from an",0,13,0.38,simulations:simulations/unbalanced/substantive|Delta_A/mde
+"\paragraph{Power, coverage, and size.} We simulated the survey from an",0,14,0.121,simulations:simulations/unbalanced/formal|Delta/rows/2/true_gap
+"\paragraph{Power, coverage, and size.} We simulated the survey from an",0,15,0.212,survey:survey/table2/formal/Delta
+\paragraph{Robustness.}\label{sec:robustness} At outcome thresholds of,0,2,0.196,survey_robustness:outcome_checks/threshold 7/Delta/estimate
+\paragraph{Robustness.}\label{sec:robustness} At outcome thresholds of,0,3,0.151,survey_robustness:outcome_checks/threshold 9/Delta/estimate
+\paragraph{Robustness.}\label{sec:robustness} At outcome thresholds of,0,6,0.011,survey_robustness:outcome_checks/threshold 9/Delta/deck lower
+\paragraph{Robustness.}\label{sec:robustness} At outcome thresholds of,0,7,0.208,survey_robustness:outcome_checks/recruiter-adjusted/Delta/estimate
+\paragraph{Robustness.}\label{sec:robustness} At outcome thresholds of,0,9,0.175,survey_robustness:outcome_checks/threshold 7/Delta_A/estimate
+\paragraph{Robustness.}\label{sec:robustness} At outcome thresholds of,0,10,0.192,survey_robustness:outcome_checks/recruiter-adjusted/Delta_A/estimate
+\paragraph{Robustness.}\label{sec:robustness} At outcome thresholds of,0,11,0.06,survey_robustness:outcome_checks/occupation/max_share_difference_within_country
+\paragraph{Robustness.}\label{sec:robustness} At outcome thresholds of,0,12,0.03,declared
+\paragraph{Robustness.}\label{sec:robustness} At outcome thresholds of,0,13,0.05,declared
+\paragraph{Robustness.}\label{sec:robustness} At outcome thresholds of,0,14,0.10,declared
+\paragraph{Robustness.}\label{sec:robustness} At outcome thresholds of,0,15,0.091,survey:survey/table2/formal/interval_recruiter/Delta/lower
+\paragraph{Robustness.}\label{sec:robustness} At outcome thresholds of,0,16,0.10,declared
+\paragraph{Robustness.}\label{sec:robustness} At outcome thresholds of,0,17,0.03,declared
+\paragraph{Robustness.}\label{sec:robustness} At outcome thresholds of,0,18,0.054,survey:survey/table2/formal/interval_recruiter/Delta_A/lower
+\paragraph{Robustness.}\label{sec:robustness} At outcome thresholds of,0,19,0.045,survey:survey/table2/formal/interval_deck/Delta_A/lower
+\paragraph{Robustness.}\label{sec:robustness} At outcome thresholds of,0,20,0.05,declared
+\paragraph{Robustness.}\label{sec:robustness} At outcome thresholds of,0,21,0.10,declared
+\paragraph{Selection into the qualification.} The second synthetic dat,0,1,1.5,declared
+\paragraph{Selection into the qualification.} The second synthetic dat,0,4,1.0,declared
+\paragraph{Selection into the qualification.} The second synthetic dat,0,5,0.4,declared
+\paragraph{Selection into the qualification.} The second synthetic dat,0,6,5,synthetic:printed/synthetic/selection_experience_shares/0
+\paragraph{Selection into the qualification.} The second synthetic dat,0,8,94,synthetic:printed/synthetic/selection_experience_shares/1
+\paragraph{Selection into the qualification.} The second synthetic dat,0,14,100,synthetic:synthetic/selection/released/D1 bins only/retention
+\paragraph{Selection into the qualification.} The second synthetic dat,0,15,51,synthetic:synthetic/selection/released/D2 + score caliper 2/retention
+\paragraph{Selection into the qualification.} The second synthetic dat,0,16,47,synthetic:synthetic/selection/released/D3 + referral matched/retention
+\paragraph{Selection into the qualification.} The second synthetic dat,0,17,0.22,synthetic:synthetic/selection/released/D2 + score caliper 2/balance/0/smd_before
+\paragraph{Selection into the qualification.} The second synthetic dat,0,18,0.07,synthetic:synthetic/selection/released/D2 + score caliper 2/balance/0/smd_after
+\paragraph{Selection into the qualification.} The second synthetic dat,0,19,0.05,synthetic:synthetic/selection/released/D3 + referral matched/balance/0/smd_after
+\paragraph{Selection into the qualification.} The second synthetic dat,0,20,0.22,synthetic:synthetic/selection/released/D1 bins only/referral_imbalance
+\paragraph{Selection into the qualification.} The second synthetic dat,0,21,0.24,synthetic:synthetic/selection/released/D2 + score caliper 2/referral_imbalance
+\paragraph{Selection into the qualification.} The second synthetic dat,0,22,0,synthetic:synthetic/selection/released/D3 + referral matched/referral_imbalance
+\paragraph{Selection into the qualification.} The second synthetic dat,0,23,0.077,synthetic:synthetic/selection/released/D1 bins only/return_bias
+\paragraph{Selection into the qualification.} The second synthetic dat,0,24,0.042,synthetic:synthetic/selection/released/D2 + score caliper 2/return_bias
+\paragraph{Selection into the qualification.} The second synthetic dat,0,25,0.021,synthetic:synthetic/selection/released/D3 + referral matched/return_bias
+\paragraph{Selection into the qualification.} The second synthetic dat,0,26,0.080,synthetic:synthetic/selection/monte_carlo/D1 bins only/mean_return_bias
+\paragraph{Selection into the qualification.} The second synthetic dat,0,27,0.041,synthetic:synthetic/selection/monte_carlo/D2 + score caliper 2/mean_return_bias
+\paragraph{Selection into the qualification.} The second synthetic dat,0,28,0.014,synthetic:synthetic/selection/monte_carlo/D3 + referral matched/mean_return_bias
+\paragraph{Selection into the qualification.} The second synthetic dat,0,29,200,declared
+\paragraph{Selection into the qualification.} The second synthetic dat,0,30,0.01,"=max(v(""synthetic:synthetic/selection/monte_carlo/D1 bins only/sd_return_bias""), v(""synthetic:synthetic/selection/monte_carlo/D2 + score caliper 2/sd_return_bias""), v(""synthetic:synthetic/selection/monte_carlo/D3 + referral matched/sd_return_bias""))"
+\paragraph{Selection into the qualification.} The second synthetic dat,0,33,24,synthetic:synthetic/selection/released/D2 + score caliper 2/discarded_profile/2/discarded
+\paragraph{Selection into the qualification.} The second synthetic dat,0,34,22,synthetic:synthetic/selection/released/D2 + score caliper 2/discarded_profile/6/discarded
+\paragraph{Selection into the qualification.} The second synthetic dat,0,35,13,synthetic:synthetic/selection/released/D2 + score caliper 2/discarded_profile/2/all
+\paragraph{Selection into the qualification.} The second synthetic dat,0,36,12,synthetic:synthetic/selection/released/D2 + score caliper 2/discarded_profile/6/all
+\paragraph{Selection into the qualification.} The second synthetic dat,0,39,1,synthetic:synthetic/selection/released/D2 + score caliper 2/discarded_profile/4/discarded
+\paragraph{Selection into the qualification.} The second synthetic dat,0,40,28,synthetic:synthetic/selection/released/D2 + score caliper 2/discarded_profile/4/all
+\paragraph{Selection into the qualification.} The second synthetic dat,0,41,$-$0.037,synthetic:synthetic/selection/released/D1 bins only/B|estimate/lam_R
+\paragraph{Selection into the qualification.} The second synthetic dat,0,42,0.047,synthetic:synthetic/selection/released/D1 bins only/B|truth/lam_R
+\paragraph{Selection into the qualification.} The second synthetic dat,0,43,0.060,synthetic:synthetic/selection/released/D1 bins only/B|estimate/Delta_P
+\paragraph{Selection into the qualification.} The second synthetic dat,0,44,0.101,synthetic:synthetic/selection/released/D2 + score caliper 2/B|estimate/Delta_P
+\paragraph{Selection into the qualification.} The second synthetic dat,0,45,0.156,synthetic:synthetic/selection/released/D1 bins only/B|truth/Delta_P
+\paragraph{Selection into the qualification.} The second synthetic dat,0,46,0.147,synthetic:synthetic/selection/released/D2 + score caliper 2/B|truth/Delta_P
+\paragraph{Selection into the qualification.} The second synthetic dat,0,48,4.9,synthetic:synthetic/selection/unestimable/share_of_units
+\paragraph{Shared cells and the sufficiency condition.} Because each s,0,0,80,"survey:survey/shared_cells/worked pair (Germany, women)/replicates_with_missing_cell/deck"
+\paragraph{Shared cells and the sufficiency condition.} Because each s,0,1,76,survey:survey/shared_cells/Delta_b pair (Poland)/replicates_with_missing_cell/deck
+\paragraph{Shared cells and the sufficiency condition.} Because each s,0,8,0.13,"survey:survey/shared_cells/worked pair (Germany, women)/cells/0/advantaged_return"
+\paragraph{Shared cells and the sufficiency condition.} Because each s,0,9,0.14,"survey:survey/shared_cells/worked pair (Germany, women)/cells/1/advantaged_return"
+\paragraph{Shared cells and the sufficiency condition.} Because each s,0,10,$-$0.18,survey:survey/shared_cells/Delta_b pair (Poland)/cells/0/advantaged_return
+\paragraph{Shared cells and the sufficiency condition.} Because each s,0,11,0.34,survey:survey/shared_cells/Delta_b pair (Poland)/cells/1/advantaged_return
+\paragraph{Shared cells and the sufficiency condition.} Because each s,0,12,0.09,survey:survey/shared_cells/Delta_b pair (Poland)/weighted_advantaged_return
+\paragraph{Shared cells and the sufficiency condition.} Because each s,0,13,0.14,"survey:survey/shared_cells/worked pair (Germany, women)/weighted_advantaged_return"
+\paragraph{Shared cells and the sufficiency condition.} Because each s,0,14,68,"=1 - v(""survey:survey/shared_cells/worked pair (Germany, women)/weight_without_return"")"
+\paragraph{Shared cells and the sufficiency condition.} Because each s,0,15,0.72,"survey:survey/shared_cells/worked pair (Germany, women)/cells/2/untreated_advantaged_rate"
+\paragraph{Shared cells and the sufficiency condition.} Because each s,0,16,$-$0.13,"survey:survey/shared_cells/worked pair (Germany, women)/worst_case_weighted_return"
+\paragraph{Stability of the selected pair.} Selected on half of the re,0,0,0.176,survey:survey/split_sample/Delta/heldout_mean
+\paragraph{Stability of the selected pair.} Selected on half of the re,0,1,200,declared
+\paragraph{Stability of the selected pair.} Selected on half of the re,0,2,0.057,survey:survey/split_sample/Delta/heldout_p5_p95/0
+\paragraph{Stability of the selected pair.} Selected on half of the re,0,3,0.244,survey:survey/split_sample/Delta/heldout_p5_p95/1
+\paragraph{Stability of the selected pair.} Selected on half of the re,0,4,0.202,survey:survey/split_sample/Delta/top_pair_heldout_mean
+\paragraph{Stability of the selected pair.} Selected on half of the re,0,5,76,survey:survey/split_sample_decks/Delta_A/share_heldout_above_eta
+\paragraph{Stability of the selected pair.} Selected on half of the re,0,6,0.171,survey:survey/split_sample_decks/Delta/heldout_mean
+\paragraph{Stability of the selected pair.} Selected on half of the re,0,7,0.045,survey:survey/split_sample_decks/Delta/heldout_p5_p95/0
+\paragraph{Stability of the selected pair.} Selected on half of the re,0,8,0.248,survey:survey/split_sample_decks/Delta/heldout_p5_p95/1
+\paragraph{Stability of the selected pair.} Selected on half of the re,0,9,0.209,survey:survey/split_sample_decks/Delta/top_pair_heldout_mean
+\paragraph{Stability of the selected pair.} Selected on half of the re,0,10,69,"=v(""survey:survey/split_sample_decks/Delta/selected_pairs/0/1"") / v(""survey:survey/split_sample_decks/Delta/n"")"
+\paragraph{Stability of the selected pair.} Selected on half of the re,0,11,96,survey:survey/split_sample/Delta/share_heldout_above_eta
+\paragraph{Stability of the selected pair.} Selected on half of the re,0,12,94,survey:survey/split_sample_decks/Delta/share_heldout_above_eta
+\paragraph{The challenger's frontier.} Over a ladder of # declarations,0,2,0.39,survey_robustness:ladder/summary/Delta/detectable_gap_range_of_flips/0
+\paragraph{The challenger's frontier.} Over a ladder of # declarations,0,3,0.55,survey_robustness:ladder/summary/Delta/detectable_gap_range_of_flips/1
+\paragraph{The challenger's frontier.} Over a ladder of # declarations,0,4,0.23,survey_robustness:ladder/summary/Delta_A/detectable_gap_range_of_flips/0
+\paragraph{The challenger's frontier.} Over a ladder of # declarations,0,5,0.53,survey_robustness:ladder/summary/Delta_A/detectable_gap_range_of_flips/1
+\paragraph{The challenger's frontier.} Over a ladder of # declarations,0,6,0.091,survey:survey/table2/formal/interval_recruiter/Delta/lower
+\paragraph{The challenger's frontier.} Over a ladder of # declarations,0,7,0.054,survey:survey/table2/formal/interval_recruiter/Delta_A/lower
+\paragraph{The challenger's re-declaration.} The formal reading of par,0,3,0.212,survey:survey/table2/formal/Delta
+\paragraph{The challenger's re-declaration.} The formal reading of par,0,4,0.258,survey:survey/challenger/challenger: parenthood mixed/unbalanced/recruiter/Delta/estimate
+\paragraph{The challenger's re-declaration.} The formal reading of par,0,5,0.217,survey:survey/challenger/challenger: parenthood mixed/unbalanced/recruiter/Delta_A/estimate
+\paragraph{The challenger's re-declaration.} The formal reading of par,0,6,0.418,survey:survey/challenger/challenger: parenthood mixed/balanced/recruiter/Delta_b/estimate
+\paragraph{The challenger's re-declaration.} The formal reading of par,0,7,0.393,survey:survey/challenger/challenger: parenthood mixed/balanced/recruiter/Delta_P_b/estimate
+\paragraph{The challenger's re-declaration.} The formal reading of par,0,8,0.081,survey:survey/challenger/challenger: parenthood mixed/unbalanced/recruiter/Delta/lower
+\paragraph{The challenger's re-declaration.} The formal reading of par,0,9,0.096,survey:survey/challenger/challenger: parenthood mixed/unbalanced/deck/Delta/lower
+\paragraph{The challenger's re-declaration.} The formal reading of par,0,10,0.033,survey:survey/challenger/challenger: parenthood mixed/unbalanced/recruiter/Delta_A/lower
+\paragraph{The challenger's re-declaration.} The formal reading of par,0,11,$-$0.017,survey:survey/challenger/challenger: parenthood mixed/unbalanced/deck/Delta_A/lower
+\paragraph{The challenger's re-declaration.} The formal reading of par,0,12,$-$0.126,survey:survey/challenger/challenger: parenthood mixed/balanced/recruiter/Delta_b/lower
+\paragraph{The challenger's re-declaration.} The formal reading of par,0,13,$-$0.055,survey:survey/challenger/challenger: parenthood mixed/balanced/recruiter/Delta_P_b/lower
+"\paragraph{Verdicts on the grids.} Under the formal worldview, English",0,0,0.026,census:census/demonstration/formal/Delta/estimate
+"\paragraph{Verdicts on the grids.} Under the formal worldview, English",0,1,$-$0.033,census:census/demonstration/formal/Delta/lower
+"\paragraph{Verdicts on the grids.} Under the formal worldview, English",0,2,0.084,census:census/demonstration/formal/Delta/upper
+"\paragraph{Verdicts on the grids.} Under the formal worldview, English",0,9,0.055,"census:census/demonstration/formal/balanced, English 2 levels x married/Delta_b/estimate"
+"\paragraph{Verdicts on the grids.} Under the formal worldview, English",0,10,$-$0.041,"census:census/demonstration/formal/balanced, English 2 levels x married/Delta_b/lower"
+"\paragraph{Verdicts on the grids.} Under the formal worldview, English",0,11,0.151,"census:census/demonstration/formal/balanced, English 2 levels x married/Delta_b/upper"
+"\paragraph{Verdicts on the grids.} Under the formal worldview, English",0,12,0.17,"census:census/demonstration/formal/balanced, English 2 levels x married/Delta_b/detectable_gap"
+"\paragraph{Verdicts on the grids.} Under the formal worldview, English",0,15,0.18,census:census/years_sweep/19/Delta
+"\paragraph{Verdicts on the grids.} Under the formal worldview, English",0,16,0.63,census:census/years_sweep/1/Delta
+"\paragraph{Verdicts on the grids.} Under the formal worldview, English",0,17,99.9,census:census/years_sweep/19/coverage
+"\paragraph{Verdicts on the grids.} Under the formal worldview, English",0,18,87,census:census/years_sweep/0/coverage
+"\paragraph{Verdicts on the grids.} Under the formal worldview, English",0,19,0.631,census:census/unbalanced/substantive
+"\paragraph{Verdicts on the grids.} Under the formal worldview, English",0,22,$-$0.007,census:census/demonstration/challenger: context state x sex/Delta/estimate
+"\paragraph{Verdicts on the grids.} Under the formal worldview, English",0,23,$-$0.041,census:census/demonstration/challenger: context state x sex/Delta/lower
+"\paragraph{Verdicts on the grids.} Under the formal worldview, English",0,24,0.026,census:census/demonstration/challenger: context state x sex/Delta/upper
+"\paragraph{Verdicts on the grids.} Under the formal worldview, English",0,26,0.0499,census:census/demonstration/challenger: context state x sex/Delta/max_upper
+bottom set; minimum detectable $\Delta$ & types not ruled out as worst,0,0,80,declared
+"formal & #, # & #.# & #.# to #.# & #.# & #.# & .# & #\% & #\% & #.# & ",0,0,2,synthetic:synthetic/audit/formal/A|Delta_P/eligible_types
+"formal & #, # & #.# & #.# to #.# & #.# & #.# & .# & #\% & #\% & #.# & ",0,1,2,synthetic:synthetic/audit/formal/B|Delta_P/eligible_types
+"formal & #, # & #.# & #.# to #.# & #.# & #.# & .# & #\% & #\% & #.# & ",0,2,0.234,synthetic:synthetic/audit/formal/A|Delta_P/estimate
+"formal & #, # & #.# & #.# to #.# & #.# & #.# & .# & #\% & #\% & #.# & ",0,3,0.203,synthetic:synthetic/audit/formal/A|Delta_P/lower
+"formal & #, # & #.# & #.# to #.# & #.# & #.# & .# & #\% & #\% & #.# & ",0,4,0.265,synthetic:synthetic/audit/formal/A|Delta_P/upper
+"formal & #, # & #.# & #.# to #.# & #.# & #.# & .# & #\% & #\% & #.# & ",0,5,0.092,"=0.05 + (v(""synthetic:synthetic/audit/formal/A|Delta_P/critical_value"") + 0.8416) * (v(""synthetic:synthetic/audit/formal/A|Delta_P/upper"") - v(""synthetic:synthetic/audit/formal/A|Delta_P/lower"")) / (2 * v(""synthetic:synthetic/audit/formal/A|Delta_P/critical_value""))"
+"formal & #, # & #.# & #.# to #.# & #.# & #.# & .# & #\% & #\% & #.# & ",0,6,0.216,synthetic:synthetic/audit/formal/A|Delta_P/true_gap
+"formal & #, # & #.# & #.# to #.# & #.# & #.# & .# & #\% & #\% & #.# & ",0,7,.381,synthetic:printed/synthetic/screen/formal|A/p
+"formal & #, # & #.# & #.# to #.# & #.# & #.# & .# & #\% & #\% & #.# & ",0,8,100,synthetic:synthetic/monte_carlo/A|formal/declared
+"formal & #, # & #.# & #.# to #.# & #.# & #.# & .# & #\% & #\% & #.# & ",0,10,0.334,synthetic:synthetic/audit/formal/B|Delta_P/estimate
+"formal & #, # & #.# & #.# to #.# & #.# & #.# & .# & #\% & #\% & #.# & ",0,11,0.304,synthetic:synthetic/audit/formal/B|Delta_P/lower
+"formal & #, # & #.# & #.# to #.# & #.# & #.# & .# & #\% & #\% & #.# & ",0,12,0.364,synthetic:synthetic/audit/formal/B|Delta_P/upper
+"formal & #, # & #.# & #.# to #.# & #.# & #.# & .# & #\% & #\% & #.# & ",0,13,0.092,"=0.05 + (v(""synthetic:synthetic/audit/formal/B|Delta_P/critical_value"") + 0.8416) * (v(""synthetic:synthetic/audit/formal/B|Delta_P/upper"") - v(""synthetic:synthetic/audit/formal/B|Delta_P/lower"")) / (2 * v(""synthetic:synthetic/audit/formal/B|Delta_P/critical_value""))"
+"formal & #, # & #.# & #.# to #.# & #.# & #.# & .# & #\% & #\% & #.# & ",0,14,0.342,synthetic:synthetic/audit/formal/B|Delta_P/true_gap
+"formal & #, # & #.# & #.# to #.# & #.# & #.# & .# & #\% & #\% & #.# & ",0,15,.001,synthetic:printed/synthetic/screen/formal|B/p
+"formal & #, # & #.# & #.# to #.# & #.# & #.# & .# & #\% & #\% & #.# & ",0,16,100,synthetic:synthetic/monte_carlo/B|formal/declared
+"p_# = \operatorname{expit}\big(-#.# + #.#\,(\text{score} - #) + #.#\,\",0,0,-0.4,declared
+"p_# = \operatorname{expit}\big(-#.# + #.#\,(\text{score} - #) + #.#\,\",0,1,0.09,declared
+"p_# = \operatorname{expit}\big(-#.# + #.#\,(\text{score} - #) + #.#\,\",0,3,0.5,declared
+"p_# = \operatorname{expit}\big(-#.# + #.#\,(\text{score} - #) + #.#\,\",0,4,1.0,declared
+where $\theta \sim_{-P} \theta'$ means that the two types differ in $P,0,0,0.2,example
+where $\theta \sim_{-P} \theta'$ means that the two types differ in $P,0,3,0.2,example
+where $\theta \sim_{-P} \theta'$ means that the two types differ in $P,0,4,0.8,example
+with relevant experience $p_# = \operatorname{expit}(\operatorname{log,0,0,0.4,declared
+with relevant experience $p_# = \operatorname{expit}(\operatorname{log,0,1,$-$0.016,synthetic:printed/synthetic/true_gap_equal_score_max/A
+with relevant experience $p_# = \operatorname{expit}(\operatorname{log,0,4,0.146,synthetic:printed/synthetic/true_gap_equal_score_max/B
+\paragraph{Equal qualification on the formal grid.} The equal-qualific,0,0,0.272,survey:equal_qualification/Gamma/Gamma/recruiter/estimate
+\paragraph{Equal qualification on the formal grid.} The equal-qualific,0,1,0.164,survey:equal_qualification/Gamma/Gamma/deck/lower
+\paragraph{Equal qualification on the formal grid.} The equal-qualific,0,2,0.381,survey:equal_qualification/Gamma/Gamma/deck/upper
+\paragraph{Equal qualification on the formal grid.} The equal-qualific,0,3,0.157,survey:equal_qualification/Gamma/Gamma/recruiter/lower
+\paragraph{Equal qualification on the formal grid.} The equal-qualific,0,4,0.387,survey:equal_qualification/Gamma/Gamma/recruiter/upper
+\paragraph{Equal qualification on the formal grid.} The equal-qualific,0,5,0.351,survey:equal_qualification/Gamma_b/Gamma/recruiter/estimate
+\paragraph{Equal qualification on the formal grid.} The equal-qualific,0,6,0.105,survey:equal_qualification/Gamma_b/Gamma/recruiter/lower
+\paragraph{Equal qualification on the formal grid.} The equal-qualific,0,7,0.596,survey:equal_qualification/Gamma_b/Gamma/recruiter/upper
+In census microdata from the # American Community Survey for Californi,0,3,0.170,census:equal_qualification/Gamma/Gamma/estimate
+In census microdata from the # American Community Survey for Californi,0,4,0.102,census:equal_qualification/Gamma/Gamma/lower
+In census microdata from the # American Community Survey for Californi,0,5,0.238,census:equal_qualification/Gamma/Gamma/upper
+In census microdata from the # American Community Survey for Californi,0,6,0.127,census:equal_qualification/Gamma_b/Gamma/estimate
+In census microdata from the # American Community Survey for Californi,0,7,$-$0.053,census:equal_qualification/Gamma_b/Gamma/lower
+In census microdata from the # American Community Survey for Californi,0,8,0.307,census:equal_qualification/Gamma_b/Gamma/upper
+The pairs of $\Gamma$ are the ordered pairs of eligible types in a con,0,0,48,survey:equal_qualification/Gamma/pairs
+The pairs of $\Gamma$ are the ordered pairs of eligible types in a con,0,1,0.668,survey:equal_qualification/Gamma/Gamma/rate_advantaged
+The pairs of $\Gamma$ are the ordered pairs of eligible types in a con,0,2,0.396,survey:equal_qualification/Gamma/Gamma/rate_disadvantaged
+The pairs of $\Gamma$ are the ordered pairs of eligible types in a con,0,3,0.272,survey:equal_qualification/Gamma/Gamma_0/recruiter/estimate
+The pairs of $\Gamma$ are the ordered pairs of eligible types in a con,0,4,0.271,survey:equal_qualification/Gamma/Gamma_1/recruiter/estimate
+The pairs of $\Gamma$ are the ordered pairs of eligible types in a con,0,5,0.172,survey:equal_qualification/Gamma/Gamma_0/deck/lower
+The pairs of $\Gamma$ are the ordered pairs of eligible types in a con,0,6,0.169,survey:equal_qualification/Gamma/Gamma_1/deck/lower
+The pairs of $\Gamma$ are the ordered pairs of eligible types in a con,0,7,0.19,survey:equal_qualification/Gamma/Gamma/recruiter/detectable_gap
+The pairs of $\Gamma$ are the ordered pairs of eligible types in a con,0,8,0.309,survey:equal_qualification/Gamma_b/Gamma_0/recruiter/estimate
+The pairs of $\Gamma$ are the ordered pairs of eligible types in a con,0,9,0.351,survey:equal_qualification/Gamma_b/Gamma_1/recruiter/estimate
+The pairs of $\Gamma$ are the ordered pairs of eligible types in a con,0,10,91,survey:equal_qualification/Gamma_b/Gamma_0/deck_missing_cell_share
+The pairs of $\Gamma$ are the ordered pairs of eligible types in a con,0,11,79,survey:equal_qualification/Gamma_b/Gamma_1/deck_missing_cell_share
+The pairs of $\Gamma$ are the ordered pairs of eligible types in a con,0,12,0.36,survey:equal_qualification/Gamma_b/Gamma/recruiter/detectable_gap
+The pairs of $\Gamma$ are the ordered pairs of eligible types in a con,0,15,240,census:equal_qualification/Gamma/pairs
+The pairs of $\Gamma$ are the ordered pairs of eligible types in a con,0,16,0.13,census:equal_qualification/Gamma/Gamma/detectable_gap
+The pairs of $\Gamma$ are the ordered pairs of eligible types in a con,0,17,0.27,census:equal_qualification/Gamma_b/Gamma/detectable_gap
+The pairs of $\Gamma$ are the ordered pairs of eligible types in a con,0,18,14,synthetic:equal_qualification_summary/covered
+The pairs of $\Gamma$ are the ordered pairs of eligible types in a con,0,19,39,declared
+The pairs of $\Gamma$ are the ordered pairs of eligible types in a con,0,20,19,declared
+The pairs of $\Gamma$ are the ordered pairs of eligible types in a con,0,21,0.222,synthetic:equal_qualification/39|A/true_gap_at_pair
+The pairs of $\Gamma$ are the ordered pairs of eligible types in a con,0,22,0.093,synthetic:equal_qualification/19|A/true_gap_at_pair
+"Generative AI tools by Anthropic (Claude Opus #.#, Claude Sonnet #.#, ",0,0,4.7,label
+"Generative AI tools by Anthropic (Claude Opus #.#, Claude Sonnet #.#, ",0,1,5.5,label
+"Generative AI tools by Anthropic (Claude Opus #.#, Claude Sonnet #.#, ",0,2,5.5,label
+"The audit also releases a \emph{challenger's frontier}, computed over ",0,0,0.8416,declared
+\paragraph{Dominance on the formal grid.} The planned unbalanced forma,0,8,0.176,survey:survey/split_sample/Delta/heldout_mean
+\paragraph{Dominance on the formal grid.} The planned unbalanced forma,0,9,0.121,simulations:simulations/unbalanced/formal|Delta/rows/2/true_gap
+\paragraph{Dominance on the formal grid.} The planned unbalanced forma,0,15,7,declared
+\paragraph{Dominance on the formal grid.} The planned unbalanced forma,0,16,9,declared
+In census microdata from the # American Community Survey for Californi,0,9,0.0499,census:census/demonstration/challenger: context state x sex/Delta/max_upper
+The tolerance simplifies partial responsibility. No audit can conditio,0,0,24,survey:survey/design/decks
+"Balanced on the score and referral, the formal $\Delta_{P,\mathrm{b}}$",0,21,165,"=200 * v(""synthetic:synthetic/balanced/monte_carlo/B|9/declared"")"
+"Balanced on the score and referral, the formal $\Delta_{P,\mathrm{b}}$",0,22,85,"=200 * v(""synthetic:synthetic/balanced/monte_carlo/B|4/declared"")"
+"Balanced on the score and referral, the formal $\Delta_{P,\mathrm{b}}$",0,23,29,"=200 * v(""synthetic:synthetic/balanced/monte_carlo/B|1/declared"")"
+"Balanced on the score and referral, the formal $\Delta_{P,\mathrm{b}}$",0,32,0.231,synthetic:synthetic/balanced/released/1|A/Delta_P_b/estimate
+"Balanced on the score and referral, the formal $\Delta_{P,\mathrm{b}}$",0,33,$-$0.265,synthetic:synthetic/balanced/released/1|A/Delta_P_b/lower
+"Balanced on the score and referral, the formal $\Delta_{P,\mathrm{b}}$",0,34,$-$0.063,synthetic:synthetic/balanced/released/1|A/Delta_P_b/true_gap_at_pair
+"\paragraph{Reproducibility.} The code, declarations, saved results, an",0,0,23,declared
+"\paragraph{Verdicts on the grids.} Under the formal worldview, English",0,3,0.035,"census:census/demonstration/formal/balanced, English 5 levels x married/Delta_b/estimate"
+"\paragraph{Verdicts on the grids.} Under the formal worldview, English",0,4,$-$0.095,"census:census/demonstration/formal/balanced, English 5 levels x married/Delta_b/lower"
+"\paragraph{Verdicts on the grids.} Under the formal worldview, English",0,5,0.164,"census:census/demonstration/formal/balanced, English 5 levels x married/Delta_b/upper"
+"\paragraph{Verdicts on the grids.} Under the formal worldview, English",0,6,25,declared
+"\paragraph{Verdicts on the grids.} Under the formal worldview, English",0,7,34,declared
+"\paragraph{Verdicts on the grids.} Under the formal worldview, English",0,8,0.21,"census:census/demonstration/formal/balanced, English 5 levels x married/Delta_b/detectable_gap"
+"$\delta = #$ & #, # & #.# & $-$#.# to #.# & #.# & $-$#.# & .# & #\% & ",0,18,91.5,synthetic:synthetic/balanced/monte_carlo/B|19/declared
+"$\delta = #$ & #, # & -- & -- & -- & -- & -- & #\% & #\% & #.# & #.# t",0,3,0,synthetic:synthetic/monte_carlo/A|9/declared
+"$\delta = #$ & #, # & -- & -- & -- & -- & -- & #\% & #\% & #.# & #.# t",0,4,0,synthetic:synthetic/balanced/monte_carlo/A|9/declared
+"$\delta = #$ & #, # & -- & -- & -- & -- & -- & #\% & #\% & #.# & #.# t",0,12,82.5,synthetic:synthetic/balanced/monte_carlo/B|9/declared
+"$\delta = #$ & #, # & #.# & $-$#.# to #.# & #.# & -- & .# & #.#\% & #\",0,9,1,synthetic:synthetic/balanced/monte_carlo/A|4/declared
+"$\delta = #$ & #, # & #.# & $-$#.# to #.# & #.# & -- & .# & #.#\% & #\",0,17,42.5,synthetic:synthetic/balanced/monte_carlo/B|4/declared
+"$\delta = #$ & #, # & #.# & $-$#.# to #.# & #.# & -- & .# & #.#\% & #\",1,9,1,synthetic:synthetic/balanced/monte_carlo/A|1/declared
+"$\delta = #$ & #, # & #.# & $-$#.# to #.# & #.# & -- & .# & #.#\% & #\",1,17,14.5,synthetic:synthetic/balanced/monte_carlo/B|1/declared
+"$\delta = #$ & #, # & #.# & $-$#.# to #.# & #.# & -- & .# & #.#\% & #\",2,9,1,synthetic:synthetic/balanced/monte_carlo/A|0/declared
+"$\delta = #$ & #, # & #.# & $-$#.# to #.# & #.# & -- & .# & #.#\% & #\",2,17,13,synthetic:synthetic/balanced/monte_carlo/B|0/declared
+\caption{The synthetic worked example (Section~\ref{sec:synthetic} and,0,0,200,declared
+The tolerance simplifies partial responsibility. No audit can conditio,0,1,24,survey:survey/design/decks
+The framework could be misused in two directions. A permissive worldvi,0,0,0.212,survey:survey/table2/formal/Delta
+The framework could be misused in two directions. A permissive worldvi,0,1,0.258,survey:survey/challenger/challenger: parenthood mixed/unbalanced/recruiter/Delta/estimate
+The pairs of $\Gamma$ are the ordered pairs of eligible types in a con,0,13,35,declared
+The pairs of $\Gamma$ are the ordered pairs of eligible types in a con,0,14,44,declared
+"The primary estimates are the raw within-type estimates, to which ever",0,0,24,survey:survey/design/decks
+\paragraph{A pre-declared split and the pair-fixed frontier.} These tw,0,0,0.208,survey_robustness:predeclared/predeclared/confirmation/Delta/estimate
+\paragraph{A pre-declared split and the pair-fixed frontier.} These tw,0,1,0.115,survey_robustness:predeclared/predeclared/confirmation/Delta/levels/recruiter/lower
+\paragraph{A pre-declared split and the pair-fixed frontier.} These tw,0,2,0.141,survey_robustness:predeclared/predeclared/confirmation/Delta/levels/deck/lower
+\paragraph{A pre-declared split and the pair-fixed frontier.} These tw,0,3,0.193,survey_robustness:predeclared/predeclared/confirmation/Delta_P/estimate
+\paragraph{A pre-declared split and the pair-fixed frontier.} These tw,0,4,0.096,survey_robustness:predeclared/predeclared/confirmation/Delta_P/levels/recruiter/lower
+\paragraph{A pre-declared split and the pair-fixed frontier.} These tw,0,5,0.122,survey_robustness:predeclared/predeclared/confirmation/Delta_P/levels/deck/lower
+\paragraph{A pre-declared split and the pair-fixed frontier.} These tw,0,6,400,survey_robustness:splits/splits/Delta/confirmations
+\paragraph{A pre-declared split and the pair-fixed frontier.} These tw,0,7,76.5,survey_robustness:splits/splits/Delta/share_declared
+\paragraph{A pre-declared split and the pair-fixed frontier.} These tw,0,8,28.8,survey_robustness:splits/splits/Delta_P/share_declared
+\paragraph{A pre-declared split and the pair-fixed frontier.} These tw,0,9,9,declared
+\paragraph{A pre-declared split and the pair-fixed frontier.} These tw,0,10,5,survey_robustness:pair_fixed/summary/Delta_A/passes
+"\paragraph{Verdicts on the grids.} Under the formal worldview, English",0,20,0.625,census:census/years_sweep/0/Delta

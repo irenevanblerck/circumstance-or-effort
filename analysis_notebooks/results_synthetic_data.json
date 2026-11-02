@@ -1,0 +1,189 @@
+{
+ "tolerance_example": {
+  "sha256": "8589681c2ba3853286c672b77d905b46b3a4b55776d0a757990a1c4fa35eac85",
+  "rows": 20000,
+  "columns": [
+   "applicant",
+   "market",
+   "origin",
+   "score",
+   "referral",
+   "T",
+   "Y",
+   "p0",
+   "p1"
+  ],
+  "description": [
+   {
+    "market": "A",
+    "origin": "migrant",
+    "applicants": 6004,
+    "mean_score": 58.024483677548304,
+    "referred": 0.4000666222518321,
+    "experience": 0.4993337774816789,
+    "invited": 0.37691538974017325,
+    "true_p0": 0.33551758860759495,
+    "true_p1": 0.41270912341772154
+   },
+   {
+    "market": "A",
+    "origin": "native",
+    "applicants": 3989,
+    "mean_score": 74.05214339433442,
+    "referred": 0.3940837302582101,
+    "experience": 0.48032088242667337,
+    "invited": 0.6683379293055903,
+    "true_p0": 0.6290912288794184,
+    "true_p1": 0.706448958134871
+   },
+   {
+    "market": "B",
+    "origin": "migrant",
+    "applicants": 5971,
+    "mean_score": 58.250376821302964,
+    "referred": 0.40110534248869534,
+    "experience": 0.497739072182214,
+    "invited": 0.2543962485345838,
+    "true_p0": 0.22929384977390724,
+    "true_p1": 0.28876708223078207
+   },
+   {
+    "market": "B",
+    "origin": "native",
+    "applicants": 4036,
+    "mean_score": 74.06640237859267,
+    "referred": 0.400396432111001,
+    "experience": 0.5024777006937562,
+    "invited": 0.6657581764122894,
+    "true_p0": 0.6302706660059464,
+    "true_p1": 0.7073678669474727
+   }
+  ]
+ },
+ "selection_demo": {
+  "sha256": "1d1dc17c1673b45403d00ac5df257ffaeba1472faba0bc1c1a5d54bc93274ece",
+  "rows": 20000,
+  "columns": [
+   "applicant",
+   "market",
+   "origin",
+   "score",
+   "referral",
+   "T",
+   "Y",
+   "p0",
+   "p1"
+  ],
+  "experience_by_score_band": {
+   "30-49": 0.0537714712471994,
+   "50-59": 0.19795918367346937,
+   "60-69": 0.4825498575498576,
+   "70-79": 0.7761316872427984,
+   "80-100": 0.9392446633825944
+  },
+  "description": [
+   {
+    "market": "A",
+    "origin": "migrant",
+    "applicants": 6019,
+    "mean_score": 58.13374314670211,
+    "referred": 0.38777205515866425,
+    "experience": 0.3379298886858282,
+    "invited": 0.365343080245888,
+    "true_p0": 0.33549028609403553,
+    "true_p1": 0.41278762684831366
+   },
+   {
+    "market": "A",
+    "origin": "native",
+    "applicants": 4036,
+    "mean_score": 73.71209117938552,
+    "referred": 0.40014866204162536,
+    "experience": 0.7212586719524281,
+    "invited": 0.6746778989098117,
+    "true_p0": 0.623474675421209,
+    "true_p1": 0.701313721010902
+   },
+   {
+    "market": "B",
+    "origin": "migrant",
+    "applicants": 6036,
+    "mean_score": 58.1343605036448,
+    "referred": 0.3961232604373757,
+    "experience": 0.33151093439363816,
+    "invited": 0.2632538104705103,
+    "true_p0": 0.2295538204108681,
+    "true_p1": 0.28882759029158384
+   },
+   {
+    "market": "B",
+    "origin": "native",
+    "applicants": 3909,
+    "mean_score": 73.93348682527501,
+    "referred": 0.39447429009976975,
+    "experience": 0.7267843438219493,
+    "invited": 0.6848298797646457,
+    "true_p0": 0.6274997695062676,
+    "true_p1": 0.7051442205167562
+   }
+  ]
+ },
+ "printed": {
+  "report": [
+   {
+    "name": "applicants, data set 1",
+    "value": 20000,
+    "printed": 20000,
+    "matches_paper": true
+   },
+   {
+    "name": "seed, data set 1",
+    "value": 2027,
+    "printed": 2027,
+    "matches_paper": true
+   },
+   {
+    "name": "seed, data set 2",
+    "value": 2028,
+    "printed": 2028,
+    "matches_paper": true
+   },
+   {
+    "name": "true gap at equal score, largest, market A",
+    "value": -0.01619489683102866,
+    "printed": -0.016,
+    "matches_paper": true
+   },
+   {
+    "name": "true gap at equal score, largest, market B",
+    "value": 0.14603572475483229,
+    "printed": 0.146,
+    "matches_paper": true
+   },
+   {
+    "name": "scores with a true gap above eta, market B",
+    "value": [
+     50,
+     69
+    ],
+    "printed": [
+     50,
+     69
+    ],
+    "matches_paper": true
+   },
+   {
+    "name": "share with experience, scores below 50 (%)",
+    "value": 5.37714712471994,
+    "printed": 5,
+    "matches_paper": true
+   },
+   {
+    "name": "share with experience, scores of 80 and above (%)",
+    "value": 93.92446633825944,
+    "printed": 94,
+    "matches_paper": true
+   }
+  ]
+ }
+}

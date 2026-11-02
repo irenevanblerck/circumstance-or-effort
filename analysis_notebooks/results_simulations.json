@@ -1,0 +1,448 @@
+{
+ "simulations": {
+  "recruiter_sd": 0.3192263990872068,
+  "unbalanced": {
+   "formal|Delta": {
+    "rows": [
+     {
+      "scale": 0.0,
+      "true_gap": -0.042052955683327065,
+      "declared": 0.0
+     },
+     {
+      "scale": 0.5,
+      "true_gap": 0.0395565545065627,
+      "declared": 0.0
+     },
+     {
+      "scale": 1.0,
+      "true_gap": 0.12138576137206208,
+      "declared": 0.15
+     },
+     {
+      "scale": 1.5,
+      "true_gap": 0.20321496823756108,
+      "declared": 0.94
+     },
+     {
+      "scale": 2.0,
+      "true_gap": 0.28504417510305924,
+      "declared": 1.0
+     },
+     {
+      "scale": 3.0,
+      "true_gap": 0.4487025888340582,
+      "declared": 1.0
+     },
+     {
+      "scale": 4.0,
+      "true_gap": 0.6123610025650584,
+      "declared": 1.0
+     }
+    ],
+    "mde": 0.18871358980570052,
+    "coverage": 0.9828571428571429
+   },
+   "formal|Delta_A": {
+    "rows": [
+     {
+      "scale": 0.0,
+      "true_gap": null,
+      "declared": 0.0
+     },
+     {
+      "scale": 0.5,
+      "true_gap": 0.015988469868229327,
+      "declared": 0.0
+     },
+     {
+      "scale": 1.0,
+      "true_gap": 0.09781767673372704,
+      "declared": 0.08
+     },
+     {
+      "scale": 1.5,
+      "true_gap": 0.17964688359922548,
+      "declared": 0.87
+     },
+     {
+      "scale": 2.0,
+      "true_gap": 0.2614760904647271,
+      "declared": 1.0
+     },
+     {
+      "scale": 3.0,
+      "true_gap": 0.4251345041957254,
+      "declared": 1.0
+     },
+     {
+      "scale": 4.0,
+      "true_gap": 0.5887929179267205,
+      "declared": 1.0
+     }
+    ],
+    "mde": 0.17239619438329523,
+    "coverage": 0.9814285714285714
+   },
+   "substantive|Delta": {
+    "rows": [
+     {
+      "scale": 0.0,
+      "true_gap": 0.028767626570653126,
+      "declared": 0.0
+     },
+     {
+      "scale": 0.5,
+      "true_gap": 0.10823455851107278,
+      "declared": 0.02
+     },
+     {
+      "scale": 1.0,
+      "true_gap": 0.1900637653765705,
+      "declared": 0.12
+     },
+     {
+      "scale": 1.5,
+      "true_gap": 0.2718929722420715,
+      "declared": 0.3
+     },
+     {
+      "scale": 2.0,
+      "true_gap": 0.35372217910756903,
+      "declared": 0.57
+     },
+     {
+      "scale": 3.0,
+      "true_gap": 0.5173805928385686,
+      "declared": 0.97
+     },
+     {
+      "scale": 4.0,
+      "true_gap": 0.680280188878948,
+      "declared": 1.0
+     }
+    ],
+    "mde": 0.44782576700289384,
+    "coverage": 0.9628571428571429
+   },
+   "substantive|Delta_A": {
+    "rows": [
+     {
+      "scale": 0.0,
+      "true_gap": null,
+      "declared": 0.02
+     },
+     {
+      "scale": 0.5,
+      "true_gap": -0.01901635959855541,
+      "declared": 0.0
+     },
+     {
+      "scale": 1.0,
+      "true_gap": 0.06281284726694358,
+      "declared": 0.01
+     },
+     {
+      "scale": 1.5,
+      "true_gap": 0.14464205413244152,
+      "declared": 0.03
+     },
+     {
+      "scale": 2.0,
+      "true_gap": 0.22647126099794312,
+      "declared": 0.27
+     },
+     {
+      "scale": 3.0,
+      "true_gap": 0.39012967472894056,
+      "declared": 0.84
+     },
+     {
+      "scale": 4.0,
+      "true_gap": 0.5537880884599391,
+      "declared": 1.0
+     }
+    ],
+    "mde": 0.3786448737653618,
+    "coverage": 0.9657142857142857
+   }
+  },
+  "balanced": {
+   "Delta_b": {
+    "rows": [
+     {
+      "scale": 0.0,
+      "true_gap": -0.08173234977066934,
+      "declared": 0.0
+     },
+     {
+      "scale": 0.5,
+      "true_gap": 9.685709482998295e-05,
+      "declared": 0.0
+     },
+     {
+      "scale": 1.0,
+      "true_gap": 0.08192606396032887,
+      "declared": 0.0
+     },
+     {
+      "scale": 1.5,
+      "true_gap": 0.16375527082582841,
+      "declared": 0.08
+     },
+     {
+      "scale": 2.0,
+      "true_gap": 0.24558447769132763,
+      "declared": 0.51
+     },
+     {
+      "scale": 3.0,
+      "true_gap": 0.4092428914223262,
+      "declared": 1.0
+     },
+     {
+      "scale": 4.0,
+      "true_gap": 0.5713410332253009,
+      "declared": 1.0
+     }
+    ],
+    "mde": 0.34244353887906154,
+    "coverage": 0.9928571428571429
+   },
+   "Delta_P_b": {
+    "rows": [
+     {
+      "scale": 0.0,
+      "true_gap": -0.10370407336369203,
+      "declared": 0.0
+     },
+     {
+      "scale": 0.5,
+      "true_gap": -0.021874866498193146,
+      "declared": 0.0
+     },
+     {
+      "scale": 1.0,
+      "true_gap": 0.05995434036730607,
+      "declared": 0.02
+     },
+     {
+      "scale": 1.5,
+      "true_gap": 0.14178354723280473,
+      "declared": 0.12
+     },
+     {
+      "scale": 2.0,
+      "true_gap": 0.22361275409830406,
+      "declared": 0.64
+     },
+     {
+      "scale": 3.0,
+      "true_gap": 0.38727116782930254,
+      "declared": 1.0
+     },
+     {
+      "scale": 4.0,
+      "true_gap": 0.550168551218905,
+      "declared": 1.0
+     }
+    ],
+    "mde": 0.2963498268676367,
+    "coverage": 0.9857142857142858
+   }
+  },
+  "deck_dependence": {
+   "slot_sd": 0.019685263628865794,
+   "D (p <= .05)|0.0|deck": {
+    "declared": 0.01,
+    "covered": null
+   },
+   "D (p <= .05)|0.0|recruiter": {
+    "declared": 0.1,
+    "covered": null
+   },
+   "D (p <= .05)|1.0|deck": {
+    "declared": 0.01,
+    "covered": null
+   },
+   "D (p <= .05)|1.0|recruiter": {
+    "declared": 0.09,
+    "covered": null
+   },
+   "Delta|0.0|deck": {
+    "declared": 0.0,
+    "covered": 0.97
+   },
+   "Delta|0.0|recruiter": {
+    "declared": 0.0,
+    "covered": 0.98
+   },
+   "Delta|1.0|deck": {
+    "declared": 0.18,
+    "covered": 1.0
+   },
+   "Delta|1.0|recruiter": {
+    "declared": 0.17,
+    "covered": 0.99
+   },
+   "Delta_A|0.0|deck": {
+    "declared": 0.0,
+    "covered": 0.94
+   },
+   "Delta_A|0.0|recruiter": {
+    "declared": 0.0,
+    "covered": 0.96
+   },
+   "Delta_A|1.0|deck": {
+    "declared": 0.14,
+    "covered": 1.0
+   },
+   "Delta_A|1.0|recruiter": {
+    "declared": 0.12,
+    "covered": 0.99
+   },
+   "D (p <= .05)|0.0|both": {
+    "declared": 0.01
+   },
+   "D (p <= .05)|1.0|both": {
+    "declared": 0.01
+   },
+   "Delta|0.0|both": {
+    "declared": 0.0
+   },
+   "Delta|1.0|both": {
+    "declared": 0.13
+   },
+   "Delta_A|0.0|both": {
+    "declared": 0.0
+   },
+   "Delta_A|1.0|both": {
+    "declared": 0.06
+   }
+  },
+  "two_level_rule": {
+   "Delta": {
+    "rows": [
+     {
+      "scale": 0.0,
+      "true_gap": -0.042052955683327065,
+      "declared": 0.0
+     },
+     {
+      "scale": 0.5,
+      "true_gap": 0.0395565545065627,
+      "declared": 0.0
+     },
+     {
+      "scale": 1.0,
+      "true_gap": 0.12138576137206208,
+      "declared": 0.13
+     },
+     {
+      "scale": 1.5,
+      "true_gap": 0.20321496823756108,
+      "declared": 0.79
+     },
+     {
+      "scale": 2.0,
+      "true_gap": 0.28504417510305924,
+      "declared": 0.98
+     },
+     {
+      "scale": 3.0,
+      "true_gap": 0.4487025888340582,
+      "declared": 1.0
+     },
+     {
+      "scale": 4.0,
+      "true_gap": 0.6123610025650584,
+      "declared": 1.0
+     }
+    ],
+    "mde": 0.2075217685989031
+   },
+   "Delta_A": {
+    "rows": [
+     {
+      "scale": 0.0,
+      "true_gap": null,
+      "declared": 0.0
+     },
+     {
+      "scale": 0.5,
+      "true_gap": 0.015988469868229327,
+      "declared": 0.0
+     },
+     {
+      "scale": 1.0,
+      "true_gap": 0.09781767673372704,
+      "declared": 0.06
+     },
+     {
+      "scale": 1.5,
+      "true_gap": 0.17964688359922548,
+      "declared": 0.74
+     },
+     {
+      "scale": 2.0,
+      "true_gap": 0.2614760904647271,
+      "declared": 0.99
+     },
+     {
+      "scale": 3.0,
+      "true_gap": 0.4251345041957254,
+      "declared": 1.0
+     },
+     {
+      "scale": 4.0,
+      "true_gap": 0.5887929179267205,
+      "declared": 1.0
+     }
+    ],
+    "mde": 0.19928589324694587
+   }
+  },
+  "slot_sd_sensitivity": {
+   "0.05|D (p <= .05)": {
+    "deck": 0.03,
+    "recruiter": 0.14,
+    "both": 0.03
+   },
+   "0.05|Delta": {
+    "deck": 0.0,
+    "recruiter": 0.0,
+    "both": 0.0
+   },
+   "0.05|Delta_A": {
+    "deck": 0.0,
+    "recruiter": 0.0,
+    "both": 0.0
+   },
+   "0.1|D (p <= .05)": {
+    "deck": 0.06,
+    "recruiter": 0.45,
+    "both": 0.06
+   },
+   "0.1|Delta": {
+    "deck": 0.0,
+    "recruiter": 0.0,
+    "both": 0.0
+   },
+   "0.1|Delta_A": {
+    "deck": 0.0,
+    "recruiter": 0.0,
+    "both": 0.0
+   }
+  },
+  "lemma_check": {
+   "a_violations": 0,
+   "b_checked": 2151,
+   "b_violations": 0,
+   "c_checked": 2000,
+   "c_violations": 0,
+   "margin_reversals": 19,
+   "margin_defined": 3995,
+   "margin_reversal_share": 0.004755944931163955
+  }
+ }
+}

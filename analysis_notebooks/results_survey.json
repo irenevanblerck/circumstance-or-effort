@@ -1,0 +1,1633 @@
+{
+ "survey": {
+  "design": {
+   "recruiters": 2506,
+   "vignettes": 15036,
+   "decks": 24,
+   "distinct_profiles": 124,
+   "deck_slots": 144,
+   "combinations_allowed": 288,
+   "invitation_rate": 0.5049880287310455,
+   "correlation_invite_hire": 0.8546458351800541
+  },
+  "rates_by_origin": {
+   "Ukrainian": 0.45670391061452514,
+   "native": 0.6302873104549083,
+   "other ethnic group": 0.42797286512370314
+  },
+  "description": {
+   "return": {
+    "all": {
+     "estimate": 0.10584969389927901,
+     "lo": 0.09230690656745522,
+     "hi": 0.11944949473408353
+    },
+    "native": {
+     "estimate": 0.13203220107278524,
+     "lo": 0.11037089278024678,
+     "hi": 0.15478884109254734
+    },
+    "Ukrainian": {
+     "estimate": 0.07519123650132759,
+     "lo": 0.04880385365401524,
+     "hi": 0.09979310619829103
+    }
+   },
+   "pooled": {
+    "all migrants": {
+     "estimate": 0.0754607078524771,
+     "lo": 0.053427545910377926,
+     "hi": 0.09659008933870898
+    },
+    "Ukrainian": {
+     "estimate": 0.06981138917718155,
+     "lo": 0.04687759948560855,
+     "hi": 0.09501992508202457
+    },
+    "Norway": {
+     "estimate": -0.04564688376706916,
+     "lo": -0.09109183850549013,
+     "hi": 0.002309895211175233
+    }
+   }
+  },
+  "types": {
+   "formal": {
+    "types": 24,
+    "eligible": 24,
+    "median_smaller_arm": 310.5,
+    "min_smaller_arm": 209.0,
+    "max_smaller_arm": 380.0,
+    "share_uncovered": 0.0
+   },
+   "substantive": {
+    "types": 144,
+    "eligible": 144,
+    "median_smaller_arm": 27.0,
+    "min_smaller_arm": 11.0,
+    "max_smaller_arm": 196.0,
+    "share_uncovered": 0.0
+   },
+   "referral_mixed": {
+    "types": 288,
+    "eligible": 128,
+    "median_smaller_arm": 25.5,
+    "min_smaller_arm": 11.0,
+    "max_smaller_arm": 99.0,
+    "share_uncovered": 0.33133812184091516
+   }
+  },
+  "profiles": {
+   "formal": {
+    "median_profiles_per_type_arm": 4.5,
+    "median_decks_per_type_arm": 11.0
+   },
+   "substantive": {
+    "median_profiles_per_type_arm": 1.0,
+    "median_decks_per_type_arm": 2.0
+   }
+  },
+  "selection": {
+   "imbalance": {
+    "formal|partnership": 0.023518105167089423,
+    "formal|referral": 0.04485844751011147,
+    "substantive|partnership": 0.46453854625499935,
+    "substantive|referral": 0.4364006855154731
+   },
+   "additive_mean": 0.0059813400565597525,
+   "additive_max": 0.014195215898553493,
+   "bound_mean": 0.13319306587180682,
+   "bound_max": 0.2088396236286989
+  },
+  "table2": {
+   "formal": {
+    "types": 24,
+    "D": 0.003371229290760188,
+    "p_D": 0.23976023976023977,
+    "lam_R": 0.00455767591317463,
+    "y0_M": 0.27976190476190477,
+    "bottom": {
+     "lam": 18,
+     "y0": 7
+    },
+    "Delta": 0.21162546899139262,
+    "Delta_P": 0.1698406586897287,
+    "interval_recruiter": {
+     "Delta": {
+      "estimate": 0.21162546899139262,
+      "pair": [
+       "Germany | woman | native",
+       "Germany | man | other ethnic group"
+      ],
+      "pairs": 120,
+      "critical_value": 3.5649051414401263,
+      "lower": 0.09078787941270929,
+      "upper": 0.33246305857007596,
+      "passes_rule": true,
+      "max_upper": 0.33246305857007596,
+      "pairs_without_interval": 0
+     },
+     "Delta_A": {
+      "estimate": 0.1698406586897287,
+      "pair": [
+       "Germany | woman | native",
+       "Germany | woman | other ethnic group"
+      ],
+      "pairs": 48,
+      "critical_value": 3.2992692138430764,
+      "lower": 0.05394688411725186,
+      "upper": 0.28573443326220554,
+      "passes_rule": true,
+      "max_upper": 0.28573443326220554,
+      "pairs_without_interval": 0
+     }
+    },
+    "balanced_recruiter": {
+     "Delta_b": {
+      "estimate": 0.1284829628203123,
+      "pair": [
+       "Poland | woman | native",
+       "Poland | man | other ethnic group"
+      ],
+      "pairs": 120,
+      "coverage_of_pair": 0.1755994358251058,
+      "shared_cells": 2,
+      "critical_value": 3.514261058268074,
+      "lower": -0.1655755685627479,
+      "upper": 0.4225414942033725,
+      "passes_rule": false,
+      "max_upper": 0.4225414942033725,
+      "pairs_without_interval": 0
+     },
+     "Delta_P_b": {
+      "estimate": 0.12832272819803658,
+      "pair": [
+       "Germany | woman | native",
+       "Germany | woman | other ethnic group"
+      ],
+      "pairs": 48,
+      "coverage_of_pair": 0.2488231338264963,
+      "shared_cells": 3,
+      "critical_value": 3.325871197277707,
+      "lower": -0.07090768168870532,
+      "upper": 0.3275531380847785,
+      "passes_rule": false,
+      "max_upper": 0.32874561490006043,
+      "pairs_without_interval": 0
+     },
+     "median_coverage_of_pairs": 0.24113677020653765,
+     "share_pairs_without_shared_cell": 0.0
+    },
+    "interval_deck": {
+     "Delta": {
+      "estimate": 0.21162546899139262,
+      "pair": [
+       "Germany | woman | native",
+       "Germany | man | other ethnic group"
+      ],
+      "pairs": 120,
+      "critical_value": 3.7327065170008895,
+      "lower": 0.12096964946225011,
+      "upper": 0.30228128852053515,
+      "passes_rule": true,
+      "max_upper": 0.3065252479142411,
+      "pairs_without_interval": 0
+     },
+     "Delta_A": {
+      "estimate": 0.1698406586897287,
+      "pair": [
+       "Germany | woman | native",
+       "Germany | woman | other ethnic group"
+      ],
+      "pairs": 48,
+      "critical_value": 3.4005124665426014,
+      "lower": 0.04532038164001867,
+      "upper": 0.2943609357394387,
+      "passes_rule": false,
+      "max_upper": 0.2943609357394387,
+      "pairs_without_interval": 0
+     }
+    },
+    "balanced_deck": {
+     "Delta_b": {
+      "estimate": 0.1284829628203123,
+      "pair": [
+       "Poland | woman | native",
+       "Poland | man | other ethnic group"
+      ],
+      "pairs": 120,
+      "coverage_of_pair": 0.1755994358251058,
+      "shared_cells": 2,
+      "critical_value": 3.7057306359145468,
+      "lower": -0.0033474709263204006,
+      "upper": 0.26031339656694497,
+      "passes_rule": false,
+      "max_upper": 0.7542531393115379,
+      "pairs_without_interval": 0
+     },
+     "Delta_P_b": {
+      "estimate": 0.12832272819803658,
+      "pair": [
+       "Germany | woman | native",
+       "Germany | woman | other ethnic group"
+      ],
+      "pairs": 48,
+      "coverage_of_pair": 0.2488231338264963,
+      "shared_cells": 3,
+      "critical_value": 3.61102396988414,
+      "lower": -0.12254141492254705,
+      "upper": 0.3791868713186202,
+      "passes_rule": false,
+      "max_upper": 0.591973185310095,
+      "pairs_without_interval": 0
+     },
+     "median_coverage_of_pairs": 0.24113677020653765,
+     "share_pairs_without_shared_cell": 0.0
+    }
+   },
+   "substantive": {
+    "types": 144,
+    "D": 0.013475713527725908,
+    "p_D": 0.2967032967032967,
+    "lam_R": -0.3888888888888889,
+    "y0_M": 0.19047619047619047,
+    "bottom": {
+     "lam": 99,
+     "y0": 133
+    },
+    "Delta": 0.40740740740740744,
+    "Delta_P": 0.3037037037037037,
+    "interval_recruiter": {
+     "Delta": {
+      "estimate": 0.40740740740740744,
+      "pair": [
+       "Germany | woman | native | in host country | proficient level (C2) | the candidate rises a preschool-aged child",
+       "Germany | man | other ethnic group | in home country | upper intermediate level (B2) | the candidate rises a preschool-aged child"
+      ],
+      "pairs": 4128,
+      "critical_value": 4.351826469591271,
+      "lower": -0.013915334441953475,
+      "upper": 0.8287301492567684,
+      "passes_rule": false,
+      "max_upper": 1.0185802951771101,
+      "pairs_without_interval": 0
+     },
+     "Delta_A": {
+      "estimate": 0.3037037037037037,
+      "pair": [
+       "Romania | man | native | in host country | proficient level (C2) | the candidate rises a preschool-aged child",
+       "Romania | man | Ukrainian | in host country | proficient level (C2) | the candidate rises a preschool-aged child"
+      ],
+      "pairs": 192,
+      "critical_value": 3.640477838890035,
+      "lower": -0.06428175094508232,
+      "upper": 0.6716891583524898,
+      "passes_rule": false,
+      "max_upper": 0.7155053915127133,
+      "pairs_without_interval": 0
+     }
+    },
+    "balanced_recruiter": {
+     "Delta_b": {
+      "estimate": 0.4386973180076628,
+      "pair": [
+       "Germany | woman | native | in host country | proficient level (C2) | the candidate rises a preschool-aged child",
+       "Germany | man | Ukrainian | in home country | upper intermediate level (B2) | the candidate has no children"
+      ],
+      "pairs": 4128,
+      "coverage_of_pair": 0.24786324786324787,
+      "shared_cells": 1,
+      "critical_value": 4.387348615452167,
+      "lower": -0.028868471592255307,
+      "upper": 0.9062631076075809,
+      "passes_rule": false,
+      "max_upper": 1.1201485369900506,
+      "pairs_without_interval": 1448
+     },
+     "Delta_P_b": {
+      "estimate": 0.39335887611749687,
+      "pair": [
+       "Romania | man | native | in host country | proficient level (C2) | the candidate rises a preschool-aged child",
+       "Romania | man | Ukrainian | in host country | proficient level (C2) | the candidate rises a preschool-aged child"
+      ],
+      "pairs": 192,
+      "coverage_of_pair": 0.2717678100263852,
+      "shared_cells": 1,
+      "critical_value": 3.61111645113474,
+      "lower": -0.06938978677207719,
+      "upper": 0.8561075390070709,
+      "passes_rule": false,
+      "max_upper": 0.8561075390070709,
+      "pairs_without_interval": 56
+     },
+     "median_coverage_of_pairs": 0.2909090909090909,
+     "share_pairs_without_shared_cell": 0.3507751937984496
+    }
+   }
+  },
+  "equal_returns_test": {
+   "formal|recruiter": {
+    "D": 0.003371229290760188,
+    "p": 0.001998001998001998,
+    "null_median": 0.0013878378887296151,
+    "null_95": 0.0021912238482937473
+   },
+   "formal|deck": {
+    "D": 0.003371229290760188,
+    "p": 0.013986013986013986,
+    "null_median": 0.0013431719907787518,
+    "null_95": 0.002639487067251883
+   },
+   "substantive|recruiter": {
+    "D": 0.013475713527725908,
+    "p": 0.012987012987012988,
+    "null_median": 0.010048955130278047,
+    "null_95": 0.012456764488072947
+   }
+  },
+  "equal_returns_within_country": {
+   "formal|recruiter": {
+    "D": 0.0018482686610529278,
+    "p": 0.1028971028971029,
+    "null_median": 0.0012334258902576877,
+    "null_95": 0.002011369302088026
+   },
+   "formal|deck": {
+    "D": 0.0018482686610529278,
+    "p": 0.18281718281718282,
+    "null_median": 0.0012372469932771133,
+    "null_95": 0.0025009630766625996
+   },
+   "between_country_share_of_D": 0.4517523129860572,
+   "return_by_country": {
+    "Germany": 0.07159602425864289,
+    "Norway": 0.18532210962148404,
+    "Poland": 0.093087982383578,
+    "Romania": 0.11399079829891774
+   }
+  },
+  "shared_cells": {
+   "worked pair (Germany, women)": {
+    "units": [
+     [
+      73,
+      33
+     ],
+     [
+      49,
+      32
+     ],
+     [
+      92,
+      25
+     ]
+    ],
+    "cells": [
+     {
+      "decks_untreated_advantaged": 2,
+      "decks_treated_disadvantaged": 1,
+      "treated_advantaged": 25,
+      "untreated_advantaged_rate": 0.6712328767123288,
+      "advantaged_return": 0.12876712328767126
+     },
+     {
+      "decks_untreated_advantaged": 2,
+      "decks_treated_disadvantaged": 1,
+      "treated_advantaged": 41,
+      "untreated_advantaged_rate": 0.6122448979591837,
+      "advantaged_return": 0.14385266301642607
+     },
+     {
+      "decks_untreated_advantaged": 3,
+      "decks_treated_disadvantaged": 1,
+      "treated_advantaged": 0,
+      "untreated_advantaged_rate": 0.717391304347826,
+      "advantaged_return": null
+     }
+    ],
+    "weights": [
+     0.35405405405405405,
+     0.32972972972972975,
+     0.3162162162162162
+    ],
+    "weighted_advantaged_return": 0.13604157327545027,
+    "weight_without_return": 0.3162162162162162,
+    "worst_case_weighted_return": -0.13382774208109927,
+    "replicates_with_missing_cell": {
+     "deck": 0.795,
+     "recruiter": 0.0
+    }
+   },
+   "Delta_b pair (Poland)": {
+    "units": [
+     [
+      24,
+      26
+     ],
+     [
+      56,
+      44
+     ]
+    ],
+    "cells": [
+     {
+      "decks_untreated_advantaged": 1,
+      "decks_treated_disadvantaged": 1,
+      "treated_advantaged": 69,
+      "untreated_advantaged_rate": 0.75,
+      "advantaged_return": -0.18478260869565222
+     },
+     {
+      "decks_untreated_advantaged": 2,
+      "decks_treated_disadvantaged": 1,
+      "treated_advantaged": 30,
+      "untreated_advantaged_rate": 0.42857142857142855,
+      "advantaged_return": 0.33809523809523817
+     }
+    ],
+    "weights": [
+     0.4779116465863454,
+     0.5220883534136547
+    ],
+    "weighted_advantaged_return": 0.08820582537188093,
+    "weight_without_return": 0.0,
+    "worst_case_weighted_return": 0.08820582537188093,
+    "replicates_with_missing_cell": {
+     "deck": 0.763,
+     "recruiter": 0.0
+    }
+   }
+  },
+  "split_sample": {
+   "Delta": {
+    "n": 400,
+    "selected_mean": 0.21724094489162568,
+    "heldout_mean": 0.17604013144225739,
+    "heldout_pct": [
+     0.017500661122508258,
+     0.25387808134648315
+    ],
+    "share_heldout_positive": 0.9875,
+    "share_heldout_above_eta": 0.9575,
+    "heldout_p5_p95": [
+     0.05686201202028075,
+     0.24436519686555247
+    ],
+    "selected_pairs": [
+     [
+      [
+       "Germany | woman | native",
+       "Germany | man | other ethnic group"
+      ],
+      305
+     ],
+     [
+      [
+       "Germany | woman | native",
+       "Germany | woman | other ethnic group"
+      ],
+      35
+     ],
+     [
+      [
+       "Germany | woman | native",
+       "Germany | man | Ukrainian"
+      ],
+      15
+     ]
+    ],
+    "top_pair_heldout_mean": 0.20206108884080462,
+    "top_pair_share_above_eta": 1.0
+   },
+   "Delta_A": {
+    "n": 400,
+    "selected_mean": 0.1844050983054553,
+    "heldout_mean": 0.11709170533523312,
+    "heldout_pct": [
+     -0.01255768882774091,
+     0.19328731353187872
+    ],
+    "share_heldout_positive": 0.965,
+    "share_heldout_above_eta": 0.86,
+    "heldout_p5_p95": [
+     0.011966963883350284,
+     0.1844456214188411
+    ],
+    "selected_pairs": [
+     [
+      [
+       "Germany | woman | native",
+       "Germany | woman | other ethnic group"
+      ],
+      220
+     ],
+     [
+      [
+       "Germany | man | native",
+       "Germany | man | other ethnic group"
+      ],
+      104
+     ],
+     [
+      [
+       "Poland | man | native",
+       "Poland | man | other ethnic group"
+      ],
+      18
+     ]
+    ],
+    "top_pair_heldout_mean": 0.15208586741122668,
+    "top_pair_share_above_eta": 1.0
+   }
+  },
+  "split_sample_decks": {
+   "Delta": {
+    "n": 400,
+    "selected_mean": 0.22026201704281012,
+    "heldout_mean": 0.17137091857166922,
+    "heldout_pct": [
+     0.015999714201318033,
+     0.258101865147973
+    ],
+    "share_heldout_positive": 0.9775,
+    "share_heldout_above_eta": 0.94,
+    "heldout_p5_p95": [
+     0.04528046652912341,
+     0.2484491784518686
+    ],
+    "selected_pairs": [
+     [
+      [
+       "Germany | woman | native",
+       "Germany | man | other ethnic group"
+      ],
+      277
+     ],
+     [
+      [
+       "Germany | woman | native",
+       "Germany | man | Ukrainian"
+      ],
+      36
+     ],
+     [
+      [
+       "Germany | woman | native",
+       "Germany | woman | other ethnic group"
+      ],
+      33
+     ]
+    ],
+    "top_pair_heldout_mean": 0.20906619345415,
+    "top_pair_share_above_eta": 1.0
+   },
+   "Delta_A": {
+    "n": 400,
+    "selected_mean": 0.19241994895702927,
+    "heldout_mean": 0.09877428608975013,
+    "heldout_pct": [
+     -0.03686517410606313,
+     0.19189145487449827
+    ],
+    "share_heldout_positive": 0.905,
+    "share_heldout_above_eta": 0.7625,
+    "heldout_p5_p95": [
+     -0.017152865605879697,
+     0.18200683204875898
+    ],
+    "selected_pairs": [
+     [
+      [
+       "Germany | woman | native",
+       "Germany | woman | other ethnic group"
+      ],
+      183
+     ],
+     [
+      [
+       "Germany | man | native",
+       "Germany | man | other ethnic group"
+      ],
+      88
+     ],
+     [
+      [
+       "Poland | man | native",
+       "Poland | man | other ethnic group"
+      ],
+      36
+     ]
+    ],
+    "top_pair_heldout_mean": 0.1433506983146714,
+    "top_pair_share_above_eta": 0.994535519125683
+   }
+  },
+  "pooled_contrast": {
+   "all migrants": {
+    "recruiter": {
+     "estimate": 0.0754607078524771,
+     "lo": 0.053427545910377926,
+     "hi": 0.09659008933870898
+    },
+    "deck": {
+     "estimate": 0.0754607078524771,
+     "lo": 0.04682170772871793,
+     "hi": 0.10176283328024133
+    }
+   },
+   "Ukrainian": {
+    "recruiter": {
+     "estimate": 0.06981138917718155,
+     "lo": 0.04687759948560855,
+     "hi": 0.09501992508202457
+    },
+    "deck": {
+     "estimate": 0.06981138917718155,
+     "lo": 0.0345313549090775,
+     "hi": 0.10667341435724485
+    }
+   }
+  },
+  "passing_pair_disadvantaged_return": {
+   "estimate": 0.023697711664268817,
+   "deck_95": [
+    -0.029881857833697532,
+    0.07493692536871419
+   ]
+  },
+  "pairs": {
+   "formal|Delta": {
+    "advantaged": "Germany | woman | native",
+    "y0": 0.6684782608695652,
+    "n0": 368,
+    "disadvantaged": "Germany | man | other ethnic group",
+    "y1": 0.45685279187817257,
+    "n1": 394
+   },
+   "formal|Delta_A": {
+    "advantaged": "Germany | woman | native",
+    "y0": 0.6684782608695652,
+    "n0": 368,
+    "disadvantaged": "Germany | woman | other ethnic group",
+    "y1": 0.4986376021798365,
+    "n1": 367
+   },
+   "substantive|Delta": {
+    "advantaged": "Germany | woman | native | in host country | proficient level (C2) | the candidate rises a preschool-aged child",
+    "y0": 0.7037037037037037,
+    "n0": 189,
+    "disadvantaged": "Germany | man | other ethnic group | in home country | upper intermediate level (B2) | the candidate rises a preschool-aged child",
+    "y1": 0.2962962962962963,
+    "n1": 27
+   },
+   "substantive|Delta_A": {
+    "advantaged": "Romania | man | native | in host country | proficient level (C2) | the candidate rises a preschool-aged child",
+    "y0": 0.6,
+    "n0": 155,
+    "disadvantaged": "Romania | man | Ukrainian | in host country | proficient level (C2) | the candidate rises a preschool-aged child",
+    "y1": 0.2962962962962963,
+    "n1": 27
+   }
+  },
+  "worked_example": {
+   "raw_gap": 0.1698406586897287,
+   "shared_cells": 3,
+   "coverage": 0.2488231338264963,
+   "balanced_y0_advantaged": 0.6663788297541382,
+   "balanced_y1_disadvantaged": 0.5380561015561016,
+   "balanced_gap": 0.12832272819803658
+  },
+  "challenger": {
+   "formal": {
+    "types": 24,
+    "unbalanced": {
+     "recruiter": {
+      "Delta": {
+       "estimate": 0.21162546899139262,
+       "pair": [
+        "Germany | woman | native",
+        "Germany | man | other ethnic group"
+       ],
+       "pairs": 120,
+       "critical_value": 3.5649051414401263,
+       "lower": 0.09078787941270929,
+       "upper": 0.33246305857007596,
+       "passes_rule": true
+      },
+      "Delta_A": {
+       "estimate": 0.1698406586897287,
+       "pair": [
+        "Germany | woman | native",
+        "Germany | woman | other ethnic group"
+       ],
+       "pairs": 48,
+       "critical_value": 3.2992692138430764,
+       "lower": 0.05394688411725186,
+       "upper": 0.28573443326220554,
+       "passes_rule": true
+      }
+     },
+     "deck": {
+      "Delta": {
+       "estimate": 0.21162546899139262,
+       "pair": [
+        "Germany | woman | native",
+        "Germany | man | other ethnic group"
+       ],
+       "pairs": 120,
+       "critical_value": 3.7327065170008895,
+       "lower": 0.12096964946225011,
+       "upper": 0.30228128852053515,
+       "passes_rule": true
+      },
+      "Delta_A": {
+       "estimate": 0.1698406586897287,
+       "pair": [
+        "Germany | woman | native",
+        "Germany | woman | other ethnic group"
+       ],
+       "pairs": 48,
+       "critical_value": 3.4005124665426014,
+       "lower": 0.04532038164001867,
+       "upper": 0.2943609357394387,
+       "passes_rule": false
+      }
+     }
+    },
+    "balanced": {
+     "recruiter": {
+      "Delta_b": {
+       "estimate": 0.1284829628203123,
+       "pair": [
+        "Poland | woman | native",
+        "Poland | man | other ethnic group"
+       ],
+       "pairs": 120,
+       "coverage_of_pair": 0.1755994358251058,
+       "shared_cells": 2,
+       "critical_value": 3.514261058268074,
+       "lower": -0.1655755685627479,
+       "upper": 0.4225414942033725,
+       "passes_rule": false
+      },
+      "Delta_P_b": {
+       "estimate": 0.12832272819803658,
+       "pair": [
+        "Germany | woman | native",
+        "Germany | woman | other ethnic group"
+       ],
+       "pairs": 48,
+       "coverage_of_pair": 0.2488231338264963,
+       "shared_cells": 3,
+       "critical_value": 3.325871197277707,
+       "lower": -0.07090768168870532,
+       "upper": 0.3275531380847785,
+       "passes_rule": false
+      },
+      "median_coverage_of_pairs": 0.24113677020653765,
+      "share_pairs_without_shared_cell": 0.0
+     },
+     "deck": {
+      "Delta_b": {
+       "estimate": 0.1284829628203123,
+       "pair": [
+        "Poland | woman | native",
+        "Poland | man | other ethnic group"
+       ],
+       "pairs": 120,
+       "coverage_of_pair": 0.1755994358251058,
+       "shared_cells": 2,
+       "critical_value": 3.7057306359145468,
+       "lower": -0.0033474709263204006,
+       "upper": 0.26031339656694497,
+       "passes_rule": false
+      },
+      "Delta_P_b": {
+       "estimate": 0.12832272819803658,
+       "pair": [
+        "Germany | woman | native",
+        "Germany | woman | other ethnic group"
+       ],
+       "pairs": 48,
+       "coverage_of_pair": 0.2488231338264963,
+       "shared_cells": 3,
+       "critical_value": 3.61102396988414,
+       "lower": -0.12254141492254705,
+       "upper": 0.3791868713186202,
+       "passes_rule": false
+      },
+      "median_coverage_of_pairs": 0.24113677020653765,
+      "share_pairs_without_shared_cell": 0.0
+     }
+    }
+   },
+   "challenger: parenthood mixed": {
+    "types": 48,
+    "unbalanced": {
+     "recruiter": {
+      "Delta": {
+       "estimate": 0.25810784878142395,
+       "pair": [
+        "Germany | woman | native | the candidate rises a preschool-aged child",
+        "Germany | man | other ethnic group | the candidate has no children"
+       ],
+       "pairs": 480,
+       "critical_value": 3.8751274641315945,
+       "lower": 0.08089208237303541,
+       "upper": 0.4353236151898125,
+       "passes_rule": true
+      },
+      "Delta_A": {
+       "estimate": 0.21736059936133623,
+       "pair": [
+        "Poland | man | native | the candidate has no children",
+        "Poland | man | other ethnic group | the candidate has no children"
+       ],
+       "pairs": 96,
+       "critical_value": 3.4764499785600216,
+       "lower": 0.032879989367101625,
+       "upper": 0.4018412093555708,
+       "passes_rule": false
+      }
+     },
+     "deck": {
+      "Delta": {
+       "estimate": 0.25810784878142395,
+       "pair": [
+        "Germany | woman | native | the candidate rises a preschool-aged child",
+        "Germany | man | other ethnic group | the candidate has no children"
+       ],
+       "pairs": 480,
+       "critical_value": 4.6842762518621415,
+       "lower": 0.09614720591579964,
+       "upper": 0.4200684916470483,
+       "passes_rule": true
+      },
+      "Delta_A": {
+       "estimate": 0.21736059936133623,
+       "pair": [
+        "Poland | man | native | the candidate has no children",
+        "Poland | man | other ethnic group | the candidate has no children"
+       ],
+       "pairs": 96,
+       "critical_value": 3.9037217522518404,
+       "lower": -0.01741729948036244,
+       "upper": 0.45213849820303487,
+       "passes_rule": false
+      }
+     }
+    },
+    "balanced": {
+     "recruiter": {
+      "Delta_b": {
+       "estimate": 0.417989417989418,
+       "pair": [
+        "Romania | woman | native | the candidate has no children",
+        "Romania | man | Ukrainian | the candidate rises a preschool-aged child"
+       ],
+       "pairs": 480,
+       "coverage_of_pair": 0.16243654822335024,
+       "shared_cells": 1,
+       "critical_value": 3.878720033886269,
+       "lower": -0.12563442582716888,
+       "upper": 0.9616132618060049,
+       "passes_rule": false
+      },
+      "Delta_P_b": {
+       "estimate": 0.39335887611749687,
+       "pair": [
+        "Romania | man | native | the candidate rises a preschool-aged child",
+        "Romania | man | Ukrainian | the candidate rises a preschool-aged child"
+       ],
+       "pairs": 96,
+       "coverage_of_pair": 0.173109243697479,
+       "shared_cells": 1,
+       "critical_value": 3.502475656609067,
+       "lower": -0.05546794761725893,
+       "upper": 0.8421856998522527,
+       "passes_rule": false
+      },
+      "median_coverage_of_pairs": 0.208211839197532,
+      "share_pairs_without_shared_cell": 0.016666666666666666
+     },
+     "deck": {
+      "Delta_b": {
+       "estimate": 0.417989417989418,
+       "pair": [
+        "Romania | woman | native | the candidate has no children",
+        "Romania | man | Ukrainian | the candidate rises a preschool-aged child"
+       ],
+       "pairs": 480,
+       "coverage_of_pair": 0.16243654822335024,
+       "shared_cells": 1,
+       "critical_value": 3.8044012438215105,
+       "lower": 0.417989417989418,
+       "upper": 0.417989417989418,
+       "passes_rule": false
+      },
+      "Delta_P_b": {
+       "estimate": 0.39335887611749687,
+       "pair": [
+        "Romania | man | native | the candidate rises a preschool-aged child",
+        "Romania | man | Ukrainian | the candidate rises a preschool-aged child"
+       ],
+       "pairs": 96,
+       "coverage_of_pair": 0.173109243697479,
+       "shared_cells": 1,
+       "critical_value": 2.5577509428917846,
+       "lower": 0.39335887611749687,
+       "upper": 0.39335887611749687,
+       "passes_rule": false
+      },
+      "median_coverage_of_pairs": 0.208211839197532,
+      "share_pairs_without_shared_cell": 0.016666666666666666
+     }
+    }
+   }
+  },
+  "verdicts": {
+   "formal|Delta": {
+    "verdict": "declared",
+    "pairs_without_interval": 0,
+    "missing_cell_share": 0.0,
+    "recruiter lower": 0.09078787941270929,
+    "recruiter upper": 0.33246305857007596,
+    "recruiter max_upper": 0.33246305857007596,
+    "deck lower": 0.12096964946225011,
+    "deck upper": 0.30228128852053515,
+    "deck max_upper": 0.3065252479142411
+   },
+   "formal|Delta_A": {
+    "verdict": "inconclusive",
+    "pairs_without_interval": 0,
+    "missing_cell_share": 0.0,
+    "recruiter lower": 0.05394688411725186,
+    "recruiter upper": 0.28573443326220554,
+    "recruiter max_upper": 0.28573443326220554,
+    "deck lower": 0.04532038164001867,
+    "deck upper": 0.2943609357394387,
+    "deck max_upper": 0.2943609357394387
+   },
+   "formal|Delta_b": {
+    "verdict": "not identified",
+    "pairs_without_interval": null,
+    "missing_cell_share": 0.763,
+    "recruiter lower": -0.1655755685627479,
+    "recruiter upper": 0.4225414942033725,
+    "recruiter max_upper": 0.4225414942033725,
+    "deck lower": -0.0033474709263204006,
+    "deck upper": 0.26031339656694497,
+    "deck max_upper": 0.7542531393115379
+   },
+   "formal|Delta_P_b": {
+    "verdict": "not identified",
+    "pairs_without_interval": null,
+    "missing_cell_share": 0.795,
+    "recruiter lower": -0.07090768168870532,
+    "recruiter upper": 0.3275531380847785,
+    "recruiter max_upper": 0.32874561490006043,
+    "deck lower": -0.12254141492254705,
+    "deck upper": 0.3791868713186202,
+    "deck max_upper": 0.591973185310095
+   },
+   "substantive|Delta": {
+    "verdict": "not identified",
+    "pairs_without_interval": null,
+    "missing_cell_share": 0.0,
+    "recruiter lower": -0.013915334441953475,
+    "recruiter upper": 0.8287301492567684,
+    "recruiter max_upper": 1.0185802951771101,
+    "deck lower": null,
+    "deck upper": null,
+    "deck max_upper": null
+   },
+   "substantive|Delta_A": {
+    "verdict": "not identified",
+    "pairs_without_interval": null,
+    "missing_cell_share": 0.0,
+    "recruiter lower": -0.06428175094508232,
+    "recruiter upper": 0.6716891583524898,
+    "recruiter max_upper": 0.7155053915127133,
+    "deck lower": null,
+    "deck upper": null,
+    "deck max_upper": null
+   },
+   "substantive|Delta_b": {
+    "verdict": "not identified",
+    "pairs_without_interval": null,
+    "missing_cell_share": 0.0,
+    "recruiter lower": -0.028868471592255307,
+    "recruiter upper": 0.9062631076075809,
+    "recruiter max_upper": 1.1201485369900506,
+    "deck lower": null,
+    "deck upper": null,
+    "deck max_upper": null
+   },
+   "substantive|Delta_P_b": {
+    "verdict": "not identified",
+    "pairs_without_interval": null,
+    "missing_cell_share": 0.0,
+    "recruiter lower": -0.06938978677207719,
+    "recruiter upper": 0.8561075390070709,
+    "recruiter max_upper": 0.8561075390070709,
+    "deck lower": null,
+    "deck upper": null,
+    "deck max_upper": null
+   }
+  },
+  "wild_deck": {
+   "Delta": {
+    "estimate": 0.21162546899139262,
+    "se": 0.024197274393888656,
+    "critical_value": 3.7327065170008895,
+    "lower": 0.12130414516766569,
+    "lower_pointwise": 0.16419881117937085,
+    "decks_untreated_advantaged": 12,
+    "decks_treated_disadvantaged": 10
+   },
+   "Delta_A": {
+    "estimate": 0.1698406586897287,
+    "se": 0.03580882389180889,
+    "critical_value": 3.4005124665426014,
+    "lower": 0.04807230663340402,
+    "lower_pointwise": 0.09965536386178328,
+    "decks_untreated_advantaged": 12,
+    "decks_treated_disadvantaged": 10
+   }
+  },
+  "selected_pair_profile": {
+   "advantaged, untreated": {
+    "type": "Germany | woman | native",
+    "n": 368,
+    "occupation": {
+     "ICT technician": 0.24456521739130435,
+     "bookkeeping clerk": 0.20923913043478262,
+     "office clerk": 0.1956521739130435,
+     "sales worker": 0.15217391304347827,
+     "secretary": 0.1983695652173913
+    },
+    "credential": {
+     "in host country": 1.0
+    },
+    "language": {
+     "proficient level (C2)": 1.0
+    },
+    "child": {
+     "the candidate has no children": 0.48641304347826086,
+     "the candidate rises a preschool-aged child": 0.5135869565217391
+    },
+    "referral": {
+     "the candidate was recommended by one of the employees": 0.5434782608695652,
+     "you received the application directly from the candidate": 0.45652173913043476
+    },
+    "partnership": {
+     "the candidate lives alone": 0.5163043478260869,
+     "the candidate lives with a partner/spouse": 0.483695652173913
+    }
+   },
+   "disadvantaged, treated": {
+    "type": "Germany | man | other ethnic group",
+    "n": 394,
+    "occupation": {
+     "ICT technician": 0.233502538071066,
+     "bookkeeping clerk": 0.15228426395939088,
+     "office clerk": 0.23604060913705585,
+     "sales worker": 0.17766497461928935,
+     "secretary": 0.20050761421319796
+    },
+    "credential": {
+     "in home country": 0.5177664974619289,
+     "in host country": 0.48223350253807107
+    },
+    "language": {
+     "proficient level (C2)": 0.5126903553299492,
+     "upper intermediate level (B2)": 0.4873096446700508
+    },
+    "child": {
+     "the candidate has no children": 0.48984771573604063,
+     "the candidate rises a preschool-aged child": 0.5101522842639594
+    },
+    "referral": {
+     "the candidate was recommended by one of the employees": 0.4949238578680203,
+     "you received the application directly from the candidate": 0.5050761421319797
+    },
+    "partnership": {
+     "the candidate lives alone": 0.5050761421319797,
+     "the candidate lives with a partner/spouse": 0.4949238578680203
+    }
+   }
+  },
+  "selected_pair_splits": {
+   "recruiter": {
+    "same pair": 305,
+    "splits": 400
+   },
+   "deck": {
+    "same pair": 277,
+    "splits": 400
+   }
+  },
+  "origin_equal_attributes": {
+   "estimate": 0.17263917310683757,
+   "ci": [
+    0.14338973636782068,
+    0.20409011911737218
+   ],
+   "cells": 64,
+   "share": 0.2771348762968875
+  },
+  "contrast_equal_attributes": {
+   "estimate": 0.021151063415391153,
+   "cells": 40,
+   "positive": 20,
+   "ci": [
+    -0.010332796119990093,
+    0.05122870351914275
+   ]
+  },
+  "fixed_effects": {
+   "beta": 0.1587217726929316,
+   "lower": 0.11931408388898304,
+   "upper": 0.19812946149688018
+  },
+  "caliper": {
+   "same_matching": true,
+   "pairs": 5729,
+   "types": 80,
+   "matched_units": 11458,
+   "share_migrant_among_discarded": 0.9491335941866965,
+   "Delta": 0.3496233521657251,
+   "Delta_A": 0.24406779661016947
+  }
+ },
+ "equal_qualification": {
+  "Gamma": {
+   "agency": [],
+   "pairs": 48,
+   "pairs_sharing_a_cell": 1.0,
+   "Gamma": {
+    "recruiter": {
+     "estimate": 0.2721528015519799,
+     "pair": [
+      "Germany | woman | native",
+      "Germany | woman | other ethnic group"
+     ],
+     "arm": 0,
+     "row": 9,
+     "pairs": 96,
+     "coverage_of_pair": 1.0,
+     "shared_cells": 1,
+     "critical_value": 3.295833706768027,
+     "lower": 0.15699712730636356,
+     "upper": 0.38730847579759625,
+     "passes_rule": true,
+     "max_upper": 0.3924935128982384,
+     "pairs_without_interval": 0,
+     "detectable_gap": 0.19456098533461175
+    },
+    "deck": {
+     "estimate": 0.2721528015519799,
+     "pair": [
+      "Germany | woman | native",
+      "Germany | woman | other ethnic group"
+     ],
+     "arm": 0,
+     "row": 9,
+     "pairs": 96,
+     "coverage_of_pair": 1.0,
+     "shared_cells": 1,
+     "critical_value": 3.38437994091991,
+     "lower": 0.1636503689646003,
+     "upper": 0.38065523413935953,
+     "passes_rule": true,
+     "max_upper": 0.4097695069367331,
+     "pairs_without_interval": 0,
+     "detectable_gap": 0.1854839325547616
+    },
+    "verdict": "declared",
+    "deck_missing_cell_share": 0.0,
+    "cells_on_one_deck": 0,
+    "rate_advantaged": 0.6684782608695652,
+    "rate_disadvantaged": 0.3963254593175853
+   },
+   "Gamma_0": {
+    "recruiter": {
+     "estimate": 0.2721528015519799,
+     "pair": [
+      "Germany | woman | native",
+      "Germany | woman | other ethnic group"
+     ],
+     "arm": 0,
+     "row": 9,
+     "pairs": 48,
+     "coverage_of_pair": 1.0,
+     "shared_cells": 1,
+     "critical_value": 3.0814548217078603,
+     "lower": 0.1644874764105772,
+     "upper": 0.3798181266933826,
+     "passes_rule": true,
+     "max_upper": 0.3798181266933826,
+     "pairs_without_interval": 0,
+     "detectable_gap": 0.1870706362303981
+    },
+    "deck": {
+     "estimate": 0.2721528015519799,
+     "pair": [
+      "Germany | woman | native",
+      "Germany | woman | other ethnic group"
+     ],
+     "arm": 0,
+     "row": 9,
+     "pairs": 48,
+     "coverage_of_pair": 1.0,
+     "shared_cells": 1,
+     "critical_value": 3.1211752312730163,
+     "lower": 0.17208865064800388,
+     "upper": 0.37221695245595593,
+     "passes_rule": true,
+     "max_upper": 0.37221695245595593,
+     "pairs_without_interval": 0,
+     "detectable_gap": 0.17704565087135798
+    },
+    "verdict": "declared",
+    "deck_missing_cell_share": 0.0,
+    "cells_on_one_deck": 0,
+    "rate_advantaged": 0.6684782608695652,
+    "rate_disadvantaged": 0.3963254593175853
+   },
+   "Gamma_1": {
+    "recruiter": {
+     "estimate": 0.27110690585482494,
+     "pair": [
+      "Germany | man | native",
+      "Germany | man | other ethnic group"
+     ],
+     "arm": 1,
+     "row": 51,
+     "pairs": 48,
+     "coverage_of_pair": 1.0,
+     "shared_cells": 1,
+     "critical_value": 3.101667695062068,
+     "lower": 0.16948388127647696,
+     "upper": 0.37272993043317293,
+     "passes_rule": true,
+     "max_upper": 0.38524031086040694,
+     "pairs_without_interval": 0,
+     "detectable_gap": 0.17919720269591266
+    },
+    "deck": {
+     "estimate": 0.27110690585482494,
+     "pair": [
+      "Germany | man | native",
+      "Germany | man | other ethnic group"
+     ],
+     "arm": 1,
+     "row": 51,
+     "pairs": 48,
+     "coverage_of_pair": 1.0,
+     "shared_cells": 1,
+     "critical_value": 3.0696687788546018,
+     "lower": 0.16933945303793702,
+     "upper": 0.37287435867171287,
+     "passes_rule": true,
+     "max_upper": 0.39434335447842483,
+     "pairs_without_interval": 0,
+     "detectable_gap": 0.1796686677234196
+    },
+    "verdict": "declared",
+    "deck_missing_cell_share": 0.0,
+    "cells_on_one_deck": 0,
+    "rate_advantaged": 0.7279596977329975,
+    "rate_disadvantaged": 0.45685279187817257
+   }
+  },
+  "Gamma_b": {
+   "agency": [
+    "x4_educ",
+    "x5_lglvl",
+    "x7_child",
+    "x1_ref",
+    "x6_part"
+   ],
+   "pairs": 48,
+   "pairs_sharing_a_cell": 1.0,
+   "Gamma": {
+    "recruiter": {
+     "estimate": 0.3506867481292033,
+     "pair": [
+      "Poland | woman | native",
+      "Poland | woman | Ukrainian"
+     ],
+     "arm": 1,
+     "row": 80,
+     "pairs": 96,
+     "coverage_of_pair": 0.19726027397260273,
+     "shared_cells": 2,
+     "critical_value": 3.276079348842174,
+     "lower": 0.10507770964220933,
+     "upper": 0.5962957866161973,
+     "passes_rule": true,
+     "max_upper": 0.7153952329298188,
+     "pairs_without_interval": 0,
+     "detectable_gap": 0.3587041423536654
+    },
+    "deck": {
+     "estimate": 0.3506867481292033,
+     "pair": [
+      "Poland | woman | native",
+      "Poland | woman | Ukrainian"
+     ],
+     "arm": 1,
+     "row": 80,
+     "pairs": 96,
+     "coverage_of_pair": 0.19726027397260273,
+     "shared_cells": 2,
+     "critical_value": 2.3864201734305195,
+     "lower": 0.11478326096725719,
+     "upper": 0.5865902352911494,
+     "passes_rule": true,
+     "max_upper": 0.7344252276421533,
+     "pairs_without_interval": 6,
+     "detectable_gap": 0.36909771129980795
+    },
+    "verdict": "not identified",
+    "deck_missing_cell_share": 0.789,
+    "cells_on_one_deck": 2,
+    "rate_advantaged": 0.7755233494363929,
+    "rate_disadvantaged": 0.4248366013071896
+   },
+   "Gamma_0": {
+    "recruiter": {
+     "estimate": 0.3086503201364554,
+     "pair": [
+      "Germany | woman | native",
+      "Germany | woman | other ethnic group"
+     ],
+     "arm": 0,
+     "row": 9,
+     "pairs": 48,
+     "coverage_of_pair": 0.3137516688918558,
+     "shared_cells": 3,
+     "critical_value": 3.0722898703100907,
+     "lower": 0.11093117603750446,
+     "upper": 0.5063694642354063,
+     "passes_rule": true,
+     "max_upper": 0.680668979858101,
+     "pairs_without_interval": 0,
+     "detectable_gap": 0.30188084065035153
+    },
+    "deck": {
+     "estimate": 0.3086503201364554,
+     "pair": [
+      "Germany | woman | native",
+      "Germany | woman | other ethnic group"
+     ],
+     "arm": 0,
+     "row": 9,
+     "pairs": 48,
+     "coverage_of_pair": 0.3137516688918558,
+     "shared_cells": 3,
+     "critical_value": 2.3864201734305195,
+     "lower": 0.17506904984407276,
+     "upper": 0.442231590428838,
+     "passes_rule": true,
+     "max_upper": 0.442231590428838,
+     "pairs_without_interval": 6,
+     "detectable_gap": 0.2306903244018526
+    },
+    "verdict": "not identified",
+    "deck_missing_cell_share": 0.913,
+    "cells_on_one_deck": 3,
+    "rate_advantaged": 0.6925668579977846,
+    "rate_disadvantaged": 0.38391653786132923
+   },
+   "Gamma_1": {
+    "recruiter": {
+     "estimate": 0.3506867481292033,
+     "pair": [
+      "Poland | woman | native",
+      "Poland | woman | Ukrainian"
+     ],
+     "arm": 1,
+     "row": 80,
+     "pairs": 48,
+     "coverage_of_pair": 0.19726027397260273,
+     "shared_cells": 2,
+     "critical_value": 3.0721084846389464,
+     "lower": 0.12036949061021951,
+     "upper": 0.5810040056481871,
+     "passes_rule": true,
+     "max_upper": 0.5810040056481871,
+     "pairs_without_interval": 0,
+     "detectable_gap": 0.3434123613856552
+    },
+    "deck": {
+     "estimate": 0.3506867481292033,
+     "pair": [
+      "Poland | woman | native",
+      "Poland | woman | Ukrainian"
+     ],
+     "arm": 1,
+     "row": 80,
+     "pairs": 48,
+     "coverage_of_pair": 0.19726027397260273,
+     "shared_cells": 2,
+     "critical_value": 1.8346565465956766,
+     "lower": 0.1693264487548255,
+     "upper": 0.5320470475035811,
+     "passes_rule": true,
+     "max_upper": 0.6347907374667425,
+     "pairs_without_interval": 0,
+     "detectable_gap": 0.31455452351223967
+    },
+    "verdict": "not identified",
+    "deck_missing_cell_share": 0.789,
+    "cells_on_one_deck": 2,
+    "rate_advantaged": 0.7755233494363929,
+    "rate_disadvantaged": 0.4248366013071896
+   }
+  }
+ },
+ "delta_pc": {
+  "delta_pc": {
+   "formal": {
+    "estimate": 0.1698406586897287,
+    "ordered_pairs": 18,
+    "pair": [
+     "Germany | woman | native",
+     "Germany | woman | other ethnic group"
+    ],
+    "y0_advantaged": 0.6684782608695652,
+    "n0_advantaged": 368,
+    "y1_disadvantaged": 0.4986376021798365,
+    "n1_disadvantaged": 367,
+    "recruiter": {
+     "estimate": 0.1698406586897287,
+     "pair": [
+      "Germany | woman | native",
+      "Germany | woman | other ethnic group"
+     ],
+     "pairs": 48,
+     "critical_value": 3.2992692138430764,
+     "lower": 0.05394688411725186,
+     "upper": 0.28573443326220554,
+     "passes_rule": true,
+     "max_upper": 0.28573443326220554,
+     "pairs_without_interval": 0
+    },
+    "deck": {
+     "estimate": 0.1698406586897287,
+     "pair": [
+      "Germany | woman | native",
+      "Germany | woman | other ethnic group"
+     ],
+     "pairs": 48,
+     "critical_value": 3.4005124665426014,
+     "lower": 0.04532038164001867,
+     "upper": 0.2943609357394387,
+     "passes_rule": false,
+     "max_upper": 0.2943609357394387,
+     "pairs_without_interval": 0
+    },
+    "detectable_gap_recruiter": 0.19545674575135308,
+    "verdict": "inconclusive",
+    "eligible_types": 24,
+    "types_with_an_arm_in_one_deck": 0,
+    "decks_behind_pair": {
+     "advantaged_untreated": 12,
+     "disadvantaged_treated": 10
+    }
+   },
+   "substantive": {
+    "estimate": 0.3933588761174968,
+    "ordered_pairs": 580,
+    "pair": [
+     "Germany | woman | native | in host country | proficient level (C2) | the candidate rises a preschool-aged child",
+     "Germany | woman | other ethnic group | in home country | upper intermediate level (B2) | the candidate has no children"
+    ],
+    "y0_advantaged": 0.7037037037037037,
+    "n0_advantaged": 189,
+    "y1_disadvantaged": 0.3103448275862069,
+    "n1_disadvantaged": 29,
+    "recruiter": {
+     "estimate": 0.3933588761174968,
+     "pair": [
+      "Germany | woman | native | in host country | proficient level (C2) | the candidate rises a preschool-aged child",
+      "Germany | woman | other ethnic group | in home country | upper intermediate level (B2) | the candidate has no children"
+     ],
+     "pairs": 1536,
+     "critical_value": 4.163252425891098,
+     "lower": -7.216460870390629e-05,
+     "upper": 0.7867899168436976,
+     "passes_rule": false,
+     "max_upper": 0.9158456237569237,
+     "pairs_without_interval": 0
+    },
+    "deck": null,
+    "detectable_gap_recruiter": 0.5229629859467213,
+    "verdict": "not identified",
+    "eligible_types": 144,
+    "types_with_an_arm_in_one_deck": 128,
+    "decks_behind_pair": {
+     "advantaged_untreated": 6,
+     "disadvantaged_treated": 1
+    }
+   }
+  }
+ },
+ "printed": {
+  "survey": {
+   "recruiters_per_deck": [
+    82,
+    126
+   ],
+   "level_share_difference_max": 1.4986395474364367,
+   "level_share_difference_by_attribute": {
+    "x1_ref": 0.009169920025364542,
+    "x2_sex": 0.005055803900208822,
+    "x3_nat": 0.014986395474364367,
+    "x4_educ": 0.002748983785238468,
+    "x5_lglvl": 0.0070941517038412005,
+    "x6_part": 0.008514202855831321,
+    "x7_child": 0.0017243162329233508
+   },
+   "permutation_cells": {
+    "cells": 400,
+    "multi_origin": 88,
+    "share_in_multi": 0.35940409683426444,
+    "by_origin": {
+     "native": 0.45271348762968877,
+     "Ukrainian": 0.27913008778930565,
+     "other ethnic group": 0.3463687150837989
+    }
+   },
+   "share_pairs_without_shared_cell": {
+    "as_defined": 0.0,
+    "disadvantaged_both_arms": 0.6,
+    "both_types_both_arms": 0.9333333333333333
+   }
+  },
+  "report": [
+   {
+    "name": "recruiters per deck, min and max",
+    "value": [
+     82,
+     126
+    ],
+    "printed": [
+     82,
+     126
+    ],
+    "matches_paper": true
+   },
+   {
+    "name": "largest difference in level shares across the arms (percentage points)",
+    "value": 1.4986395474364367,
+    "printed": 1.5,
+    "matches_paper": true
+   },
+   {
+    "name": "permutation cells",
+    "value": 400,
+    "printed": 400,
+    "matches_paper": true
+   },
+   {
+    "name": "cells with more than one origin",
+    "value": 88,
+    "printed": 88,
+    "matches_paper": true
+   },
+   {
+    "name": "share of vignettes in those cells",
+    "value": 0.35940409683426444,
+    "printed": 0.36,
+    "matches_paper": true
+   },
+   {
+    "name": "share of native vignettes in those cells",
+    "value": 0.45271348762968877,
+    "printed": 0.45,
+    "matches_paper": true
+   },
+   {
+    "name": "share of Ukrainian vignettes in those cells",
+    "value": 0.27913008778930565,
+    "printed": 0.28,
+    "matches_paper": true
+   },
+   {
+    "name": "share of other ethnic group vignettes in those cells",
+    "value": 0.3463687150837989,
+    "printed": 0.35,
+    "matches_paper": true
+   },
+   {
+    "name": "formal pairs without a shared cell, disadvantaged type with both arms",
+    "value": 0.6,
+    "printed": 0.6,
+    "matches_paper": true
+   }
+  ]
+ }
+}
