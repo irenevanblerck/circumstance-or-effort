@@ -8,7 +8,7 @@ the audit engine is defined in `analysis_notebooks/00_audit_engine.ipynb` and ne
 | Folder | Contents |
 |---|---|
 | `analysis_notebooks/` | The audit engine, six analysis notebooks, their saved results (`results_*.json`), the figures, and `requirements.txt` |
-| `analysis_notebooks/executed/` | The same notebooks after a complete run, with all outputs. Read these to see the results without running anything |
+| `analysis_notebooks/executed/` | The same notebooks after a complete run, with all outputs, without the final sections that print the values of the paper |
 | `data/` | The factorial survey, the census extract, and the two synthetic data sets. `data/README.md` gives the source and licence of each file |
 
 | Notebook | Reproduces |
@@ -58,7 +58,7 @@ Every notebook loads the engine itself, so the notebooks can be run in any order
 
 ## How the results are checked
 
-Each notebook ends by comparing everything it computed with its saved results file in `analysis_notebooks/`.
+Each notebook compares everything it computed with its saved results file in `analysis_notebooks/`.
 
 - If the results file exists, the notebook checks that every value is reproduced and prints
   `OK: reproduces results_….json`. Any difference stops the notebook with an error.
@@ -71,7 +71,8 @@ extract in `data/` is absent. The analyses use fixed seeds, so the results are i
 
 The notebooks also check values directly against the numbers printed in the paper. `paper_numbers.csv` lists where
 each number in the paper comes from, and `check_paper_numbers.py` compares them with the saved results given the
-paper's LaTeX source.
+paper's LaTeX source. Notebooks 01, 02, 04, and 05 end with a section that prints every value of their part of
+the paper from the saved results, so these values can be read in the notebook without running anything.
 
 ## Data
 
