@@ -7,8 +7,7 @@ the audit engine is defined in `analysis_notebooks/00_audit_engine.ipynb` and ne
 
 | Folder | Contents |
 |---|---|
-| `analysis_notebooks/` | The audit engine, six analysis notebooks, their saved results (`results_*.json`), the figures, and `requirements.txt` |
-| `analysis_notebooks/executed/` | The same notebooks after a complete run, with all outputs, without the final sections that print the values of the paper |
+| `analysis_notebooks/` | The audit engine, six analysis notebooks with the outputs of a complete run, their saved results (`results_*.json`), the figures, and `requirements.txt` |
 | `data/` | The factorial survey, the census extract, and the two synthetic data sets. `data/README.md` gives the source and licence of each file |
 
 | Notebook | Reproduces |
@@ -45,7 +44,7 @@ Open them in Jupyter:
 .venv/bin/jupyter notebook
 ```
 
-Or run them from the command line. The executed copies are written to `executed/`:
+Or run them from the command line. The executed copies are written to a new folder `executed/`, so the notebooks themselves stay unchanged:
 
 ```
 .venv/bin/jupyter nbconvert --to notebook --execute --output-dir executed 01_synthetic_markets.ipynb
