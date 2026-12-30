@@ -97,12 +97,7 @@ For permission requests, contact Irene van Blerck at irene.vanblerck@student.uan
 
 ### Third-party material
 
-The following are not covered by this license and remain subject to their own terms:
+The following is not covered by this license and remains subject to its own terms:
 
-- **Recruiter survey:** Buttler et al. (2026), *Scientific Data* 13, 896,
-  https://doi.org/10.1038/s41597-026-07187-2, licensed under
-  [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
-- **Census microdata:** U.S. Census Bureau, American Community Survey 2022
-  1-Year Public Use Microdata Sample.
 - **Font:** the figures use Linux Biolinum, included in
   `analysis_notebooks/fonts/` under the SIL Open Font License.
