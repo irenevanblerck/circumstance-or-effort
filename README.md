@@ -9,7 +9,7 @@ The notebooks reproduce every result, table and figure in it. They are self-cont
 | Folder | Contents |
 |---|---|
 | `analysis_notebooks/` | The audit engine, six analysis notebooks with the outputs of a complete run, their saved results (`results_*.json`), the figures, and `requirements.txt` |
-| `data/` | The factorial survey, the census extract, and the two synthetic data sets. `data/README.md` gives the source and licence of each file |
+| `data/` | The factorial survey, the census extract, and the two synthetic data sets. `data/README.md` gives the source and license of each file |
 
 | Notebook | Reproduces |
 |---|---|
@@ -64,15 +64,9 @@ Each notebook compares everything it computed with its saved results file in `an
   `OK: reproduces results_….json`. Any difference stops the notebook with an error.
 - If the results file is absent, the notebook writes it.
 
-To recompute everything from scratch, move the `results_*.json` files out of the folder and run the notebooks
-again. The data sets work the same way. `06_synthetic_data` writes a synthetic data set only if it is absent and
-otherwise checks it byte for byte. `04_census_acs` downloads the census data from the US Census Bureau only if the
-extract in `data/` is absent. The analyses use fixed seeds, so the results are identical on every run.
+To recompute everything from scratch, move the `results_*.json` files out of the folder and run the notebooks again. The data sets work the same way. `06_synthetic_data` writes a synthetic data set only if it is absent and otherwise checks it byte for byte. `04_census_acs` downloads the census data from the US Census Bureau only if the extract in `data/` is absent. The analyses use fixed seeds, so the results are identical on every run.
 
-The notebooks also check values directly against the numbers printed in the paper. `paper_numbers.csv` lists where
-each number in the paper comes from, and `check_paper_numbers.py` compares them with the saved results given the
-paper's LaTeX source. Notebooks 01, 02, 04, and 05 end with a section that prints every value of their part of
-the paper from the saved results, so these values can be read in the notebook without running anything.
+The notebooks also check values directly against the numbers printed in the paper. `paper_numbers.csv` lists where each number in the paper comes from, and `check_paper_numbers.py` compares them with the saved results given the paper's LaTeX source. Notebooks 01, 02, 04, and 05 end with a section that prints every value of their part of the paper from the saved results, so these values can be read in the notebook without running anything.
 
 ## Data
 
@@ -110,7 +104,8 @@ For permission requests, contact Irene van Blerck at irene.vanblerck@student.uan
 
 ### Third-party material
 
-The following is not covered by this license and remains subject to its own terms:
+The following are not covered by this license and remain subject to their own terms:
 
+- **Data:** the factorial survey and the census extract (see [Data](#data)).
 - **Font:** the figures use Linux Biolinum, included in
   `analysis_notebooks/fonts/` under the SIL Open Font License.
