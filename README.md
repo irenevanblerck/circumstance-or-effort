@@ -1,6 +1,6 @@
 # Circumstance or Effort? Fairness Auditing Under Declared Worldviews
 
-Code and data for the preprint by Irene C. E. van Blerck, Marco Favier and Toon Calders:[arXiv:2612.46656](https://arxiv.org/abs/2612.46656).
+Code and data for the preprint by Irene C. E. van Blerck, Marco Favier and Toon Calders: [arXiv:2612.46656](https://arxiv.org/abs/2612.46656).
 
 The notebooks reproduce every result, table and figure in it. They are self-contained: the audit engine is defined in `analysis_notebooks/00_audit_engine.ipynb` and needs only standard Python packages.
 
