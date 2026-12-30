@@ -84,7 +84,25 @@ the paper from the saved results, so these values can be read in the notebook wi
 
 See `data/README.md` for the full descriptions and the attribution.
 
-## Licence
+## License
 
-The figures use the Linux Biolinum font in `analysis_notebooks/fonts/`, under the SIL Open Font License. The survey
-data are under CC BY 4.0. A licence for the code will be added after the review.
+Copyright (c) 2026 Irene C. E. van Blerck, Marco Favier, Toon Calders.
+All rights reserved.
+
+This code is not open source. You may run it unmodified to verify the results reported in the accompanying paper. Any other use, modification or redistribution requires written permission from the authors. See [LICENSE](https://github.com/irenevanblerck/circumstance-or-effort/blob/main/LICENSE) for the full terms.
+
+The accompanying paper is a preprint. We intend to release the code under a broader license once the paper is formally published.
+
+For permission requests, contact Irene van Blerck at irene.vanblerck@student.uantwerpen.be
+
+### Third-party material
+
+The following are not covered by this license and remain subject to their own terms:
+
+- **Recruiter survey:** Buttler et al. (2026), *Scientific Data* 13, 896,
+  https://doi.org/10.1038/s41597-026-07187-2, licensed under
+  [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+- **Census microdata:** U.S. Census Bureau, American Community Survey 2022
+  1-Year Public Use Microdata Sample.
+- **Font:** the figures use Linux Biolinum, included in
+  `analysis_notebooks/fonts/` under the SIL Open Font License.
