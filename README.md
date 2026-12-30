@@ -1,7 +1,8 @@
-# Circumstance or Effort? Fairness Auditing Under Declared Assumptions
+# Circumstance or Effort? Fairness Auditing Under Declared Worldviews
 
-Code and data for the paper. The notebooks reproduce every result, table and figure in it. They are self-contained:
-the audit engine is defined in `analysis_notebooks/00_audit_engine.ipynb` and needs only standard Python packages.
+Code and data for the preprint by Irene C. E. van Blerck, Marco Favier and Toon Calders:[arXiv:2612.46656](https://arxiv.org/abs/2612.46656).
+
+The notebooks reproduce every result, table and figure in it. They are self-contained: the audit engine is defined in `analysis_notebooks/00_audit_engine.ipynb` and needs only standard Python packages.
 
 ## Contents
 
@@ -83,6 +84,18 @@ the paper from the saved results, so these values can be read in the notebook wi
   `06_synthetic_data`.
 
 See `data/README.md` for the full descriptions and the attribution.
+
+## Citation
+
+```bibtex
+@misc{vanblerck2026circumstance,
+  title         = {Circumstance or Effort? Fairness Auditing Under Declared Worldviews},
+  author        = {van Blerck, Irene C. E. and Favier, Marco and Calders, Toon},
+  year          = {2026},
+  eprint        = {2612.46656},
+  archivePrefix = {arXiv}
+}
+```
 
 ## License
 
